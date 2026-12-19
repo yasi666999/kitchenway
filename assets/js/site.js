@@ -45,6 +45,20 @@
     window.location.href = 'mailto:sales@kitchenway.example?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
   });
 
+
+  var hv = document.querySelector('.hero__video');
+  if (hv) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      hv.remove();
+    } else {
+      var showVideo = function () { hv.classList.add('is-ready'); };
+      if (hv.readyState >= 2) showVideo();
+      hv.addEventListener('loadeddata', showVideo);
+      hv.addEventListener('canplay', showVideo);
+      var pr = hv.play(); if (pr && pr.catch) pr.catch(function () {});
+    }
+  }
+
   var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
   if (els.length) {
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
