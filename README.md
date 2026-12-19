@@ -1,7 +1,7 @@
 # KITCHENWAY — 静态品牌页（GitHub Pages）
 
 独立站的「门面」：纯静态 HTML/CSS/JS，没有 PHP、没有数据库，可直接托管在
-`https://<你的 GitHub 用户名>.github.io/`。
+`https://yasi666999.github.io/`。
 
 > 带完整产品目录、在线询盘、附件上传、后台管理的真实站点是另一个项目
 > （WordPress + Java API + MySQL，在 `wpsite/` 下），等服务器租好后部署。
@@ -47,8 +47,8 @@ python -m http.server 8099
 2. 把 `brand-site/` 目录下的**全部文件**推到仓库根目录。
 3. 仓库 Settings → Pages → Build and deployment → Source 选 `Deploy from a branch`，
    Branch 选 `main`，目录选 `/ (root)`。
-4. 等 1–2 分钟，访问 `https://<用户名>.github.io/kitchenway-pages/`；
-   如果仓库名是 `<用户名>.github.io`，地址就是 `https://<用户名>.github.io/`。
+4. 等 1–2 分钟，访问 `https://yasi666999.github.io/kitchenway-pages/`；
+   如果仓库名是 `yasi666999.github.io`，地址就是 `https://yasi666999.github.io/`。
    （以 `/` 结尾或加 `/index.html` 都能打开。）
 
 `.nojekyll` 已就位；PDF 较大（约 76 MB），首次 push 会稍慢，属正常。
@@ -62,7 +62,7 @@ python -m http.server 8099
 | WhatsApp | `wa.me/8613800000000` | 真实号码 |
 | 地址 | Panyu District, Guangzhou | 真实地址 |
 | 全站地址 | `https://kitchenway.example` | 服务器上线后的真实域名 |
-| `sitemap.xml` / `robots.txt` | `https://USERNAME.github.io/` | 换成真实 Pages 地址 |
+| `sitemap.xml` / `robots.txt` | `https://yasi666999.github.io/` | 换成真实 Pages 地址 |
 
 替换时在 `brand-site/` 下全站搜索 `kitchenway.example`、`8888 0000`、`8613800000000`；
 注意 `assets/js/catalog.js` 里的 `CONTACT_EMAIL` 和 `WHATSAPP` 常量也要改。
