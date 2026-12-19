@@ -1,0 +1,81 @@
+# KITCHENWAY — 静态品牌页（GitHub Pages）
+
+独立站的「门面」：纯静态 HTML/CSS/JS，没有 PHP、没有数据库，可直接托管在
+`https://<你的 GitHub 用户名>.github.io/`。
+
+> 带完整产品目录、在线询盘、附件上传、后台管理的真实站点是另一个项目
+> （WordPress + Java API + MySQL，在 `wpsite/` 下），等服务器租好后部署。
+> 这个静态站是它的品牌门面与离线目录。
+
+## 目录结构
+
+```
+index.html            首页：主视觉 / 7 大产品线 / 精选机型 / 5 个品牌 / 流程 / 目录
+products.html         99 个型号的检索目录（搜索、分类、品牌、排序、详情弹层）
+brands.html           5 个合作工厂（HongDao / OUTE / HAODE / JIETESI / AIKAI）
+quality.html          质检流程与随货文件
+about.html            公司介绍（买断分销商模式）
+resources.html        7 本目录：在线翻阅或下载 PDF
+catalogue.html        在线目录阅读器（?c=oven-2026 等）
+faq.html              外贸客户常问的 8 个问题
+contact.html          询价（填写后调用本机邮件客户端）+ 联系方式
+404.html              自定义 404
+assets/
+  css/site.css        全部样式（无框架）
+  js/site.js          导航、滚动显现、询价表单
+  js/catalog.js       产品检索 + 详情弹层（读取 products.json）
+  js/catalogue.js     在线目录（读取 catalogues.json）
+  data/products.json  99 个型号（名称、规格、品牌、图片路径）
+  data/catalogues.json 目录清单 + 页图
+  img/products/       95 张产品图（WebP，约 2 MB）
+  img/catalogue-2026/ 99 页烘道目录（WebP）
+  img/catalogues/     6 本 PDF 目录的封面 + 4 本可在线阅读的页图
+  catalogues/         6 份原始工厂 PDF（共约 76 MB）
+```
+
+## 本地预览
+
+```powershell
+cd C:\Users\11945\Documents\wpsite\brand-site
+python -m http.server 8099
+# 浏览器打开 http://127.0.0.1:8099/
+```
+
+## 发布到 GitHub Pages
+
+1. 在 GitHub 新建仓库，例如 `kitchenway-pages`（公开仓库）。
+2. 把 `brand-site/` 目录下的**全部文件**推到仓库根目录。
+3. 仓库 Settings → Pages → Build and deployment → Source 选 `Deploy from a branch`，
+   Branch 选 `main`，目录选 `/ (root)`。
+4. 等 1–2 分钟，访问 `https://<用户名>.github.io/kitchenway-pages/`；
+   如果仓库名是 `<用户名>.github.io`，地址就是 `https://<用户名>.github.io/`。
+   （以 `/` 结尾或加 `/index.html` 都能打开。）
+
+`.nojekyll` 已就位；PDF 较大（约 76 MB），首次 push 会稍慢，属正常。
+
+## 上线前要替换的占位信息
+
+| 位置 | 当前值 | 说明 |
+|---|---|---|
+| 邮箱 | `sales@kitchenway.example` | 真实邮箱 |
+| 电话 | `+86 20 8888 0000` | 真实电话 |
+| WhatsApp | `wa.me/8613800000000` | 真实号码 |
+| 地址 | Panyu District, Guangzhou | 真实地址 |
+| 全站地址 | `https://kitchenway.example` | 服务器上线后的真实域名 |
+| `sitemap.xml` / `robots.txt` | `https://USERNAME.github.io/` | 换成真实 Pages 地址 |
+
+替换时在 `brand-site/` 下全站搜索 `kitchenway.example`、`8888 0000`、`8613800000000`；
+注意 `assets/js/catalog.js` 里的 `CONTACT_EMAIL` 和 `WHATSAPP` 常量也要改。
+
+## 如何更新内容
+
+- 产品目录页（products.html）完全由 `assets/data/products.json` 驱动，换数据即可，不用改页面。
+- 其他页面是静态 HTML，直接编辑即可；页头/页脚在各页重复出现，改导航时记得全站同步。
+- 目录页（catalogue.html）读取 `assets/data/catalogues.json`。
+
+## 素材来源
+
+- 产品图：`docker/uploads/2026/12` 中 95 张产品图，转 WebP（宽 1000，约 2 MB）。
+- 主视觉 / 分类图：主题 `kitchenway` 的 `assets/img`（转 WebP）。
+- 2026 烘道目录：`2026年烘道产品图册_图片` 99 页，转 WebP（宽 1600）。
+- 其他工厂目录：`PDF图片/` 中的整页图，4 本可在线阅读；6 份原始 PDF 全部可下载。
