@@ -19,7 +19,7 @@
 
 ## Languages
 
-English is the full site (catalogue, product pages, blog, catalogues). Home, Contact and FAQ are also available in Spanish, Arabic, Russian and Chinese; other pages are being translated in stages.
+English is the full site. Home, Contact, FAQ, Products, all 99 product pages, Brands, Quality, About, Resources, Catalogue and the Blog index are also available in Spanish, Arabic, Russian and Chinese. The blog article itself is currently English only.
 
 - [Español — Inicio](https://yasi666999.github.io/kitchenway/es/) · [Contacto](https://yasi666999.github.io/kitchenway/es/contact.html) · [Preguntas frecuentes](https://yasi666999.github.io/kitchenway/es/faq.html)
 - [العربية — الرئيسية](https://yasi666999.github.io/kitchenway/ar/) · [اتصل بنا](https://yasi666999.github.io/kitchenway/ar/contact.html) · [الأسئلة الشائعة](https://yasi666999.github.io/kitchenway/ar/faq.html)
