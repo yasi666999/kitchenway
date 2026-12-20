@@ -6,7 +6,12 @@
   var CONTACT_EMAIL = 'sales@kitchenway.example';
   var WHATSAPP = '8613800000000';
   var SPEC_ORDER = ['model','capacity','power','voltage','dimensions','weight','material','packaging','moq','certification','lead_time','hs_code','applications'];
-  var SPEC_LABELS = { model:'Model', capacity:'Capacity', power:'Power', voltage:'Voltage', dimensions:'Dimensions', weight:'Weight', material:'Material', packaging:'Packaging', moq:'MOQ', certification:'Certification', lead_time:'Lead time', hs_code:'HS code', applications:'Applications' };
+  var LANG = (document.documentElement.lang || 'en').slice(0, 2);
+  var IS_EN = LANG === 'en';
+  var PREFIX = IS_EN ? '' : '../';
+  var TEXTS = {"en":{"viewFull":"View full page","quickView":"Quick view","photoOnRequest":"Photo on request","photoOnRequestSheet":"Photo on request — ask us for the model sheet","requestQuote":"Request a quotation","prev":"← Previous","next":"Next →","copyLink":"Copy link","copied":"Link copied","all":"All","allBrands":"All brands","result":" of {total} models","loadError":"The catalogue data could not be loaded. Please use the contact page and we will send the catalogue directly.","specLabels":{"model":"Model","capacity":"Capacity","power":"Power","voltage":"Voltage","dimensions":"Dimensions","weight":"Weight","material":"Material","packaging":"Packaging","moq":"MOQ","certification":"Certification","lead_time":"Lead time","hs_code":"HS code","applications":"Applications"}},"es":{"viewFull":"Ver página completa","quickView":"Vista rápida","photoOnRequest":"Foto a consulta","photoOnRequestSheet":"Foto a consulta — pide la ficha del modelo","requestQuote":"Solicitar cotización","prev":"← Anterior","next":"Siguiente →","copyLink":"Copiar enlace","copied":"Enlace copiado","all":"Todos","allBrands":"Todas las marcas","result":" de {total} modelos","loadError":"No se pudieron cargar los datos del catálogo. Escríbenos desde la página de contacto y te enviaremos el catálogo.","specLabels":{"model":"Modelo","capacity":"Capacidad","power":"Potencia","voltage":"Tensión","dimensions":"Dimensiones","weight":"Peso","material":"Material","packaging":"Embalaje","moq":"MOQ","certification":"Certificación","lead_time":"Plazo de entrega","hs_code":"Código HS","applications":"Aplicaciones"}},"ar":{"viewFull":"عرض الصفحة الكاملة","quickView":"عرض سريع","photoOnRequest":"الصورة عند الطلب","photoOnRequestSheet":"الصورة عند الطلب — اطلب نشرة الطراز","requestQuote":"اطلب عرض سعر","prev":"السابق →","next":"→ التالي","copyLink":"نسخ الرابط","copied":"تم نسخ الرابط","all":"الكل","allBrands":"كل العلامات","result":" من {total} طرازًا","loadError":"تعذّر تحميل بيانات الكتالوج. تواصل معنا من صفحة الاتصال وسنرسل لك الكتالوج.","specLabels":{"model":"الطراز","capacity":"السعة","power":"الطاقة","voltage":"الجهد الكهربائي","dimensions":"الأبعاد","weight":"الوزن","material":"المادة","packaging":"التغليف","moq":"MOQ","certification":"الشهادات","lead_time":"مدة التسليم","hs_code":"رمز HS","applications":"الاستخدامات"}},"ru":{"viewFull":"Открыть страницу","quickView":"Быстрый просмотр","photoOnRequest":"Фото по запросу","photoOnRequestSheet":"Фото по запросу — запросите описание модели","requestQuote":"Запросить предложение","prev":"← Назад","next":"Далее →","copyLink":"Копировать ссылку","copied":"Ссылка скопирована","all":"Все","allBrands":"Все бренды","result":" из {total} моделей","loadError":"Не удалось загрузить данные каталога. Напишите нам через страницу контактов, и мы пришлём каталог.","specLabels":{"model":"Модель","capacity":"Объём","power":"Мощность","voltage":"Напряжение","dimensions":"Габариты","weight":"Вес","material":"Материал","packaging":"Упаковка","moq":"MOQ","certification":"Сертификация","lead_time":"Срок поставки","hs_code":"Код ТН ВЭД","applications":"Применение"}},"zh":{"viewFull":"查看完整页面","quickView":"快速查看","photoOnRequest":"图片可索取","photoOnRequestSheet":"图片可索取 — 可向我们索取型号资料","requestQuote":"索取报价","prev":"← 上一个","next":"下一个 →","copyLink":"复制链接","copied":"链接已复制","all":"全部","allBrands":"全部品牌","result":" / {total} 个型号","loadError":"无法加载目录数据。请通过联系页面联系我们，我们会直接把目录发给你。","specLabels":{"model":"型号","capacity":"容量","power":"功率","voltage":"电压","dimensions":"外形尺寸","weight":"重量","material":"材质","packaging":"包装","moq":"起订量","certification":"认证","lead_time":"交期","hs_code":"HS 编码","applications":"应用场景"}}};
+  var T = TEXTS[LANG] || TEXTS.en;
+  var SPEC_LABELS = T.specLabels;
 
   var state = { q:'', cat:'', brand:'', sort:'cat' };
   var data = null, bySku = {}, currentSku = '';
@@ -87,7 +92,7 @@
     } else {
       var ph = el('div', 'pcard__ph');
       ph.appendChild(el('b', null, p.sku));
-      ph.appendChild(el('span', null, 'Photo on request'));
+      ph.appendChild(el('span', null, T.photoOnRequest));
       media.appendChild(ph);
     }
     a.appendChild(media);
@@ -107,13 +112,13 @@
       body.appendChild(sp);
     }
     var go = el('span', 'pcard__go');
-    go.appendChild(document.createTextNode('View full page '));
+    go.appendChild(document.createTextNode(T.viewFull + ' '));
     go.appendChild(el('span', 'ar', '→'));
     body.appendChild(go);
     a.appendChild(body);
     art.appendChild(a);
 
-    var qb = el('button', 'pcard__quick', 'Quick view');
+    var qb = el('button', 'pcard__quick', T.quickView);
     qb.type = 'button'; qb.setAttribute('data-quick', p.sku);
     art.appendChild(qb);
     return art;
@@ -128,7 +133,7 @@
     if (countEl) countEl.innerHTML = '';
     if (countEl) {
       countEl.appendChild(el('b', null, String(list.length)));
-      countEl.appendChild(document.createTextNode(' of ' + data.products.length + ' models'));
+      countEl.appendChild(document.createTextNode(T.result.replace('{total}', String(data.products.length))));
     }
     if (emptyEl) emptyEl.hidden = list.length !== 0;
   }
@@ -136,7 +141,7 @@
   function buildChips() {
     if (catChips) {
       catChips.innerHTML = '';
-      var all = el('button', 'chip' + (state.cat === '' ? ' is-on' : ''), 'All');
+      var all = el('button', 'chip' + (state.cat === '' ? ' is-on' : ''), T.all);
       all.type = 'button'; all.dataset.cat = '';
       catChips.appendChild(all);
       data.categories.forEach(function (c) {
@@ -149,7 +154,7 @@
     }
     if (brandChips) {
       brandChips.innerHTML = '';
-      var allb = el('button', 'chip chip--brand' + (state.brand === '' ? ' is-on' : ''), 'All brands');
+      var allb = el('button', 'chip chip--brand' + (state.brand === '' ? ' is-on' : ''), T.allBrands);
       allb.type = 'button'; allb.dataset.brand = '';
       brandChips.appendChild(allb);
       data.brands.forEach(function (b) {
@@ -175,7 +180,7 @@
     } else {
       var ph = el('div', 'pmodal__ph');
       ph.appendChild(el('b', null, p.sku));
-      ph.appendChild(el('span', null, 'Photo on request — ask us for the model sheet'));
+      ph.appendChild(el('span', null, T.photoOnRequestSheet));
       media.appendChild(ph);
     }
     inner.appendChild(media);
@@ -210,7 +215,7 @@
     var actions = el('div', 'pmodal__actions');
     var subject = 'Quotation request — ' + p.sku + ' ' + p.name;
     var bodyText = 'Hello Kitchenway,\n\nPlease quote for:\n- Model: ' + p.sku + ' — ' + p.name + '\n- Quantity: \n- Destination market: \n- Voltage / plug: \n- Certifications required: \n\nThanks,\n';
-    var mail = el('a', 'btn btn--primary', 'Request a quotation');
+    var mail = el('a', 'btn btn--primary', T.requestQuote);
     mail.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
     actions.appendChild(mail);
     var wa = el('a', 'btn btn--line', 'WhatsApp');
@@ -220,14 +225,14 @@
     body.appendChild(actions);
 
     var more = el('div', 'pmodal__more');
-    var prevBtn = el('button', 'btn btn--line', '← Previous'); prevBtn.type = 'button';
-    var nextBtn = el('button', 'btn btn--line', 'Next →'); nextBtn.type = 'button';
-    var copyBtn = el('button', 'btn btn--line', 'Copy link'); copyBtn.type = 'button';
+    var prevBtn = el('button', 'btn btn--line', T.prev); prevBtn.type = 'button';
+    var nextBtn = el('button', 'btn btn--line', T.next); nextBtn.type = 'button';
+    var copyBtn = el('button', 'btn btn--line', T.copyLink); copyBtn.type = 'button';
     prevBtn.addEventListener('click', function () { stepProduct(-1); });
     nextBtn.addEventListener('click', function () { stepProduct(1); });
     copyBtn.addEventListener('click', function () {
       var url = location.href;
-      var done = function () { copyBtn.textContent = 'Link copied'; setTimeout(function () { copyBtn.textContent = 'Copy link'; }, 1500); };
+      var done = function () { copyBtn.textContent = T.copied; setTimeout(function () { copyBtn.textContent = T.copyLink; }, 1500); };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(done, done);
       } else {
@@ -313,7 +318,7 @@
     });
   }
 
-  fetch('assets/data/products.json').then(function (r) { return r.json(); }).then(function (json) {
+  fetch(PREFIX + 'assets/data/products' + (IS_EN ? '' : '.' + LANG) + '.json').then(function (r) { return r.json(); }).then(function (json) {
     data = json;
     data.products.forEach(function (p) { bySku[p.sku] = p; });
 
@@ -335,7 +340,7 @@
   }).catch(function (err) {
     grid.innerHTML = '';
     var msg = el('div', 'empty');
-    msg.appendChild(el('p', null, 'The catalogue data could not be loaded. Please use the contact page and we will send the catalogue directly.'));
+    msg.appendChild(el('p', null, T.loadError));
     grid.appendChild(msg);
     console.error(err);
   });

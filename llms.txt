@@ -26,6 +26,10 @@ English is the full site (catalogue, product pages, blog, catalogues). Home, Con
 - [Русский — Главная](https://yasi666999.github.io/kitchenway/ru/) · [Контакты](https://yasi666999.github.io/kitchenway/ru/contact.html) · [Вопросы и ответы](https://yasi666999.github.io/kitchenway/ru/faq.html)
 - [中文 — 首页](https://yasi666999.github.io/kitchenway/zh/) · [联系我们](https://yasi666999.github.io/kitchenway/zh/contact.html) · [常见问题](https://yasi666999.github.io/kitchenway/zh/faq.html)
 
+## Localized product pages
+
+Every product page exists in Spanish, Arabic, Russian and Chinese: replace `/products/` with `/es/products/`, `/ar/products/`, `/ru/products/` or `/zh/products/` in any product URL (e.g. https://yasi666999.github.io/kitchenway/es/products/lkb-101dx.html). The product list is also localized at /es/products.html, /ar/products.html, /ru/products.html, /zh/products.html.
+
 ## Main pages
 
 - [Home](https://yasi666999.github.io/kitchenway/) — company overview, product lines, featured models, brands, process, catalogues
