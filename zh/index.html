@@ -10,10 +10,11 @@
 <meta property="og:title" content="KITCHENWAY — HORECA 设备供应">
 <meta property="og:description" content="买断式商用厨房设备分销商：餐饮设备、组合烤箱、商用制冷与不锈钢加工。五家专业工厂、99 个型号，文件齐全、认证可查、24 小时内报价。">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
+<link rel="preload" as="image" href="../assets/img/hero.webp" fetchpriority="high">
 <link rel="canonical" href="https://yasi666999.github.io/kitchenway/">
 <link rel="alternate" hreflang="en" href="https://yasi666999.github.io/kitchenway/">
 <link rel="alternate" hreflang="x-default" href="https://yasi666999.github.io/kitchenway/">
@@ -98,8 +99,8 @@
 <section class="hero">
 	<div class="hero__media">
 		<img src="../assets/img/hero.webp" alt="" fetchpriority="high">
-		<video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero.webp" aria-hidden="true" tabindex="-1">
-			<source src="../assets/video/hero.mp4" type="video/mp4">
+		<video class="hero__video" muted loop playsinline preload="none" poster="../assets/img/hero.webp" aria-hidden="true" tabindex="-1">
+			<source data-src="../assets/video/hero.mp4" type="video/mp4">
 		</video>
 	</div>
 	<div class="hero__scrim"></div>
@@ -348,8 +349,8 @@
 	<div class="container">
 		<div class="film reveal">
 			<figure class="film__media">
-				<video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero.webp" aria-label="KITCHENWAY brand film">
-					<source src="../assets/video/hero-showcase.mp4" type="video/mp4">
+				<video muted loop playsinline preload="none" poster="../assets/img/hero.webp" data-lazy-video aria-label="KITCHENWAY brand film">
+					<source data-src="../assets/video/hero-showcase.mp4" type="video/mp4">
 				</video>
 			</figure>
 			<div class="film__cap">
