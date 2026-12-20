@@ -12,6 +12,7 @@
 ```
 index.html            首页：主视觉 / 7 大产品线 / 精选机型 / 5 个品牌 / 流程 / 目录
 products.html         99 个型号的检索目录（搜索、分类、品牌、排序、详情弹层）
+products/<slug>.html  99 个可被收录的独立产品页（规格 + JSON-LD Product + 面包屑）
 brands.html           5 个合作工厂（HongDao / OUTE / HAODE / JIETESI / AIKAI）
 quality.html          质检流程与随货文件
 about.html            公司介绍（买断分销商模式）
@@ -81,3 +82,12 @@ python -m http.server 8099
 - 主视觉 / 分类图：主题 `kitchenway` 的 `assets/img`（转 WebP）。
 - 2026 烘道目录：`2026年烘道产品图册_图片` 99 页，转 WebP（宽 1600）。
 - 其他工厂目录：`PDF图片/` 中的整页图，4 本可在线阅读；6 份原始 PDF 全部可下载。
+
+## SEO / GEO（2026-12-20 增加）
+
+- 每页：canonical、og:url / og:image、twitter:card、theme-color
+- 结构化数据：首页 Organization + WebSite（站内搜索）、产品页 Product + BreadcrumbList、FAQ 页 FAQPage、产品列表页 ItemList
+- `sitemap.xml` 收录 108 个 URL（含 99 个产品页）；`robots.txt` 指向 sitemap 与 llms.txt
+- `llms.txt`：给 AI 搜索引擎的站点事实摘要（产品线、工厂、MOQ/交期/认证、全部型号链接）
+- `products.html` 底部有「All 99 models — text index」可展开文本索引，方便爬虫顺着内链抓全部产品页
+- 产品卡点击进入产品页，右上角「Quick view」仍打开弹层（弹层支持 ← → 与 Copy link）

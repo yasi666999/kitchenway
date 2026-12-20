@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# Structured summary for AI answer engines
+# https://yasi666999.github.io/llms.txt
+
 Sitemap: https://yasi666999.github.io/sitemap.xml

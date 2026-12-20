@@ -1,0 +1,158 @@
+# KITCHENWAY — HORECA Equipment Supply
+
+> KITCHENWAY is a buy-out distributor of commercial kitchen equipment for importers, retail chains, HORECA project contractors and OEM buyers. It carries 99 models across 7 product lines from 5 specialist factories. Prices are quoted on request within one business day.
+
+## Key facts
+
+- Location: Panyu District, Guangzhou, Guangdong, China
+- Founded/company type: buy-out distributor (purchases stock outright; not a marketplace or agency)
+- Product range: 99 models, 7 lines — ovens & baking, cooking equipment, food preparation, refrigeration, buffet & catering, warewashing, stainless fabrication
+- Special factories: HongDao (ovens & baking, 78 models), OUTE (cooking and stainless, 11), HAODE (refrigeration, 4), JIETESI (warewashing, 3), AIKAI (buffet & catering, 3)
+- MOQ: quoted per model; mixed containers from one pallet per SKU
+- Quotation response: within 24 hours (one business day)
+- Certifications: CE, UKCA, LFGB, FDA, EU 1935/2004 documents supplied per model on request
+- Payment terms: typically 30% deposit, balance against bill of lading, or L/C at sight
+- Production: 25–35 days after deposit; sea freight to Europe 30–40 days, Middle East 18–25 days
+- Inspection: AQL sampling plus photo/video report before container sealing
+- Contact: sales@kitchenway.example · +86 20 8888 0000 · WhatsApp wa.me/8613800000000
+- Website: https://yasi666999.github.io/ (static brand site; live catalogue & RFQ at kitchenway.example)
+
+## Main pages
+
+- [Home](https://yasi666999.github.io/) — company overview, product lines, featured models, brands, process, catalogues
+- [Products](https://yasi666999.github.io/products.html) — searchable catalogue of all 99 models with specifications
+- [Brands](https://yasi666999.github.io/brands.html) — the five specialist factories
+- [Quality](https://yasi666999.github.io/quality.html) — inspection, documents, certificates
+- [About](https://yasi666999.github.io/about.html) — buy-out model, who we sell to
+- [Catalogues](https://yasi666999.github.io/resources.html) — 7 catalogues (PDF + online viewer)
+- [FAQ](https://yasi666999.github.io/faq.html) — MOQ, OEM, certifications, payment, lead times, voltage
+- [Contact](https://yasi666999.github.io/contact.html)
+
+## Product lines
+
+- Ovens & Baking (60 models): Combi, convection and tunnel ovens for bakeries and central production units.
+- Cooking Equipment (8 models): Ranges, fryers, griddles and wok burners for restaurant and central kitchens.
+- Food Preparation (20 models): Mixers, slicers and vegetable processing machinery.
+- Commercial Refrigeration (4 models): Upright, under-counter, blast chillers and display cases with R290 options.
+- Buffet & Catering (3 models): Chafing dishes, warmers and soup kettles for hotel and event catering.
+- Warewashing (2 models): Hood-type and undercounter dishmachines built for continuous service.
+- Stainless Fabrication (2 models): Work tables, shelves and sinks in SS304 for kitchen fit-out.
+
+## Brands
+
+- HongDao — Bakery and oven equipment: deck, convection, hot-air, stone-pot and pizza ovens, dough proofers and mixers for bakeries, hotels and central kitchens. (78 models)
+- OUTE — Commercial kitchen equipment: cooking ranges, fryers, griddles and stainless fabrication for central kitchens and restaurant chains. (11 models)
+- HAODE — Commercial refrigeration: upright and under-counter refrigerators, blast chillers and display cases with R290 options. (4 models)
+- JIETESI — Warewashing: hood-type and undercounter dishmachines built for continuous service. (3 models)
+- AIKAI — Catering and buffet equipment: buffet warmers, chafing dishes, food display and self-service counters for hotels and catering projects. (3 models)
+
+## All products (99)
+
+- [GR-4B-O — 4-Burner Gas Range with Oven](https://yasi666999.github.io/products/4-burner-gas-range-with-oven.html) — OUTE; capacity 4 burners (4 x 5.5 kW) + 1 x GN2/1 oven, power Gas LPG / NG, 22 kW total, voltage 220–240V 50Hz (ignition)
+- [EF-12T — Twin-Tank Electric Fryer 12L](https://yasi666999.github.io/products/twin-tank-electric-fryer-12l.html) — OUTE; capacity 2 x 6 L tanks, 18 kW total, power Electric 18 kW, voltage 380V 3-phase 50/60Hz
+- [FG-800 — Flat Griddle 800 mm Smooth Plate](https://yasi666999.github.io/products/flat-griddle-800-mm-smooth-plate.html) — OUTE; capacity 800 x 500 mm cooking surface, power Electric 8 kW, voltage 380V 3-phase
+- [IW-1 — Single Induction Wok Range](https://yasi666999.github.io/products/single-induction-wok-range.html) — OUTE; capacity 1 wok position, 8 kW induction, power Electric 8 kW, voltage 380V 3-phase
+- [CO-6T — Combi Oven 6-Tray 1/1 GN](https://yasi666999.github.io/products/combi-oven-6-tray-1-1-gn.html) — JIETESI; capacity 6 x 1/1 GN, convection + steam, power Electric 10.8 kW, voltage 380V 3-phase 50/60Hz
+- [CV-10 — Convection Oven 10-Tray](https://yasi666999.github.io/products/convection-oven-10-tray.html) — JIETESI; capacity 10 x 1/1 GN or 10 x 600x400 baking trays, power Electric 15 kW, voltage 380V 3-phase
+- [TO-3Z — Tunnel Oven 3-Zone 600 mm Belt](https://yasi666999.github.io/products/tunnel-oven-3-zone-600-mm-belt.html) — JIETESI; capacity 600 mm belt, 3 independent zones, power Electric 48 kW, voltage 380V 3-phase 50/60Hz
+- [UR-1200 — Upright Refrigerator 2-Door 1200 L](https://yasi666999.github.io/products/upright-refrigerator-2-door-1200-l.html) — HAODE; capacity 1200 L, 2–8 °C, power 0.45 kW, voltage 220–240V 50Hz
+- [UF-1500 — Under-Counter Freezer 1500 mm](https://yasi666999.github.io/products/under-counter-freezer-1500-mm.html) — HAODE; capacity 400 L, -18 °C, power 0.38 kW, voltage 220–240V 50Hz
+- [BC-10 — Blast Chiller 10-Tray](https://yasi666999.github.io/products/blast-chiller-10-tray.html) — HAODE; capacity 40 kg from +65 °C to +3 °C in 90 min, power 3.2 kW, voltage 380V 3-phase
+- [DC-3 — Three-Tier Display Case](https://yasi666999.github.io/products/three-tier-display-case.html) — HAODE; capacity 380 L, 2–8 °C, 3 shelves, power 0.5 kW, voltage 220–240V 50Hz
+- [PM-30 — Planetary Mixer 30 L](https://yasi666999.github.io/products/planetary-mixer-30-l.html) — OUTE; capacity 30 L bowl, 3 speeds + variable, power 1.5 kW, voltage 380V 3-phase
+- [MS-300 — Meat Slicer 300 mm](https://yasi666999.github.io/products/meat-slicer-300-mm.html) — OUTE; capacity 300 mm blade, 0–12 mm thickness, power 0.55 kW, voltage 220–240V 50Hz
+- [VC-5 — Vegetable Cutter 5-Disc](https://yasi666999.github.io/products/vegetable-cutter-5-disc.html) — OUTE; capacity 300–500 kg/h with 5 discs, power 0.75 kW, voltage 220–240V 50Hz
+- [HD-1000 — Hood-Type Dishwasher](https://yasi666999.github.io/products/hood-type-dishwasher.html) — OUTE; capacity 60 racks/hour, 500 x 500 mm rack, power 6.6 kW, voltage 380V 3-phase
+- [GW-400 — Undercounter Glass Washer](https://yasi666999.github.io/products/undercounter-glass-washer.html) — OUTE; capacity 30 racks/hour, 400 x 400 mm rack, power 3.2 kW, voltage 220–240V 50Hz
+- [WT-1800 — Work Table 1800 x 700 mm SS304](https://yasi666999.github.io/products/work-table-1800-x-700-mm-ss304.html) — OUTE; capacity Load 150 kg evenly distributed, power None, voltage None
+- [WS-1200 — Wall Shelf 1200 mm SS304](https://yasi666999.github.io/products/wall-shelf-1200-mm-ss304.html) — OUTE; capacity Load 40 kg, power None, voltage None
+- [CD-9 — Chafing Dish 9 L Round](https://yasi666999.github.io/products/chafing-dish-9-l-round.html) — AIKAI; capacity 9 L, GN 1/1 compatible, power Fuel gel or electric option, voltage 220V (electric option)
+- [BW-4 — Buffet Warmer 4-Pan](https://yasi666999.github.io/products/buffet-warmer-4-pan.html) — AIKAI; capacity 4 x GN1/1 pans, wet or dry heat, power 2.4 kW, voltage 220–240V 50Hz
+- [SK-10 — Soup Kettle 10 L](https://yasi666999.github.io/products/soup-kettle-10-l.html) — AIKAI; capacity 10 L, 30–90 °C thermostat, power 0.5 kW, voltage 220–240V 50Hz
+- [LKB-101JX — One Layer One Tray Electric Combination Oven (new model)](https://yasi666999.github.io/products/lkb-101jx.html) — HongDao; capacity 40L, power 3.5KW, voltage 220V
+- [LKB-101J — One Layer One Tray Electric Oven LKB-101J](https://yasi666999.github.io/products/lkb-101j.html) — HongDao; capacity 40L, power 3.5KW, voltage 220V
+- [LKB-202J — Two Layer Two Tray Electric Oven](https://yasi666999.github.io/products/lkb-202j.html) — HongDao; capacity 80L, power 7KW, voltage 220V/380V
+- [LKB-303J — Three Layer Three Tray Electric Oven](https://yasi666999.github.io/products/lkb-303j.html) — HongDao; capacity 120L, power 10KW, voltage 220V/380V
+- [LKB-102D — One Layer Two Trays Electric Oven LKB-102D](https://yasi666999.github.io/products/lkb-102d.html) — HongDao; capacity 111L, power 6.6KW, voltage 220V/380V
+- [LKB-204D — Two Layers Four Trays Electric Oven LKB-204D](https://yasi666999.github.io/products/lkb-204d.html) — HongDao; capacity 222L, power 13.2KW, voltage 380V(可定制220V)
+- [LKB-306D — Three Layers Six Trays Electric Oven LKB-306D](https://yasi666999.github.io/products/lkb-306d.html) — HongDao; capacity 333L, power 19.8KW, voltage 380V
+- [LKB-309D — Three Layer Nine Trays Electric Oven](https://yasi666999.github.io/products/lkb-309d.html) — HongDao; capacity 568L, power 25.2KW, voltage 380V
+- [LKB-101DX — One Layer One Tray Computerized Combination Oven (new model)](https://yasi666999.github.io/products/lkb-101dx.html) — HongDao; capacity 40L, power 3.5KW, voltage 220V
+- [LKB-101D — One Layer One Tray Electric Oven LKB-101D](https://yasi666999.github.io/products/lkb-101d.html) — HongDao; capacity 40L, power 3.5KW, voltage 220V
+- [LKB-202D — Two Layers Two Trays Computerized Oven](https://yasi666999.github.io/products/lkb-202d.html) — HongDao; capacity 80L, power 7KW, voltage 220/380V
+- [LKB-303D — Three Layers Three Trays Computerized Oven](https://yasi666999.github.io/products/lkb-303d.html) — HongDao; capacity 120L, power 10KW, voltage 380V
+- [YPG-101 — One Layer One Tray Gas Oven](https://yasi666999.github.io/products/ypg-101.html) — HongDao; capacity 65L, power 100W, voltage 220V
+- [YPG-202 — Two Layers Two Trays Gas Oven](https://yasi666999.github.io/products/ypg-202.html) — HongDao; capacity 130L, power 200W, voltage 220V
+- [YPG-303 — Three Layers Three Trays Gas Oven](https://yasi666999.github.io/products/ypg-303.html) — HongDao; capacity 195L, power 300W, voltage 220V
+- [YPG-102 — One Layer Two Trays Gas Oven](https://yasi666999.github.io/products/ypg-102.html) — HongDao; capacity 131L, power 100W, voltage 220V
+- [YPG-204 — Two Layers Four Trays Gas Oven](https://yasi666999.github.io/products/ypg-204.html) — HongDao; capacity 262L, power 200W, voltage 220V
+- [YPG-306 — Three Layers Six Trays Gas Oven](https://yasi666999.github.io/products/ypg-306.html) — HongDao; capacity 393L, power 300W, voltage 220V
+- [YPG-309 — Three Layers Nine Trays Gas Oven](https://yasi666999.github.io/products/ypg-309.html) — HongDao; capacity 582L, power 300W, voltage 220V
+- [LKB-103D — One Layer Three Trays Electric Oven (Tailor-Made Style)](https://yasi666999.github.io/products/lkb-103d.html) — HongDao; capacity 189L, power 8.4KW, voltage 380V
+- [YPG-103 — One Layer Three Trays Gas Oven (Tailor-Made Style)](https://yasi666999.github.io/products/ypg-103.html) — HongDao; capacity 194L, power 100W, voltage 220V
+- [YPG-206 — Two Layers Six Trays Gas Oven (Tailor-Made Style)](https://yasi666999.github.io/products/ypg-206.html) — HongDao; capacity 388L, power 200W, voltage 220V
+- [YPG-104 — One Layer Four Trays Gas Oven (Tailor-Made Style)](https://yasi666999.github.io/products/ypg-104.html) — HongDao; power 130W, voltage 220V
+- [YPG-208 — Two Layers Eight Trays Gas Oven (Tailor-Made Style)](https://yasi666999.github.io/products/ypg-208.html) — HongDao; power 260W, voltage 220V
+- [LKB-1S — Small Pizza Oven, One Layer](https://yasi666999.github.io/products/lkb-1s.html) — HongDao; capacity 17L, power 3KW, voltage 220V
+- [LKB-2S — Small Pizza Oven, Two Layers](https://yasi666999.github.io/products/lkb-2s.html) — HongDao; capacity 34L, power 6KW, voltage 220V
+- [LKB-1L — Large Pizza Oven, One Layer](https://yasi666999.github.io/products/lkb-1l.html) — HongDao; capacity 37L, power 4.2KW, voltage 380V
+- [LKB-2L — Large Pizza Oven, Two Layers](https://yasi666999.github.io/products/lkb-2l.html) — HongDao; capacity 74L, power 8.4KW, voltage 380V
+- [LKB-1SD — One Layer Computer Control Pizza Oven](https://yasi666999.github.io/products/lkb-1sd.html) — HongDao; capacity 21L, power 3KW, voltage 220V
+- [LKB-2SD — Two Layers Computer Control Pizza Oven](https://yasi666999.github.io/products/lkb-2sd.html) — HongDao; capacity 42L, power 6KW, voltage 220V
+- [HD-5A — Five Trays Hot Air Oven HD-5A](https://yasi666999.github.io/products/hd-5a.html) — HongDao; capacity 90L, power 4KW, voltage 220V
+- [HD-5AS — Small Five Trays Hot Air Oven](https://yasi666999.github.io/products/hd-5as.html) — HongDao; power 4KW, voltage 220V
+- [HD-10A — TEN Trays Hot Air Oven](https://yasi666999.github.io/products/hd-10a.html) — HongDao; capacity 327L, power 19KW, voltage 380V
+- [HD-4A — Baking Oven HD-4A](https://yasi666999.github.io/products/hd-4a.html) — HongDao; power 2+2.6KW, voltage 220V
+- [HD-8A — Baking Oven HD-8A](https://yasi666999.github.io/products/hd-8a.html) — HongDao; power 5+3KW, voltage 220V
+- [HD-6D — Multi-functional Steam Oven](https://yasi666999.github.io/products/hd-6d.html) — HongDao; capacity 107L, voltage 380V
+- [HD-102D — One Layer Two Trays Electric Oven HD-102D](https://yasi666999.github.io/products/hd-102d.html) — HongDao; power 7KW, voltage 380V
+- [HD-204D — Two Layers Four Trays Electric Oven HD-204D](https://yasi666999.github.io/products/hd-204d.html) — HongDao; power 14KW, voltage 380V
+- [HD-306D — Three Layers Six Trays Electric Oven HD-306D](https://yasi666999.github.io/products/hd-306d.html) — HongDao; power 21KW, voltage 380V
+- [HD-309RQ — Three-Tier Nine-Tray Gas Oven](https://yasi666999.github.io/products/hd-309rq.html) — HongDao; power 300W
+- [HD-102HD — One Layer Two Trays High-end Electric Oven](https://yasi666999.github.io/products/hd-102hd.html) — HongDao; power 4.2KW, voltage 380V
+- [HD-204HD — Two Layers Four Trays High-end Electric Oven](https://yasi666999.github.io/products/hd-204hd.html) — HongDao; power 8.4KW, voltage 380V
+- [HD-306HD — Three Layers Six Trays High-end Electric Oven](https://yasi666999.github.io/products/hd-306hd.html) — HongDao; power 12.6KW, voltage 380V
+- [YY-102D — Yaoying One Deck Two Trays electric oven](https://yasi666999.github.io/products/yy-102d.html) — HongDao; power 7.02KW, voltage 380V
+- [YY-204D — Yaoying Two Deck Four Trays electric oven](https://yasi666999.github.io/products/yy-204d.html) — HongDao; power 14.04KW, voltage 380V
+- [YY-306D — Yaoying Three Deck Six Trays electric oven](https://yasi666999.github.io/products/yy-306d.html) — HongDao; power 21.06KW, voltage 380V
+- [YPG-102YY — Yaoying One Deck Two Trays gas oven](https://yasi666999.github.io/products/ypg-102yy.html) — HongDao; power 0.1KW, voltage 220V
+- [YPG-204YY — Yaoying Two Deck Four Tray gas oven](https://yasi666999.github.io/products/ypg-204yy.html) — HongDao; power 0.2KW, voltage 220V
+- [YPG-306YY — Yaoying Three Deck Six Trays gas oven](https://yasi666999.github.io/products/ypg-306yy.html) — HongDao; power 0.3KW, voltage 220V
+- [HD-RHS — Five Tray Rotary Hot Air Oven](https://yasi666999.github.io/products/hd-rhs.html) — HongDao; power 9KW, voltage 380V
+- [HD-5D — Five Trays Hot Air Oven HD-5D](https://yasi666999.github.io/products/hd-5d.html) — HongDao; power 9.5KW, voltage 380V
+- [ZZ-8A — 8-Layer Dough Proofer](https://yasi666999.github.io/products/zz-8a.html) — HongDao; power 2.6KW, voltage 220V
+- [ZZ-10A — 10-Layer Dough Proofer](https://yasi666999.github.io/products/zz-10a.html) — HongDao; power 2.6KW, voltage 220V
+- [ZZ-13A — 13-Layer Dough Proofer](https://yasi666999.github.io/products/zz-13a.html) — HongDao; power 2.6KW, voltage 220V
+- [ZZ-16A — 16-Layer Dough Proofer](https://yasi666999.github.io/products/zz-16a.html) — HongDao; power 2.6KW, voltage 220V
+- [ZZ-26A — 26-Layer Dough Proofer](https://yasi666999.github.io/products/zz-26a.html) — HongDao; power 2.8KW, voltage 220V
+- [ZZ-32A — 32-Layer Dough Proofer](https://yasi666999.github.io/products/zz-32a.html) — HongDao; power 2.8KW, voltage 220V
+- [HD-16P — 16 Layer Dough Proofer](https://yasi666999.github.io/products/hd-16p.html) — HongDao; voltage 220V
+- [HD-32P — 32 Layer Dough Proofer](https://yasi666999.github.io/products/hd-32p.html) — HongDao; power 1KW, voltage 220V
+- [H20 — Dough Mixer B·H20](https://yasi666999.github.io/products/h20.html) — HongDao; voltage 220V/380V
+- [H30 — Dough Mixer B·H30](https://yasi666999.github.io/products/h30.html) — HongDao; voltage 220V/380V
+- [H40 — Dough Mixer B·H40](https://yasi666999.github.io/products/h40.html) — HongDao; voltage 220V/380V
+- [H60 — Dough Mixer B·H60](https://yasi666999.github.io/products/h60.html) — HongDao; voltage 68 L  额定电压: 380V 输入功率:3.5KW 防水等级： IPXI  保险丝额定电流: 10A
+- [B10 — Planetary Mixer B10](https://yasi666999.github.io/products/b10.html)
+- [B15 — Planetary Mixer B15](https://yasi666999.github.io/products/b15.html)
+- [B20 — Planetary Mixer B20](https://yasi666999.github.io/products/b20.html)
+- [B30 — Planetary Mixer B30](https://yasi666999.github.io/products/b30.html)
+- [B40 — Planetary Mixer B40](https://yasi666999.github.io/products/b40.html)
+- [SG-101D — One Layer Electric Stone Pot Oven](https://yasi666999.github.io/products/sg-101d.html) — HongDao; capacity 76L, power 3.5KW, voltage 220V
+- [SG-202D — Two Layers Knob Control Stone Pot Oven](https://yasi666999.github.io/products/sg-202d.html) — HongDao; capacity 203L, power 7KW, voltage 220V/380V
+- [SG-204D — Two Layers Meter Stone Pot Oven](https://yasi666999.github.io/products/sg-204d.html) — HongDao; capacity 428L, power 13.2KW, voltage 380V
+- [SG-306D — Three Layers Instrument Stone Pot Oven](https://yasi666999.github.io/products/sg-306d.html) — HongDao; capacity 482L, power 19.8KW, voltage 380V
+- [SG-102D — One Layer Computer Controlled Stone Pot Oven](https://yasi666999.github.io/products/sg-102d.html) — HongDao; capacity 214L, power 6.6KW, voltage 220V/380V
+- [K12 — Chicken Roaster K12](https://yasi666999.github.io/products/k12.html) — HongDao; power 4.5KW, voltage 220V
+- [K16 — Chicken Roaster K16](https://yasi666999.github.io/products/k16.html) — HongDao; power 6KW, voltage 220V
+- [KY-1 — One Layer Fish Grill Oven](https://yasi666999.github.io/products/ky-1.html) — HongDao; power 7.2KW, voltage 220V/380V
+- [KY-2 — Two Layers Fish Grill Oven](https://yasi666999.github.io/products/ky-2.html) — HongDao; power 14.4KW, voltage 220V/380V
+- [QZ-101D — Quzhou Sesame Cake Oven](https://yasi666999.github.io/products/qz-101d.html) — HongDao; power 4KW, voltage 220V/380V
+
+## Catalogues
+
+- [HongDao Oven Catalogue 2026 — 99 pages online](https://yasi666999.github.io/catalogue.html?c=oven-2026)
+- [AIKAI Catering Catalog 2025 — 35 pages](https://yasi666999.github.io/catalogue.html?c=aikai-2025)
+- [JIETESI Warewashing Catalog 2025 — 31 pages](https://yasi666999.github.io/catalogue.html?c=jietesi-2025)
+- [Kitchenway Catalogue 2024 — 18 pages](https://yasi666999.github.io/catalogue.html?c=catalogue-2024)
+- [Product Catalogue — 31 pages](https://yasi666999.github.io/catalogue.html?c=product-catalogue)
+- PDF downloads: https://yasi666999.github.io/resources.html
