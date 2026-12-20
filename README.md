@@ -1,7 +1,7 @@
 # KITCHENWAY — 静态品牌页（GitHub Pages）
 
 独立站的「门面」：纯静态 HTML/CSS/JS，没有 PHP、没有数据库，可直接托管在
-`https://yasi666999.github.io/`。
+`https://yasi666999.github.io/kitchenway/`。
 
 > 带完整产品目录、在线询盘、附件上传、后台管理的真实站点是另一个项目
 > （WordPress + Java API + MySQL，在 `wpsite/` 下），等服务器租好后部署。
@@ -46,13 +46,12 @@ python -m http.server 8099
 
 ## 发布到 GitHub Pages
 
-1. 在 GitHub 新建仓库，例如 `kitchenway-pages`（公开仓库）。
-2. 把 `brand-site/` 目录下的**全部文件**推到仓库根目录。
-3. 仓库 Settings → Pages → Build and deployment → Source 选 `Deploy from a branch`，
-   Branch 选 `main`，目录选 `/ (root)`。
-4. 等 1–2 分钟，访问 `https://yasi666999.github.io/kitchenway-pages/`；
-   如果仓库名是 `yasi666999.github.io`，地址就是 `https://yasi666999.github.io/`。
-   （以 `/` 结尾或加 `/index.html` 都能打开。）
+- 仓库：`yasi666999/kitchenway`（Pages 从 `main` 根目录发布）
+- 线上地址：**https://yasi666999.github.io/kitchenway/**
+- 发布：在 `brand-site/` 里 `git add -A && git commit -m "…" && git push origin main`，等 1–2 分钟
+- 本机已配置 credential store（`%LOCALAPPDATA%\gh-cli\git-credentials`），push 不需要交互；令牌不要提交进仓库
+- 仓库改名或换域名后，要同步替换 canonical / og:url / JSON-LD / sitemap.xml / llms.txt 里的绝对地址（都在站点根目录文件里）
+- 想要纯品牌地址 **https://kitchenway.github.io/**：GitHub 用户名 `kitchenway` 目前未被占用 —— 在 GitHub Settings → Account 把用户名改为 `kitchenway`，再把仓库改名为 `kitchenway.github.io`（或以后绑定自有域名 + CNAME）
 
 `.nojekyll` 已就位；PDF 较大（约 76 MB），首次 push 会稍慢，属正常。
 
@@ -65,7 +64,7 @@ python -m http.server 8099
 | WhatsApp | `wa.me/8613800000000` | 真实号码 |
 | 地址 | Panyu District, Guangzhou | 真实地址 |
 | 全站地址 | `https://kitchenway.example` | 服务器上线后的真实域名 |
-| `sitemap.xml` / `robots.txt` | `https://yasi666999.github.io/` | 换成真实 Pages 地址 |
+| `sitemap.xml` / `robots.txt` | `https://yasi666999.github.io/kitchenway/` | 换成真实 Pages 地址 |
 
 替换时在 `brand-site/` 下全站搜索 `kitchenway.example`、`8888 0000`、`8613800000000`；
 注意 `assets/js/catalog.js` 里的 `CONTACT_EMAIL` 和 `WHATSAPP` 常量也要改。
