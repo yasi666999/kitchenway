@@ -80,7 +80,17 @@
 	</div>
 </div>
 <div class="cvwrap">
-	<div class="container cvpages" id="cv-pages"></div>
+	<div class="container">
+		<div class="cviewer" id="cv-viewer">
+			<button class="cvnav cvnav--prev" id="cv-prev" type="button" aria-label="Previous page">←</button>
+			<figure class="cvpage">
+				<img id="cv-img" src="" alt="" decoding="async">
+				<figcaption id="cv-cap"></figcaption>
+			</figure>
+			<button class="cvnav cvnav--next" id="cv-next" type="button" aria-label="Next page">→</button>
+		</div>
+		<div class="cvthumbs" id="cv-thumbs" aria-label="Pages"></div>
+	</div>
 </div>
 </main>
 <footer class="footer">

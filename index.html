@@ -42,6 +42,20 @@
 		</div>
 	</div>
 </header>
+<nav class="secnav" id="secnav" aria-label="On this page">
+	<div class="container secnav__in">
+		<a href="#range"><b>01</b> Range</a>
+		<a href="#spotlight"><b>02</b> Spotlight</a>
+		<a href="#featured"><b>03</b> Featured</a>
+		<a href="#film">Film</a>
+		<a href="#brands"><b>04</b> Brands</a>
+		<a href="#applications"><b>05</b> Applications</a>
+		<a href="#process"><b>06</b> Process</a>
+		<a href="#why"><b>07</b> Buy-out</a>
+		<a href="#catalogues"><b>08</b> Catalogues</a>
+		<a href="#faq"><b>09</b> FAQ</a>
+	</div>
+</nav>
 <div class="mmenu" id="mobile-menu" aria-hidden="true">
 	<button class="mmenu__close" type="button" aria-label="Close menu">×</button>
 	<div class="container">
@@ -83,10 +97,10 @@
 	<div class="hero__stats">
 		<div class="container">
 			<div class="hero__stats-grid">
-				<div><span class="hs-n">24h</span><span class="hs-l">Quotation response</span></div>
-				<div><span class="hs-n">05</span><span class="hs-l">Specialist factories</span></div>
-				<div><span class="hs-n">99</span><span class="hs-l">Models in catalogue</span></div>
-				<div><span class="hs-n">30+</span><span class="hs-l">Export markets</span></div>
+				<a href="contact.html"><span class="hs-n">24h</span><span class="hs-l">Quotation response</span></a>
+				<a href="brands.html"><span class="hs-n">05</span><span class="hs-l">Specialist factories</span></a>
+				<a href="products.html"><span class="hs-n">99</span><span class="hs-l">Models in catalogue</span></a>
+				<a href="about.html"><span class="hs-n">30+</span><span class="hs-l">Export markets</span></a>
 			</div>
 		</div>
 	</div>
@@ -160,24 +174,79 @@
 
 <section class="section section--ink" id="spotlight">
 	<div class="container">
-		<div class="spot reveal">
-			<div class="spot__media"><img src="assets/img/products/lkb-101dx.webp" alt="LKB-101DX computerised combination oven" loading="lazy" decoding="async"></div>
-			<div class="spot__body">
-				<p class="kick"><b>02</b> Spotlight</p>
-				<h2>One deck. Full control.</h2>
-				<p class="spot__lede">The LKB-101DX is a one-layer, one-tray combination oven with touchscreen control — convection, steam and programmable recipes in a single-deck footprint. Built for bakeries, hotel kitchens and central production.</p>
-				<dl class="spot__specs">
-					<div><dt>Capacity</dt><dd>40 L</dd></div>
-					<div><dt>Power</dt><dd>3.5 kW</dd></div>
-					<div><dt>Voltage</dt><dd>220 V</dd></div>
-					<div><dt>Dimensions</dt><dd>900 × 575 × 365 mm</dd></div>
-					<div><dt>Temperature</dt><dd>0–400 °C</dd></div>
-					<div><dt>Interior</dt><dd>610 × 440 × 160 mm</dd></div>
-				</dl>
-				<div class="spot__actions">
-					<a class="btn btn--primary" href="products.html#sku=LKB-101DX">Full specification</a>
-					<a class="btn btn--ghost" href="catalogue.html?c=oven-2026">Oven catalogue</a>
+		<div class="spot reveal" data-spot>
+			<div class="spot__tabs" role="tablist" aria-label="Spotlight products">
+			<button class="spot__tab is-on" type="button" role="tab" aria-selected="true" aria-controls="spot-panel-0" id="spot-tab-0" data-spot-tab="0">Combi <span>LKB-101DX</span></button>
+			<button class="spot__tab" type="button" role="tab" aria-selected="false" aria-controls="spot-panel-1" id="spot-tab-1" data-spot-tab="1">Gas deck <span>YPG-303</span></button>
+			<button class="spot__tab" type="button" role="tab" aria-selected="false" aria-controls="spot-panel-2" id="spot-tab-2" data-spot-tab="2">Stone pot <span>SG-101D</span></button>
+			</div>
+			<div class="spot__panels">
+		<div class="spot__panel" id="spot-panel-0" role="tabpanel" aria-labelledby="spot-tab-0" data-spot-panel="0">
+			<div class="spot__grid">
+				<div class="spot__media"><img src="assets/img/products/lkb-101dx.webp" alt="LKB-101DX computerised combination oven" loading="lazy" decoding="async"></div>
+				<div class="spot__body">
+					<p class="kick"><b>02</b> Spotlight · Combi</p>
+					<h2>One deck. Full control.</h2>
+					<p class="spot__lede">The LKB-101DX is a one-layer, one-tray combination oven with touchscreen control — convection, steam and programmable recipes in a single-deck footprint. Built for bakeries, hotel kitchens and central production.</p>
+					<dl class="spot__specs">
+						<div><dt>Capacity</dt><dd>40 L</dd></div>
+						<div><dt>Power</dt><dd>3.5 kW</dd></div>
+						<div><dt>Voltage</dt><dd>220 V</dd></div>
+						<div><dt>Dimensions</dt><dd>900 × 575 × 365 mm</dd></div>
+						<div><dt>Temperature</dt><dd>0–400 °C</dd></div>
+						<div><dt>Interior</dt><dd>610 × 440 × 160 mm</dd></div>
+					</dl>
+					<div class="spot__actions">
+						<a class="btn btn--primary" href="products.html#sku=LKB-101DX">Full specification</a>
+						<a class="btn btn--ghost" href="catalogue.html?c=oven-2026">Oven catalogue</a>
+					</div>
 				</div>
+			</div>
+		</div>
+		<div class="spot__panel" id="spot-panel-1" role="tabpanel" aria-labelledby="spot-tab-1" data-spot-panel="1" hidden>
+			<div class="spot__grid">
+				<div class="spot__media"><img src="assets/img/products/ypg-303.webp" alt="YPG-303 three-deck gas oven" loading="lazy" decoding="async"></div>
+				<div class="spot__body">
+					<p class="kick"><b>02</b> Spotlight · Gas deck</p>
+					<h2>Three decks. One gas line.</h2>
+					<p class="spot__lede">The YPG-303 is a three-layer, three-tray gas deck oven for bakeries and central kitchens — 195 L of baking space and an even 0–400 °C across every deck.</p>
+					<dl class="spot__specs">
+						<div><dt>Capacity</dt><dd>195 L</dd></div>
+						<div><dt>Power</dt><dd>300 W</dd></div>
+						<div><dt>Voltage</dt><dd>220 V</dd></div>
+						<div><dt>Dimensions</dt><dd>1030 × 755 × 1580 mm</dd></div>
+						<div><dt>Temperature</dt><dd>0–400 °C</dd></div>
+						<div><dt>Interior</dt><dd>665 × 580 × 170 mm</dd></div>
+					</dl>
+					<div class="spot__actions">
+						<a class="btn btn--primary" href="products.html#sku=YPG-303">Full specification</a>
+						<a class="btn btn--ghost" href="catalogue.html?c=oven-2026">Oven catalogue</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="spot__panel" id="spot-panel-2" role="tabpanel" aria-labelledby="spot-tab-2" data-spot-panel="2" hidden>
+			<div class="spot__grid">
+				<div class="spot__media"><img src="assets/img/products/sg-101d.webp" alt="SG-101D electric stone pot oven" loading="lazy" decoding="async"></div>
+				<div class="spot__body">
+					<p class="kick"><b>02</b> Spotlight · Stone pot</p>
+					<h2>Stone-pot tradition. Electric control.</h2>
+					<p class="spot__lede">The SG-101D is a one-layer electric stone-pot oven — a 76 L chamber at 0–300 °C, built for the stone-pot bakery line in central kitchens and bread chains.</p>
+					<dl class="spot__specs">
+						<div><dt>Capacity</dt><dd>76 L</dd></div>
+						<div><dt>Power</dt><dd>3.5 kW</dd></div>
+						<div><dt>Voltage</dt><dd>220 V</dd></div>
+						<div><dt>Dimensions</dt><dd>900 × 600 × 600 mm</dd></div>
+						<div><dt>Temperature</dt><dd>0–300 °C</dd></div>
+						<div><dt>Interior</dt><dd>620 × 410 × 300 mm</dd></div>
+					</dl>
+					<div class="spot__actions">
+						<a class="btn btn--primary" href="products.html#sku=SG-101D">Full specification</a>
+						<a class="btn btn--ghost" href="catalogue.html?c=oven-2026">Oven catalogue</a>
+					</div>
+				</div>
+			</div>
+		</div>
 			</div>
 		</div>
 	</div>
@@ -192,7 +261,9 @@
 				<p>Deck ovens, combi ovens and the HongDao bakery programme — a selection from the 78 oven models in the live catalogue.</p>
 			</div>
 		</header>
-		<div class="pgrid reveal">
+		<div class="rail reveal" data-rail>
+			<button class="rail__btn rail__btn--prev" type="button" aria-label="Previous products" data-rail-prev>←</button>
+			<div class="rail__track" data-rail-track>
 			<a class="pcard" href="products.html#sku=LKB-101JX">
 			<div class="pcard__media"><img src="assets/img/products/lkb-101jx.webp" alt="One Layer One Tray Electric Combination Oven (new model)" loading="lazy" decoding="async"></div>
 			<div class="pcard__body">
@@ -248,7 +319,27 @@
 			</div>
 		</a>
 		</div>
+			<button class="rail__btn rail__btn--next" type="button" aria-label="More products" data-rail-next>→</button>
+		</div>
 		<p class="range-more reveal"><a href="products.html">Browse all 99 models →</a></p>
+	</div>
+</section>
+
+<section class="section" id="film">
+	<div class="container">
+		<div class="film reveal">
+			<figure class="film__media">
+				<video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero.webp" aria-label="KITCHENWAY brand film">
+					<source src="assets/video/hero-showcase.mp4" type="video/mp4">
+				</video>
+			</figure>
+			<div class="film__cap">
+				<p class="kick"><b>Film</b> Brand film</p>
+				<h2>The range, in ten seconds.</h2>
+				<p>Brushed steel and copper light with ten of the 99 models — combi ovens, gas decks, stone-pot ovens and the chicken roaster — sliding through the frame.</p>
+				<a class="btn btn--line" href="resources.html">More films &amp; catalogues</a>
+			</div>
+		</div>
 	</div>
 </section>
 

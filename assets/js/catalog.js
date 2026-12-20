@@ -9,7 +9,7 @@
   var SPEC_LABELS = { model:'Model', capacity:'Capacity', power:'Power', voltage:'Voltage', dimensions:'Dimensions', weight:'Weight', material:'Material', packaging:'Packaging', moq:'MOQ', certification:'Certification', lead_time:'Lead time', hs_code:'HS code', applications:'Applications' };
 
   var state = { q:'', cat:'', brand:'', sort:'cat' };
-  var data = null, bySku = {};
+  var data = null, bySku = {}, currentSku = '';
 
   var catChips = document.getElementById('cat-chips');
   var brandChips = document.getElementById('brand-chips');
@@ -211,14 +211,46 @@
     wa.target = '_blank'; wa.rel = 'noopener';
     actions.appendChild(wa);
     body.appendChild(actions);
+
+    var more = el('div', 'pmodal__more');
+    var prevBtn = el('button', 'btn btn--line', '← Previous'); prevBtn.type = 'button';
+    var nextBtn = el('button', 'btn btn--line', 'Next →'); nextBtn.type = 'button';
+    var copyBtn = el('button', 'btn btn--line', 'Copy link'); copyBtn.type = 'button';
+    prevBtn.addEventListener('click', function () { stepProduct(-1); });
+    nextBtn.addEventListener('click', function () { stepProduct(1); });
+    copyBtn.addEventListener('click', function () {
+      var url = location.href;
+      var done = function () { copyBtn.textContent = 'Link copied'; setTimeout(function () { copyBtn.textContent = 'Copy link'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        ta.remove(); done();
+      }
+    });
+    more.appendChild(prevBtn); more.appendChild(nextBtn); more.appendChild(copyBtn);
+    body.appendChild(more);
     inner.appendChild(body);
 
+    currentSku = sku;
+    var h = '#sku=' + encodeURIComponent(sku);
+    if (location.hash !== h) { try { history.replaceState(null, '', location.pathname + location.search + h); } catch (e) {} }
     if (!dlg.open) dlg.showModal();
     syncUrl();
   }
 
   function closeModal() {
     if (dlg && dlg.open) dlg.close();
+  }
+
+  function stepProduct(dir) {
+    var list = sortList(data.products.filter(matches));
+    if (!list.length) return;
+    var idx = -1;
+    for (var i = 0; i < list.length; i++) { if (list[i].sku === currentSku) { idx = i; break; } }
+    idx = idx < 0 ? 0 : (idx + dir + list.length) % list.length;
+    openProduct(list[idx].sku);
   }
 
   function clearFilters() {
@@ -256,6 +288,11 @@
     });
     var closeBtn = document.getElementById('pmodal-close');
     if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    document.addEventListener('keydown', function (e) {
+      if (!dlg || !dlg.open) return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stepProduct(-1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); stepProduct(1); }
+    });
     if (dlg) {
       dlg.addEventListener('click', function (e) { if (e.target === dlg) closeModal(); });
       dlg.addEventListener('close', function () {

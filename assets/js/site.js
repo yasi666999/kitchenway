@@ -73,3 +73,98 @@
     }
   }
 })();
+
+/* v3 interactions: scroll UI, section nav, spotlight tabs, featured rail */
+(function () {
+  // scroll progress bar + back-to-top
+  var sb = document.createElement('div');
+  sb.className = 'scrollbar'; sb.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(sb);
+  var tt = document.createElement('button');
+  tt.type = 'button'; tt.className = 'totop'; tt.setAttribute('aria-label', 'Back to top'); tt.textContent = '↑';
+  document.body.appendChild(tt);
+  tt.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+  function onScroll() {
+    var doc = document.documentElement;
+    var h = doc.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, Math.max(0, window.pageYOffset / h)) : 0;
+    sb.style.transform = 'scaleX(' + p + ')';
+    tt.classList.toggle('is-on', window.pageYOffset > 600);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  // section nav scrollspy
+  var secnav = document.getElementById('secnav');
+  if (secnav) {
+    var links = Array.prototype.slice.call(secnav.querySelectorAll('a[href^="#"]'));
+    var map = {};
+    links.forEach(function (a) {
+      var id = a.getAttribute('href').slice(1);
+      if (document.getElementById(id)) map[id] = a;
+    });
+    var ids = Object.keys(map);
+    var spy = function () {
+      var hdr = document.querySelector('.hdr');
+      var y = window.pageYOffset + (hdr ? hdr.offsetHeight : 72) + 60;
+      var current = ids[0];
+      ids.forEach(function (id) { var el = document.getElementById(id); if (el && el.offsetTop <= y) current = id; });
+      links.forEach(function (a) { a.classList.toggle('is-on', a.getAttribute('href') === '#' + current); });
+    };
+    window.addEventListener('scroll', spy, { passive: true });
+    spy();
+  }
+
+  // spotlight tabs
+  Array.prototype.forEach.call(document.querySelectorAll('[data-spot]'), function (root) {
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-spot-tab]'));
+    var panels = Array.prototype.slice.call(root.querySelectorAll('[data-spot-panel]'));
+    function activate(i) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.classList.toggle('is-on', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      panels.forEach(function (p, k) {
+        if (k === i) { p.hidden = false; p.style.animation = 'none'; void p.offsetWidth; p.style.animation = ''; }
+        else { p.hidden = true; }
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { activate(i); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          var n = (i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+          tabs[n].focus(); activate(n);
+        }
+      });
+    });
+  });
+
+  // featured product rail
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rail]'), function (root) {
+    var track = root.querySelector('[data-rail-track]');
+    var prev = root.querySelector('[data-rail-prev]');
+    var next = root.querySelector('[data-rail-next]');
+    if (!track) return;
+    function step(dir) {
+      var card = track.querySelector('.pcard');
+      var w = card ? card.getBoundingClientRect().width + 14 : track.clientWidth * 0.8;
+      track.scrollBy({ left: dir * w, behavior: 'smooth' });
+    }
+    if (prev) prev.addEventListener('click', function () { step(-1); });
+    if (next) next.addEventListener('click', function () { step(1); });
+    function upd() {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      if (prev) prev.disabled = track.scrollLeft <= 2;
+      if (next) next.disabled = track.scrollLeft >= max;
+    }
+    track.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  });
+})();
