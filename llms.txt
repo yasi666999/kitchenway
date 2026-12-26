@@ -37,7 +37,7 @@ Every product page exists in Spanish, Arabic, Russian and Chinese: replace `/pro
 - [Brands](https://yasi666999.github.io/kitchenway/brands.html) — the five specialist factories
 - [Quality](https://yasi666999.github.io/kitchenway/quality.html) — inspection, documents, certificates
 - [About](https://yasi666999.github.io/kitchenway/about.html) — buy-out model, who we sell to
-- [Catalogues](https://yasi666999.github.io/kitchenway/resources.html) — 7 catalogues (PDF + online viewer)
+- [Catalogues](https://yasi666999.github.io/kitchenway/resources.html) — 7 catalogues (online viewer)
 - [FAQ](https://yasi666999.github.io/kitchenway/faq.html) — MOQ, OEM, certifications, payment, lead times, voltage
 - [Blog](https://yasi666999.github.io/kitchenway/blog.html) — buying guides for importers
 - [Contact](https://yasi666999.github.io/kitchenway/contact.html)
@@ -174,4 +174,4 @@ Every product page exists in Spanish, Arabic, Russian and Chinese: replace `/pro
 - [JIETESI Warewashing Catalog 2025 — 31 pages](https://yasi666999.github.io/kitchenway/catalogue.html?c=jietesi-2025)
 - [Kitchenway Catalogue 2024 — 18 pages](https://yasi666999.github.io/kitchenway/catalogue.html?c=catalogue-2024)
 - [Product Catalogue — 31 pages](https://yasi666999.github.io/kitchenway/catalogue.html?c=product-catalogue)
-- PDF downloads: https://yasi666999.github.io/kitchenway/resources.html
+-  downloads: https://yasi666999.github.io/kitchenway/resources.html

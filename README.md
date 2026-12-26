@@ -16,7 +16,6 @@ products/<slug>.html  99 个可被收录的独立产品页（规格 + JSON-LD Pr
 brands.html           5 个合作工厂（HongDao / OUTE / HAODE / JIETESI / AIKAI）
 quality.html          质检流程与随货文件
 about.html            公司介绍（买断分销商模式）
-resources.html        7 本目录：在线翻阅或下载 PDF
 catalogue.html        在线目录阅读器（?c=oven-2026 等）
 faq.html              外贸客户常问的 8 个问题
 contact.html          询价（填写后调用本机邮件客户端）+ 联系方式
@@ -31,8 +30,6 @@ assets/
   img/kitchenway-showcase.webp  产品动图（10 秒循环，Blender 逐帧渲染 + Pillow 合成动画 WebP）
   img/products/       95 张产品图（WebP，约 2 MB）
   img/catalogue-2026/ 99 页烘道目录（WebP）
-  img/catalogues/     6 本 PDF 目录的封面 + 4 本可在线阅读的页图
-  catalogues/         6 份原始工厂 PDF（共约 76 MB）
 ```
 
 ## 本地预览
@@ -52,7 +49,6 @@ python -m http.server 8099
 - 仓库改名或换域名后，要同步替换 canonical / og:url / JSON-LD / sitemap.xml / llms.txt 里的绝对地址（都在站点根目录文件里）
 - 想要纯品牌地址 **https://kitchenway.github.io/**：GitHub 用户名 `kitchenway` 目前未被占用 —— 在 GitHub Settings → Account 把用户名改为 `kitchenway`，再把仓库改名为 `kitchenway.github.io`（或以后绑定自有域名 + CNAME）
 
-`.nojekyll` 已就位；PDF 较大（约 76 MB），首次 push 会稍慢，属正常。
 
 ## 上线前要替换的占位信息
 
@@ -79,7 +75,6 @@ python -m http.server 8099
 - 产品图：`docker/uploads/2026/12` 中 95 张产品图，转 WebP（宽 1000，约 2 MB）。
 - 主视觉 / 分类图：主题 `kitchenway` 的 `assets/img`（转 WebP）。
 - 2026 烘道目录：`2026年烘道产品图册_图片` 99 页，转 WebP（宽 1600）。
-- 其他工厂目录：`PDF图片/` 中的整页图，4 本可在线阅读；6 份原始 PDF 全部可下载。
 
 ## SEO / GEO（2026-12-20 增加）
 

@@ -20,16 +20,11 @@
     if (!cat || !cat.pages.length) { missing(); return; }
     var ctitle = (T.titles && T.titles[cat.title]) || cat.title;
     cat.pages = cat.pages.map(function (p) { return PREFIX + p; });
-    if (cat.pdf) cat.pdf = PREFIX + cat.pdf;
     document.title = ctitle + ' — KITCHENWAY';
     set('cv-h1', ctitle);
     set('cvbar-title', ctitle);
     var bits = [T.pageCount.replace('{n}', String(cat.pages.length))];
-    if (cat.pdf && cat.size) bits.push(cat.size + ' MB PDF');
     set('cv-meta', bits.join(' · '));
-
-    var dl = document.getElementById('cv-pdf');
-    if (dl) { if (cat.pdf) { dl.href = cat.pdf; dl.style.display = ''; } else { dl.style.display = 'none'; } }
 
     var img = document.getElementById('cv-img');
     var cap = document.getElementById('cv-cap');
