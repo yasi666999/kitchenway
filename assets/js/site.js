@@ -46,7 +46,7 @@
   });
 
 
-  var hv = document.querySelector('.hero__video'); if (hv) { if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { hv.remove(); } else { var showVideo = function () { hv.classList.add('is-ready'); }; hv.addEventListener('loadeddata', showVideo); hv.addEventListener('canplay', showVideo); var conn = navigator.connection || {}; var slowConn = conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ''); var loadHeroVideo = function () { if (slowConn) return; var s = hv.querySelector('source[data-src]'); if (s) { s.setAttribute('src', s.getAttribute('data-src')); s.removeAttribute('data-src'); hv.load(); } var pr = hv.play(); if (pr && pr.catch) pr.catch(function () {}); }; var kickHero = function () { if ('requestIdleCallback' in window) { requestIdleCallback(loadHeroVideo, { timeout: 2500 }); } else { setTimeout(loadHeroVideo, 700); } }; if (document.readyState === 'complete') kickHero(); else window.addEventListener('load', kickHero); } } var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
   if (els.length) {
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       var io = new IntersectionObserver(function (entries) {
@@ -154,26 +154,4 @@
     window.addEventListener('resize', upd);
     upd();
   });
-})();
-
-
-/* Lazy film videos: load only when the player is near the viewport. */
-(function () {
-  var vids = Array.prototype.slice.call(document.querySelectorAll('video[data-lazy-video]'));
-  if (!vids.length) return;
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var conn = navigator.connection || {};
-  var slow = conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '');
-  function init(v) {
-    var srcs = v.querySelectorAll('source[data-src]');
-    for (var i = 0; i < srcs.length; i++) { srcs[i].setAttribute('src', srcs[i].getAttribute('data-src')); srcs[i].removeAttribute('data-src'); }
-    if (!srcs.length) return;
-    v.load();
-    if (!reduce && !slow) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-  }
-  if (!('IntersectionObserver' in window)) { vids.forEach(init); return; }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) { if (en.isIntersecting) { io.unobserve(en.target); init(en.target); } });
-  }, { rootMargin: '300px 0px' });
-  vids.forEach(function (v) { io.observe(v); });
 })();

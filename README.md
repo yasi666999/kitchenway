@@ -28,8 +28,7 @@ assets/
   js/catalogue.js     在线目录（读取 catalogues.json）
   data/products.json  99 个型号（名称、规格、品牌、图片路径）
   data/catalogues.json 目录清单 + 页图
-  video/hero.mp4           8 秒氛围背景片（首屏，1920×1080，约 2.6 MB）
-  video/hero-showcase.mp4  10 秒产品宣传片（首页 Film 区 + Catalogues 页，1920×1080，约 4.4 MB）
+  img/kitchenway-showcase.webp  产品动图（10 秒循环，Blender 逐帧渲染 + Pillow 合成动画 WebP）
   img/products/       95 张产品图（WebP，约 2 MB）
   img/catalogue-2026/ 99 页烘道目录（WebP）
   img/catalogues/     6 本 PDF 目录的封面 + 4 本可在线阅读的页图
