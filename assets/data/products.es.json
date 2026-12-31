@@ -100,6 +100,8 @@
       "hs_code" : "8419.81",
       "applications" : "Cocinas de restaurante, banquetes de hotel, cocinas centrales"
     },
+    "use" : [ "hotel", "restaurant", "central" ],
+    "content" : "4 quemadores (4 × 5,5 kW) + 1 horno GN2/1\nDónde se usa\nCocinas de restaurante, banquetes de hotel, cocinas centrales\nPor qué los compradores piden este modelo\nSS304 frontal y superior, cuerpo AISI 430\nConfigurado para su mercado: 220–240V 50Hz (ignition), con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1320 x 1020 x 1000 mm, 175 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8419.81.\nPlazo de entrega: 30 días tras el depósito y la aprobación del arte. Pedido mínimo: 3 unidades. Certificación: CE, LFGB.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -128,6 +130,8 @@
       "hs_code" : "8419.81",
       "applications" : "QSR, cadenas de pollo frito, catering"
     },
+    "use" : [ "restaurant" ],
+    "content" : "2 cubas de 6 L, 18 kW en total\nDónde se usa\nRestauración rápida, cadenas de pollo frito, catering\nPor qué los compradores piden este modelo\nCuba SS304, 1,5 mm\nConfigurado para su mercado: 380V 3-phase 50/60Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón sobre palet, 870 x 970 x 950 mm, 76 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8419.81.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -156,6 +160,8 @@
       "hs_code" : "8419.81",
       "applications" : "Servicio de desayuno, conceptos de hamburguesas, cocinas de hotel"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Superficie de cocción de 800×500 mm\nDónde se usa\nServicio de desayuno, conceptos de hamburguesería, cocinas de hotel\nPor qué los compradores piden este modelo\nPlaca de acero pulido de 12 mm, cuerpo SS304\nConfigurado para su mercado: 380V 3-phase, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón sobre palet, 870 x 970 x 950 mm, 92 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8419.81.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -184,6 +190,8 @@
       "hs_code" : "8516.60",
       "applications" : "Restaurantes asiáticos, cocinas abiertas, patios de comidas"
     },
+    "use" : [ "restaurant" ],
+    "content" : "1 puesto de wok, 8 kW de inducción\nDónde se usa\nRestaurantes asiáticos, cocinas abiertas, food courts\nPor qué los compradores piden este modelo\nSS304, encimera de vitrocerámica\nConfigurado para su mercado: 380V 3-phase, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 570 x 670 x 950 mm, 58 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8516.60.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -212,6 +220,8 @@
       "hs_code" : "8514.10",
       "applications" : "Cocinas de hotel, producción central, venta de panadería"
     },
+    "use" : [ "bakery", "hotel", "central", "retail" ],
+    "content" : "6 × 1/1 GN, convección + vapor\nDónde se usa\nCocinas de hotel, producción central, venta de panadería\nPor qué los compradores piden este modelo\nCámara y puerta SS304, doble vidrio\nConfigurado para su mercado: 380V 3-phase 50/60Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 990 x 890 x 1150 mm, 145 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8514.10.\nPlazo de entrega: 35 días tras el depósito y la aprobación del arte. Pedido mínimo: 2 unidades. Certificación: CE, LFGB.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -240,6 +250,8 @@
       "hs_code" : "8514.10",
       "applications" : "Panaderías, obradores de pastelería, comedores"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "10 × 1/1 GN o 10 bandejas de 600×400\nDónde se usa\nPanaderías, cocinas de pastelería, comedores\nPor qué los compradores piden este modelo\nCámara SS304, ventilador reversible\nConfigurado para su mercado: 380V 3-phase, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1150 x 1050 x 1350 mm, 205 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8514.10.\nPlazo de entrega: 35 días tras el depósito y la aprobación del arte. Pedido mínimo: 2 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -268,6 +280,8 @@
       "hs_code" : "8514.10",
       "applications" : "Panaderías industriales, líneas de masa congelada, producción de pizza"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Cinta de 600 mm, 3 zonas independientes\nDónde se usa\nPanaderías industriales, líneas de masa congelada, producción de pizza\nPor qué los compradores piden este modelo\nTúnel SS304, paneles aislantes\nConfigurado para su mercado: 380V 3-phase 50/60Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Dos cajas de contrachapado, 2200 x 1500 x 1800 mm cada una.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8514.10.\nPlazo de entrega: 45 días tras el depósito y la aprobación del arte. Pedido mínimo: 1 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -296,6 +310,8 @@
       "hs_code" : "8418.50",
       "applications" : "Cocinas de restaurante, salas de preparación, cámaras frías de hotel"
     },
+    "use" : [ "hotel", "restaurant", "central", "retail" ],
+    "content" : "1200 L, 2–8 °C\nDónde se usa\nCocinas de restaurante, salas de preparación, cámaras de hotel\nPor qué los compradores piden este modelo\nExterior SS304, refrigerante R290\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1440 x 820 x 2070 mm, 205 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8418.50.\nPlazo de entrega: 30 días tras el depósito y la aprobación del arte. Pedido mínimo: 3 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -324,6 +340,8 @@
       "hs_code" : "8418.50",
       "applications" : "Estaciones de preparación bajo encimera, bares, cocinas pequeñas"
     },
+    "use" : [ "restaurant", "central" ],
+    "content" : "400 L, -18 °C\nDónde se usa\nEstaciones de preparación bajo encimera, bares, cocinas pequeñas\nPor qué los compradores piden este modelo\nSuperior y exterior SS304\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1600 x 800 x 950 mm, 118 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8418.50.\nPlazo de entrega: 30 días tras el depósito y la aprobación del arte. Pedido mínimo: 3 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -352,6 +370,8 @@
       "hs_code" : "8418.50",
       "applications" : "Cocinas centrales, operaciones cook-chill, hospitales"
     },
+    "use" : [ "central" ],
+    "content" : "40 kg de +65 °C a +3 °C en 90 min\nDónde se usa\nCocinas centrales, líneas cook-chill, hospitales\nPor qué los compradores piden este modelo\nCámara SS304, R290\nConfigurado para su mercado: 380V 3-phase, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1100 x 950 x 1550 mm, 240 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8418.50.\nPlazo de entrega: 40 días tras el depósito y la aprobación del arte. Pedido mínimo: 1 unidades. Certificación: CE, HACCP compliant.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -380,6 +400,8 @@
       "hs_code" : "8418.50",
       "applications" : "Pastelería, mostradores de charcutería, bufés de desayuno de hotel"
     },
+    "use" : [ "bakery", "hotel", "restaurant" ],
+    "content" : "380 L, 2–8 °C, 3 estantes\nDónde se usa\nPastelerías, mostradores de deli, desayunos buffet de hotel\nPor qué los compradores piden este modelo\nBase SS304, vidrio templado\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1300 x 800 x 1350 mm, 160 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8418.50.\nPlazo de entrega: 30 días tras el depósito y la aprobación del arte. Pedido mínimo: 3 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -408,6 +430,8 @@
       "hs_code" : "8438.10",
       "applications" : "Panaderías, pastelerías, cocinas de hotel"
     },
+    "use" : [ "bakery", "hotel", "retail" ],
+    "content" : "Cuba de 30 L, 3 velocidades + variable\nDónde se usa\nPanaderías, pastelerías, cocinas de hotel\nPor qué los compradores piden este modelo\nCuerpo de hierro fundido, cuba y útiles SS304\nConfigurado para su mercado: 380V 3-phase, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 800 x 700 x 1300 mm, 165 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8438.10.\nPlazo de entrega: 30 días tras el depósito y la aprobación del arte. Pedido mínimo: 3 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -436,6 +460,8 @@
       "hs_code" : "8438.50",
       "applications" : "Mostradores de charcutería, carnicerías, restaurantes de hotpot"
     },
+    "use" : [ "restaurant", "retail" ],
+    "content" : "Cuchilla de 300 mm, grosor 0–12 mm\nDónde se usa\nMostradores de deli, carnicerías, restaurantes de hotpot\nPor qué los compradores piden este modelo\nAleación de aluminio anodizado, cuchilla endurecida\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 700 x 600 x 560 mm, 48 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8438.50.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -464,6 +490,8 @@
       "hs_code" : "8438.60",
       "applications" : "Cocinas centrales, comedores, preparación de ensaladas"
     },
+    "use" : [ "central" ],
+    "content" : "300–500 kg/h con 5 discos\nDónde se usa\nCocinas centrales, comedores, preparación de ensaladas\nPor qué los compradores piden este modelo\nAluminio anodizado, tolva SS304\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 600 x 560 x 980 mm, 63 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8438.60.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -492,6 +520,8 @@
       "hs_code" : "8422.19",
       "applications" : "Restaurantes, hoteles, comedores de personal"
     },
+    "use" : [ "hotel", "restaurant", "central" ],
+    "content" : "60 cestas/hora, cesta de 500×500 mm\nDónde se usa\nRestaurantes, hoteles, comedores de personal\nPor qué los compradores piden este modelo\nSS304, puerta de doble pared\nConfigurado para su mercado: 380V 3-phase, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 800 x 850 x 1540 mm, 120 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8422.19.\nPlazo de entrega: 30 días tras el depósito y la aprobación del arte. Pedido mínimo: 3 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -520,6 +550,8 @@
       "hs_code" : "8422.19",
       "applications" : "Bares, cafeterías, banquetes de hotel"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "30 cestas/hora, cesta de 400×400 mm\nDónde se usa\nBares, cafeterías, banquetes de hotel\nPor qué los compradores piden este modelo\nSS304\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 580 x 640 x 930 mm, 60 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8422.19.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -548,6 +580,8 @@
       "hs_code" : "7326.90",
       "applications" : "Zonas de preparación, lavado, equipamiento de cocina"
     },
+    "use" : [ "central" ],
+    "content" : "Carga de 150 kg distribuida\nDónde se usa\nZonas de preparación, zonas de lavado, equipamiento de cocina\nPor qué los compradores piden este modelo\nSS304, encimera de 1,2 mm, patas de tubo cuadrado\nConfigurado para su mercado: sin conexión eléctrica, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 1850 x 750 x 200 mm, 41 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 7326.90.\nPlazo de entrega: 20 días tras el depósito y la aprobación del arte. Pedido mínimo: 10 unidades. Certificación: Food-contact SS304.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -576,6 +610,8 @@
       "hs_code" : "7326.90",
       "applications" : "Líneas de preparación, estanterías, mostradores de paso"
     },
+    "use" : [ "central" ],
+    "content" : "Carga de 40 kg\nDónde se usa\nLíneas de preparación, muros de almacenaje, mostradores pasantes\nPor qué los compradores piden este modelo\nSS304, 1,0 mm, acabado cepillado\nConfigurado para su mercado: sin conexión eléctrica, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 1250 x 350 x 120 mm, 10 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 7326.90.\nPlazo de entrega: 20 días tras el depósito y la aprobación del arte. Pedido mínimo: 20 unidades. Certificación: Food-contact SS304.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -604,6 +640,8 @@
       "hs_code" : "7323.93",
       "applications" : "Desayuno de hotel, banquetes, catering de eventos"
     },
+    "use" : [ "hotel" ],
+    "content" : "9 L, compatible con GN 1/1\nDónde se usa\nDesayunos de hotel, banquetes, catering de eventos\nPor qué los compradores piden este modelo\nSS304, pulido espejo, tapa abatible\nConfigurado para su mercado: 220V (electric option), con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 580 x 580 x 340 mm, 11 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 7323.93.\nPlazo de entrega: 20 días tras el depósito y la aprobación del arte. Pedido mínimo: 20 unidades. Certificación: LFGB, FDA.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -632,6 +670,8 @@
       "hs_code" : "8516.60",
       "applications" : "Bufés de hotel, comedores, líneas de catering"
     },
+    "use" : [ "hotel", "central" ],
+    "content" : "4 bandejas GN1/1, calor húmedo o seco\nDónde se usa\nBuffets de hotel, comedores, líneas de catering\nPor qué los compradores piden este modelo\nSS304, protector de estornudos de vidrio templado\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Caja de contrachapado, 1600 x 800 x 950 mm, 98 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8516.60.\nPlazo de entrega: 25 días tras el depósito y la aprobación del arte. Pedido mínimo: 5 unidades. Certificación: CE, LFGB.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -660,6 +700,8 @@
       "hs_code" : "8516.60",
       "applications" : "Líneas de bufet, cafeterías, comida rápida"
     },
+    "use" : [ "hotel", "restaurant", "retail" ],
+    "content" : "10 L, termostato 30–90 °C\nDónde se usa\nLíneas de buffet, cafeterías, servicio de comida rápida\nPor qué los compradores piden este modelo\nSS304, tapa con bisagra, grifo opcional\nConfigurado para su mercado: 220–240V 50Hz, con enchufe e idioma del manual correspondientes.\nEmbalaje marítimo: Cartón, 400 x 400 x 500 mm, 12.5 kg brutos.\nDocumentos por envío: declaración de conformidad, informes de ensayo, lista de empaque y código HS 8516.60.\nPlazo de entrega: 20 días tras el depósito y la aprobación del arte. Pedido mínimo: 20 unidades. Certificación: LFGB.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -688,6 +730,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno combinado eléctrico de una capa y una bandeja (LKB-101JX).\nDimensiones exteriores: 900*575*365mm\nInterior: 610*440*160mm\nRango de temperatura: 0—300℃\nPotencia: 3.5KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 452
   }, {
@@ -716,6 +760,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de una capa y una bandeja (LKB-101J).\nDimensiones exteriores: 900*595*450mm\nInterior: 620*410*155mm\nRango de temperatura: 0-300℃\nPotencia: 3.5KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -744,6 +790,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de dos capas y dos bandejas (LKB-202J).\nDimensiones exteriores: 900*595*915mm\nInterior: 620*410*155mm\nRango de temperatura: 0-300℃\nPotencia: 7KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 666
   }, {
@@ -772,6 +820,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de tres capas y tres bandejas (LKB-303J).\nDimensiones exteriores: 900*600*1260mm\nInterior: 620*410*155mm\nRango de temperatura: 0-300℃\nPotencia: 10KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -800,6 +850,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de una capa y dos bandejas (LKB-102D).\nDimensiones exteriores: 1240*810*575mm\nInterior: 850*640*205mm\nRango de temperatura: 0-400℃\nPotencia: 6.6KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -828,6 +880,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de dos capas y cuatro bandejas (LKB-204D).\nDimensiones exteriores: 1240*810*1100mm\nInterior: 850*630*205mm\nRango de temperatura: 0-400℃\nPotencia: 13.2KW\nVoltaje: 380V(可定制220V)\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 844
   }, {
@@ -856,6 +910,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de tres capas y seis bandejas (LKB-306D).\nDimensiones exteriores: 1240*810*1500mm\nInterior: 850*640*205mm\nRango de temperatura: 0-400℃\nPotencia: 19.8KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 447
   }, {
@@ -884,6 +940,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de tres capas y nueve bandejas (LKB-309D).\nDimensiones exteriores: 1700*810*1630mm\nInterior: 1300*620*235mm\nRango de temperatura: 0-400℃\nPotencia: 25.2KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 927
   }, {
@@ -912,6 +970,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno combinado eléctrico computerizado de una capa y una bandeja (LKB-101DX).\nDimensiones exteriores: 900*575*365mm\nInterior: 610*440*160mm\nRango de temperatura: 0-400℃\nPotencia: 3.5KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 914,
     "h" : 730
   }, {
@@ -940,6 +1000,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de una capa y una bandeja (LKB-101D).\nDimensiones exteriores: 900*595*450mm\nInterior: 620*410*155mm\nRango de temperatura: 0-400℃\nPotencia: 3.5KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 666
   }, {
@@ -968,6 +1030,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico computerizado de dos capas y dos bandejas (LKB-202D).\nDimensiones exteriores: 900*595*790mm\nInterior: 620*410*155mm\nRango de temperatura: 0-400℃\nPotencia: 7KW\nVoltaje: 220/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 666
   }, {
@@ -996,6 +1060,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico computerizado de tres capas y tres bandejas (LKB-303D).\nDimensiones exteriores: 900*600*1260mm\nInterior: 620*410*155mm\nRango de temperatura: 0-400℃\nPotencia: 10KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 923
   }, {
@@ -1024,6 +1090,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de una capa y una bandeja (YPG-101).\nDimensiones exteriores: 1030*760*600mm\nInterior: 660*580*170mm\nRango de temperatura: 0-400℃\nPotencia: 100W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1052,6 +1120,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de dos capas y dos bandejas (YPG-202).\nDimensiones exteriores: 1030*760*1150mm\nInterior: 660*580*170mm\nRango de temperatura: 0—400℃\nPotencia: 200W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1080,6 +1150,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de tres capas y tres bandejas (YPG-303).\nDimensiones exteriores: 1030*755*1580mm\nInterior: 665*580*170mm\nRango de temperatura: 0-400℃\nPotencia: 300W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 619,
     "h" : 833
   }, {
@@ -1108,6 +1180,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de una capa y dos bandejas (YPG-102).\nDimensiones exteriores: 1320*870*640mm\nInterior: 890*670*220mm\nRango de temperatura: 0-400℃\nPotencia: 100W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 791
   }, {
@@ -1136,6 +1210,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de dos capas y cuatro bandejas (YPG-204).\nDimensiones exteriores: 1320*870*1250mm\nInterior: 890*670*220mm\nRango de temperatura: 0-400℃\nPotencia: 200W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 810,
     "h" : 712
   }, {
@@ -1164,6 +1240,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de tres capas y seis bandejas (YPG-306).\nDimensiones exteriores: 1320*870*1730mm\nInterior: 890*670*225mm\nRango de temperatura: 0-400℃\nPotencia: 300W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 710,
     "h" : 960
   }, {
@@ -1192,6 +1270,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de tres capas y nueve bandejas (YPG-309).\nDimensiones exteriores: 1745*870*1730mm\nInterior: 1310*670*220mm\nRango de temperatura: 0-400℃\nPotencia: 300W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 994
   }, {
@@ -1220,6 +1300,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de una capa y tres bandejas (LKB-103D).\nDimensiones exteriores: 1700*810*580mm\nRango de temperatura: 0—400℃\nPotencia: 8.4KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 788,
     "h" : 438
   }, {
@@ -1248,6 +1330,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de una capa y tres bandejas (YPG-103).\nDimensiones exteriores: 1740*670*810mm\nInterior: 1310*670*220mm\nRango de temperatura: 0—400℃\nPotencia: 100W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 788,
     "h" : 438
   }, {
@@ -1276,6 +1360,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de dos capas y seis bandejas (YPG-206).\nDimensiones exteriores: 1740*870*1250mm\nInterior: 1310*670*220mm\nRango de temperatura: 0— 400℃\nPotencia: 200W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 771,
     "h" : 556
   }, {
@@ -1304,6 +1390,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de una capa y cuatro bandejas (YPG-104).\nDimensiones exteriores: 1740*1075*810mm\nRango de temperatura: 0—400℃\nPotencia: 130W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 832,
     "h" : 464
   }, {
@@ -1332,6 +1420,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de dos capas y ocho bandejas (YPG-208).\nDimensiones exteriores: 1740*1065*1245mm\nRango de temperatura: 0— 400℃\nPotencia: 260W\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 816,
     "h" : 589
   }, {
@@ -1360,6 +1450,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para pizza de una capa (LKB-1S).\nDimensiones exteriores: 580*530*255mm\nInterior: 420*400mm\nRango de temperatura: 0-300℃\nPotencia: 3KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1388,6 +1480,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para pizza de dos capas (LKB-2S).\nDimensiones exteriores: 580*530*510mm\nInterior: 420*400mm\nRango de temperatura: 0—300℃\nPotencia: 6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 1000
   }, {
@@ -1416,6 +1510,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para pizza de una capa (LKB-1L).\nDimensiones exteriores: 870*690*345mm\nInterior: 610*610mm\nRango de temperatura: 0—300℃\nPotencia: 4.2KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 937,
     "h" : 937
   }, {
@@ -1444,6 +1540,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para pizza de dos capas (LKB-2L).\nDimensiones exteriores: 870*690*690mm\nInterior: 610*610mm\nRango de temperatura: 0—300℃\nPotencia: 8.4KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 979,
     "h" : 979
   }, {
@@ -1472,6 +1570,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para pizza computerizado de una capa (LKB-1SD).\nDimensiones exteriores: 580*530*255mm\nInterior: 420*400mm\nRango de temperatura: 0-400℃\nPotencia: 3KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 949,
     "h" : 832
   }, {
@@ -1500,6 +1600,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para pizza computerizado de dos capas (LKB-2SD).\nDimensiones exteriores: 580*530*510mm\nInterior: 420*400*125mm\nRango de temperatura: 0—400℃\nPotencia: 6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : null,
     "h" : null
   }, {
@@ -1528,6 +1630,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de aire caliente de cinco bandejas (HD-5A).\nDimensiones exteriores: 848*740*650mm\nRango de temperatura: 0—300℃\nPotencia: 4KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1556,6 +1660,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de aire caliente de cinco bandejas (HD-5AS).\nDimensiones exteriores: 640*700*640mm\nRango de temperatura: 0—300℃\nPotencia: 4KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -1584,6 +1690,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de aire caliente de diez bandejas (HD-10A).\nDimensiones exteriores: 1200*900*1560mm\nInterior: 685*415*1150 mm\nRango de temperatura: 0—300℃\nPotencia: 19KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 784,
     "h" : 1114
   }, {
@@ -1612,6 +1720,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gratinar (HD-4A).\nDimensiones exteriores: 603*553*540mm\nRango de temperatura: 50—300℃\nPotencia: 2+2.6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 714,
     "h" : 622
   }, {
@@ -1640,6 +1750,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gratinar (HD-8A).\nDimensiones exteriores: 843*553*665mm\nRango de temperatura: 50—300℃\nPotencia: 5+3KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : null,
     "h" : null
   }, {
@@ -1668,6 +1780,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno combinado multifunción (HD-6D).\nDimensiones exteriores: 955*925*1105mm\nInterior: 340*560*560mm\nRango de temperatura: 0—250℃\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1696,6 +1810,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de una capa y dos bandejas (HD-102D).\nDimensiones exteriores: 1270*905*450mm\nRango de temperatura: 0—400℃\nPotencia: 7KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 534,
     "h" : 316
   }, {
@@ -1724,6 +1840,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de dos capas y cuatro bandejas (HD-204D).\nDimensiones exteriores: 1270*905*900mm\nRango de temperatura: 0—400℃\nPotencia: 14KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 534,
     "h" : 568
   }, {
@@ -1752,6 +1870,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de tres capas y seis bandejas (HD-306D).\nDimensiones exteriores: 1270*905*1350mm\nRango de temperatura: 0—400℃\nPotencia: 21KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 534,
     "h" : 670
   }, {
@@ -1780,6 +1900,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de gas de tres capas y nueve bandejas (HD-309RQ).\nDimensiones exteriores: 1700*1150*2080mm\nInterior: 1300*900*300mm\nRango de temperatura: 0—400℃\nPotencia: 300W\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 828,
     "h" : 964
   }, {
@@ -1808,6 +1930,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de una capa y dos bandejas (línea premium) (HD-102HD).\nDimensiones exteriores: 1270*900*640mm\nRango de temperatura: 0—400℃\nPotencia: 4.2KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 443
   }, {
@@ -1836,6 +1960,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de dos capas y cuatro bandejas (línea premium) (HD-204HD).\nDimensiones exteriores: 1270*900*1480mm\nRango de temperatura: 0—400℃\nPotencia: 8.4KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 448
   }, {
@@ -1864,6 +1990,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno eléctrico de tres capas y seis bandejas (línea premium) (HD-306HD).\nDimensiones exteriores: 1270*900*1960mm\nRango de temperatura: 0—400℃\nPotencia: 12.6KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 502
   }, {
@@ -1892,6 +2020,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Serie Yaoying: Horno eléctrico de una capa y dos bandejas (YY-102D).\nDimensiones exteriores: 1270*1040*600\nRango de temperatura: 0—400℃\nPotencia: 7.02KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1920,6 +2050,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Serie Yaoying: Horno eléctrico de dos capas y cuatro bandejas (YY-204D).\nDimensiones exteriores: 1270*1040*1555\nRango de temperatura: 0—400℃\nPotencia: 14.04KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1948,6 +2080,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Serie Yaoying: Horno eléctrico de tres capas y seis bandejas (YY-306D).\nDimensiones exteriores: 1270*1040*1760\nRango de temperatura: 0—400℃\nPotencia: 21.06KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1976,6 +2110,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Serie Yaoying: Horno de gas de una capa y dos bandejas (YPG-102YY).\nDimensiones exteriores: 1280*1040*690\nRango de temperatura: 0—400℃\nPotencia: 0.1KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2004,6 +2140,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Serie Yaoying: Horno de gas de dos capas y cuatro bandejas (YPG-204YY).\nDimensiones exteriores: 1280*1040*1630\nRango de temperatura: 0—400℃\nPotencia: 0.2KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2032,6 +2170,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Serie Yaoying: Horno de gas de tres capas y seis bandejas (YPG-306YY).\nDimensiones exteriores: 1280*1040*1865\nRango de temperatura: 0—400℃\nPotencia: 0.3KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2060,6 +2200,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de aire caliente de cinco bandejas (HD-RHS).\nDimensiones exteriores: 980*1330*850mm\nPotencia: 9KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2088,6 +2230,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno de aire caliente de cinco bandejas (HD-5D).\nDimensiones exteriores: 1240*780*690mm\nRango de temperatura: 0—300℃\nPotencia: 9.5KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 499
   }, {
@@ -2116,6 +2260,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de ocho niveles (ZZ-8A).\nDimensiones exteriores: 500*735*1195mm\nPotencia: 2.6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2144,6 +2290,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de diez niveles (ZZ-10A).\nDimensiones exteriores: 500*735*1371mm\nPotencia: 2.6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 550,
     "h" : 824
   }, {
@@ -2172,6 +2320,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de 13 niveles (ZZ-13A).\nDimensiones exteriores: 500*735*1630mm\nPotencia: 2.6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 550,
     "h" : 824
   }, {
@@ -2200,6 +2350,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de 16 niveles (ZZ-16A).\nDimensiones exteriores: 500*735*1900mm\nPotencia: 2.6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 936,
     "h" : 1404
   }, {
@@ -2228,6 +2380,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de 26 niveles (ZZ-26A).\nDimensiones exteriores: 1020*735*1630mm\nPotencia: 2.8KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 550,
     "h" : 824
   }, {
@@ -2256,6 +2410,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de 32 niveles (ZZ-32A).\nDimensiones exteriores: 1020*735*1900mm\nPotencia: 2.8KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 721
   }, {
@@ -2284,6 +2440,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de 16 niveles (HD-16P).\nDimensiones exteriores: 600*885*1960mm\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 590,
     "h" : 1048
   }, {
@@ -2312,6 +2470,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, producción central, líneas de masa congelada"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "Fermentadora de 32 niveles (HD-32P).\nDimensiones exteriores: 1115*890*1960mm\nPotencia: 1KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 501
   }, {
@@ -2340,6 +2500,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Amasadora H20 (H20).\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 583
   }, {
@@ -2368,6 +2530,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Amasadora H30 (H30).\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 582
   }, {
@@ -2396,6 +2560,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Amasadora H40 (H40).\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 582
   }, {
@@ -2424,6 +2590,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Amasadora H60 (H60).\nVoltaje: 68 L  额定电压: 380V 输入功率:3.5KW 防水等级： IPXI  保险丝额定电流: 10A\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 643,
     "h" : 964
   }, {
@@ -2452,6 +2620,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Batidora planetaria B10 (B10).\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 611,
     "h" : 648
   }, {
@@ -2480,6 +2650,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Batidora planetaria B15 (B15).\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : null,
     "h" : null
   }, {
@@ -2508,6 +2680,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Batidora planetaria B20 (B20).\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 571,
     "h" : 640
   }, {
@@ -2536,6 +2710,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Batidora planetaria B30 (B30).\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : null,
     "h" : null
   }, {
@@ -2564,6 +2740,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Batidora planetaria B40 (B40).\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 395,
     "h" : 550
   }, {
@@ -2592,6 +2770,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para olla de piedra de una capa (SG-101D).\nDimensiones exteriores: 900*600*600mm\nInterior: 620*410*300mm\nRango de temperatura: 0-300℃\nPotencia: 3.5KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 1399
   }, {
@@ -2620,6 +2800,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para olla de piedra con control de mando de dos capas (SG-202D).\nDimensiones exteriores: 900*600*1415mm\nInterior: 620*410*400mm\nRango de temperatura: 0-300℃\nPotencia: 7KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2648,6 +2830,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para olla de piedra con panel analógico de dos capas (SG-204D).\nDimensiones exteriores: 1240*810*1500mm\nInterior: 850*630*400mm\nRango de temperatura: 0-400℃\nPotencia: 13.2KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2676,6 +2860,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para olla de piedra con panel analógico de tres capas (SG-306D).\nDimensiones exteriores: 1240*810*1800mm\nInterior: 850*630*300mm\nRango de temperatura: 0-400℃\nPotencia: 19.8KW\nVoltaje: 380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2704,6 +2890,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para olla de piedra computerizado de una capa (SG-102D).\nDimensiones exteriores: 1240*810*750mm\nInterior: 850*630*400mm\nRango de temperatura: 0—400℃\nPotencia: 6.6KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 561
   }, {
@@ -2732,6 +2920,8 @@
       "hs_code" : "",
       "applications" : "Restaurantes, hoteles, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Asador de pollos (K12).\nDimensiones exteriores: 810*610*660mm\nRango de temperatura: 0—300℃\nPotencia: 4.5KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 550,
     "h" : 405
   }, {
@@ -2760,6 +2950,8 @@
       "hs_code" : "",
       "applications" : "Restaurantes, hoteles, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Asador de pollos (K16).\nDimensiones exteriores: 1010*610*700mm\nRango de temperatura: 0—300℃\nPotencia: 6KW\nVoltaje: 220V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 443
   }, {
@@ -2788,6 +2980,8 @@
       "hs_code" : "",
       "applications" : "Restaurantes, hoteles, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Horno parrilla para pescado de una capa (KY-1).\nDimensiones exteriores: 880*550*560mm\nRango de temperatura: 0—400℃\nPotencia: 7.2KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 442
   }, {
@@ -2816,6 +3010,8 @@
       "hs_code" : "",
       "applications" : "Restaurantes, hoteles, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Horno parrilla para pescado de dos capas (KY-2).\nDimensiones exteriores: 880*550*1130mm\nRango de temperatura: 0—400℃\nPotencia: 14.4KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 456
   }, {
@@ -2844,6 +3040,8 @@
       "hs_code" : "",
       "applications" : "Panaderías, restaurantes, hoteles, cocinas centrales"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Horno para tortas de sésamo (QZ-101D).\nDimensiones exteriores: 800*900*550mm\nRango de temperatura: 0—400℃\nPotencia: 4KW\nVoltaje: 220V/380V\nPrecio bajo cotización: indíquenos mercado, cantidad y certificaciones para recibir una cotización en un día hábil.",
     "w" : 1000,
     "h" : 436
   } ]

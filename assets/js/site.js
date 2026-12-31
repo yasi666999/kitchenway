@@ -21,12 +21,111 @@
   if (menu) menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && body.classList.contains('menu-open')) setMenu(false); });
 
+  /* Inquiry list (enquiry basket): shared across pages via localStorage 'kw_rfq_items' */
+  var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var RFQ_KEY = 'kw_rfq_items';
+  var RT = {
+    en: { list: 'Inquiry list', add: 'Add to inquiry list', added: 'Added ✓', selected: 'Selected models', qty: 'Qty', remove: 'Remove', clear: 'Clear all' },
+    es: { list: 'Lista de consulta', add: 'Añadir a la solicitud', added: 'Añadido ✓', selected: 'Modelos seleccionados', qty: 'Cantidad', remove: 'Quitar', clear: 'Vaciar' },
+    ar: { list: 'قائمة الطلب', add: 'أضف إلى الطلب', added: 'تمت الإضافة ✓', selected: 'الطرازات المختارة', qty: 'الكمية', remove: 'إزالة', clear: 'مسح الكل' },
+    ru: { list: 'Список запроса', add: 'Добавить в запрос', added: 'Добавлено ✓', selected: 'Выбранные модели', qty: 'Кол-во', remove: 'Убрать', clear: 'Очистить' },
+    zh: { list: '询价单', add: '加入询价单', added: '已加入 ✓', selected: '已选型号', qty: '数量', remove: '移除', clear: '清空' }
+  }[lang] || { list: 'Inquiry list', add: 'Add to inquiry list', added: 'Added ✓', selected: 'Selected models', qty: 'Qty', remove: 'Remove', clear: 'Clear all' };
+
+  function rfqEsc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function rfqList() { try { var a = JSON.parse(localStorage.getItem(RFQ_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function rfqStore(list) { try { localStorage.setItem(RFQ_KEY, JSON.stringify(list)); } catch (e) { } }
+  function rfqHas(sku) { return rfqList().some(function (i) { return i.sku === sku; }); }
+  function rfqAdd(item) { if (!item || !item.sku || rfqHas(item.sku)) { rfqSync(); return; } var l = rfqList(); l.push(item); rfqStore(l); rfqSync(); }
+  function rfqRemove(sku) { rfqStore(rfqList().filter(function (i) { return i.sku !== sku; })); }
+  function rfqClear() { try { localStorage.removeItem(RFQ_KEY); } catch (e) { } rfqSync(); }
+  function rfqHref() {
+    var p = location.pathname;
+    var prefix = /\/(products|blog)\/[^/]*$/.test(p) ? '../' : '';
+    return prefix + 'request-a-quote.html';
+  }
+  function rfqSync() {
+    var list = rfqList(), n = list.length;
+    var fab = document.getElementById('kw-rfq-fab');
+    if (n > 0) {
+      if (!fab) { fab = document.createElement('a'); fab.id = 'kw-rfq-fab'; fab.className = 'rfq-fab'; document.body.appendChild(fab); }
+      fab.href = rfqHref() + '#rfq-selected';
+      fab.innerHTML = '<b>' + n + '</b> ' + rfqEsc(RT.list);
+      fab.setAttribute('aria-label', RT.list + ' (' + n + ')');
+    } else if (fab) { fab.remove(); }
+    Array.prototype.forEach.call(document.querySelectorAll('[data-add-rfq]'), function (b) {
+      var sku = b.getAttribute('data-sku');
+      var inList = list.some(function (i) { return i.sku === sku; });
+      if (!b.getAttribute('data-label-add')) b.setAttribute('data-label-add', b.textContent.trim());
+      var addLabel = b.getAttribute('data-label-add') || RT.add;
+      var addedLabel = b.getAttribute('data-label-added') || RT.added;
+      b.classList.toggle('is-added', inList);
+      b.setAttribute('aria-pressed', inList ? 'true' : 'false');
+      b.textContent = inList ? addedLabel : addLabel;
+    });
+    renderSelected();
+  }
+  function renderSelected() {
+    var qfEl = document.getElementById('qform');
+    var box = document.getElementById('rfq-selected');
+    if (!qfEl) return;
+    var list = rfqList();
+    if (!list.length) { if (box) box.remove(); return; }
+    if (!box) {
+      box = document.createElement('div');
+      box.id = 'rfq-selected';
+      box.className = 'rfq-items';
+      qfEl.insertBefore(box, qfEl.firstChild);
+    }
+    box.innerHTML = '';
+    var hd = document.createElement('div');
+    hd.className = 'rfq-items__head';
+    hd.innerHTML = '<strong>' + rfqEsc(RT.selected) + ' (' + list.length + ')</strong>';
+    var clr = document.createElement('button');
+    clr.type = 'button'; clr.className = 'rfq-items__clear'; clr.textContent = RT.clear;
+    clr.addEventListener('click', function () { rfqClear(); });
+    hd.appendChild(clr);
+    box.appendChild(hd);
+    list.forEach(function (it) {
+      var row = document.createElement('div');
+      row.className = 'rfq-item';
+      var nm = document.createElement('div');
+      nm.className = 'rfq-item__name';
+      nm.innerHTML = '<b>' + rfqEsc(it.sku) + '</b> ' + rfqEsc(it.name || '');
+      var qty = document.createElement('input');
+      qty.type = 'text'; qty.className = 'rfq-item__qty'; qty.placeholder = RT.qty; qty.value = it.qty || '';
+      qty.setAttribute('aria-label', RT.qty + ' ' + (it.sku || ''));
+      qty.addEventListener('input', function () {
+        var l = rfqList();
+        l.forEach(function (x) { if (x.sku === it.sku) x.qty = qty.value.trim(); });
+        rfqStore(l);
+      });
+      var rm = document.createElement('button');
+      rm.type = 'button'; rm.className = 'rfq-item__rm'; rm.textContent = '×';
+      rm.setAttribute('aria-label', RT.remove + ' ' + (it.sku || ''));
+      rm.addEventListener('click', function () { rfqRemove(it.sku); });
+      row.appendChild(nm); row.appendChild(qty); row.appendChild(rm);
+      box.appendChild(row);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-add-rfq]');
+    if (!b) return;
+    e.preventDefault();
+    var sku = b.getAttribute('data-sku');
+    if (!sku) return;
+    if (rfqHas(sku)) rfqRemove(sku);
+    else rfqAdd({ sku: sku, name: b.getAttribute('data-name') || '', qty: '' });
+  });
+  window.KW_RFQ = { list: rfqList, has: rfqHas, add: rfqAdd, remove: rfqRemove, clear: rfqClear, sync: rfqSync, labels: RT };
+  rfqSync();
+
+
 
   /* Inquiry form: posts to the Java API (POST /api/rfq), then uploads attachments
      (POST /api/rfq/{refNo}/files). Falls back to mailto when the API is unreachable. */
   var qf = document.getElementById('qform');
   if (qf) {
-    var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
     var statusEl = document.getElementById('qform-status');
     var T = {
       en: { sending: 'Sending…', ok: 'Thank you — your request is in.', ref: 'Reference:', fallback: 'The request service is unreachable right now. Opening your email app instead…' },
@@ -66,6 +165,10 @@
         requirements: req, lang: lang || 'en', source: 'website', source_url: location.href,
         kw_website: get('kw_website')
       };
+      var basket = rfqList().slice(0, 20);
+      if (basket.length) {
+        payload.items = basket.map(function (i) { return { sku: i.sku, product_name: i.name || i.sku, qty: i.qty || '' }; });
+      }
       var btn = qf.querySelector('button[type="submit"]');
       var filesInput = qf.querySelector('[name="files"]');
       var files = filesInput && filesInput.files ? Array.prototype.slice.call(filesInput.files).slice(0, 3) : [];
@@ -94,6 +197,7 @@
         return chain.then(function () {
           setStatus((res.message || T.ok) + ' ' + T.ref + ' ' + res.ref_no, 'ok');
           qf.reset();
+          rfqClear();
           if (btn) btn.disabled = false;
         });
       }).catch(function () {
@@ -228,4 +332,219 @@
     window.addEventListener('resize', upd);
     upd();
   });
+})();
+
+/* ==========================================================================
+   Framework layer (2027-01): mega menu, header search overlay, sticky header,
+   mobile category links, recently-viewed recorder.
+   ========================================================================== */
+(function () {
+  var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var scriptEl = document.currentScript;
+  var SITE = scriptEl && scriptEl.src ? scriptEl.src.replace(/assets\/js\/site\.js.*$/, '') : (location.origin + '/');
+  var LP = lang === 'en' ? '' : lang + '/';
+  var T = {
+    en: { lines: 'Product lines', apps: 'Shop by application', brands: 'Brands', all: 'All products', search: 'Search', ph: 'Search model, name or spec…', popular: 'Popular searches', close: 'Close', cats: 'Product lines',
+      use: { bakery: 'Bakeries & pastry', hotel: 'Hotels & catering', restaurant: 'Restaurants', central: 'Central kitchens', retail: 'Retail & deli' } },
+    es: { lines: 'Líneas de producto', apps: 'Comprar por aplicación', brands: 'Marcas', all: 'Todos los productos', search: 'Buscar', ph: 'Buscar modelo, nombre o especificación…', popular: 'Búsquedas frecuentes', close: 'Cerrar', cats: 'Líneas de producto',
+      use: { bakery: 'Panaderías y pastelería', hotel: 'Hoteles y catering', restaurant: 'Restaurantes', central: 'Cocinas centrales', retail: 'Comercio y charcutería' } },
+    ar: { lines: 'خطوط المنتجات', apps: 'تسوّق حسب الاستخدام', brands: 'العلامات', all: 'كل المنتجات', search: 'بحث', ph: 'ابحث عن طراز أو اسم أو مواصفة…', popular: 'الأكثر بحثًا', close: 'إغلاق', cats: 'خطوط المنتجات',
+      use: { bakery: 'المخابز والحلويات', hotel: 'الفنادق والتموين', restaurant: 'المطاعم', central: 'المطابخ المركزية', retail: 'التجزئة والأغذية' } },
+    ru: { lines: 'Линейки продукции', apps: 'По применению', brands: 'Бренды', all: 'Вся продукция', search: 'Поиск', ph: 'Модель, название или характеристика…', popular: 'Популярные запросы', close: 'Закрыть', cats: 'Линейки продукции',
+      use: { bakery: 'Пекарни и кондитерские', hotel: 'Отели и кейтеринг', restaurant: 'Рестораны', central: 'Центральные кухни', retail: 'Ритейл и деликатесы' } },
+    zh: { lines: '产品线', apps: '按应用场景选购', brands: '品牌', all: '全部产品', search: '搜索', ph: '搜索型号、名称或规格…', popular: '热门搜索', close: '关闭', cats: '产品线',
+      use: { bakery: '烘焙与糕点', hotel: '酒店与宴会', restaurant: '餐厅', central: '中央厨房', retail: '零售与熟食' } }
+  }[lang] || { lines: 'Product lines', apps: 'Shop by application', brands: 'Brands', all: 'All products', search: 'Search', ph: 'Search model, name or spec…', popular: 'Popular searches', close: 'Close', cats: 'Product lines', use: { bakery: 'Bakeries & pastry', hotel: 'Hotels & catering', restaurant: 'Restaurants', central: 'Central kitchens', retail: 'Retail & deli' } };
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function imgUrl(p) { return SITE + String(p || '').replace(/^\.\.\//, ''); }
+
+  var dataPromise = null;
+  function getData() {
+    if (!dataPromise) {
+      dataPromise = fetch(SITE + 'assets/data/products' + (lang === 'en' ? '' : '.' + lang) + '.json')
+        .then(function (r) { return r.json(); })
+        .catch(function () { return { categories: [], brands: [], products: [] }; });
+    }
+    return dataPromise;
+  }
+
+  /* ---------- recently viewed recorder (product pages carry body[data-sku]) ---------- */
+  var bodySku = document.body.getAttribute('data-sku');
+  if (bodySku) {
+    try {
+      var rec = JSON.parse(localStorage.getItem('kw_recent') || '[]');
+      if (!Array.isArray(rec)) rec = [];
+      rec = rec.filter(function (s) { return s && s !== bodySku; });
+      rec.unshift(bodySku);
+      localStorage.setItem('kw_recent', JSON.stringify(rec.slice(0, 8)));
+    } catch (e) { }
+  }
+
+  /* ---------- header: sticky shrink ---------- */
+  var hdr = document.querySelector('.hdr');
+  if (!hdr) return;
+  function onScroll() { hdr.classList.toggle('is-scrolled', (window.scrollY || window.pageYOffset || 0) > 40); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- mega menu ---------- */
+  var prodLink = null, brandLink = null;
+  Array.prototype.forEach.call(document.querySelectorAll('.nav a'), function (a) {
+    var h = a.getAttribute('href') || '';
+    if (/products\.html$/.test(h)) prodLink = a;
+    if (/brands\.html$/.test(h)) brandLink = a;
+  });
+  var mega = document.createElement('div');
+  mega.className = 'mega';
+  mega.id = 'kw-mega';
+  mega.setAttribute('aria-hidden', 'true');
+  hdr.appendChild(mega);
+  var megaKind = '', closeTimer = null;
+
+  function megaProducts(data) {
+    var cats = data.categories || [], brands = data.brands || [];
+    var catsHtml = cats.map(function (c) {
+      return '<a class="mega__cat" href="' + LP + 'products.html?cat=' + encodeURIComponent(c.slug) + '">' +
+        (c.image ? '<img src="' + esc(imgUrl(c.image)) + '" alt="" loading="lazy">' : '') +
+        '<span><strong>' + esc(c.name) + '</strong><b>' + esc(c.count) + '</b></span></a>';
+    }).join('');
+    var useHtml = ['bakery', 'hotel', 'restaurant', 'central', 'retail'].map(function (k) {
+      return '<a href="' + LP + 'products.html?use=' + k + '">' + esc(T.use[k] || k) + '</a>';
+    }).join('');
+    var brandHtml = brands.map(function (b) {
+      return '<a href="' + LP + 'products.html?brand=' + encodeURIComponent(b.slug) + '">' + esc(b.name) + '</a>';
+    }).join('');
+    return '<div class="mega__in">' +
+      '<div class="mega__main"><p class="mega__label">' + esc(T.lines) + '</p><div class="mega__grid">' + catsHtml + '</div></div>' +
+      '<div class="mega__side"><p class="mega__label">' + esc(T.apps) + '</p><div class="mega__links">' + useHtml + '</div>' +
+      '<p class="mega__label">' + esc(T.brands) + '</p><div class="mega__links">' + brandHtml + '</div>' +
+      '<a class="mega__all" href="' + LP + 'products.html">' + esc(T.all) + ' <span aria-hidden="true">→</span></a></div></div>';
+  }
+  function megaBrands(data) {
+    var brands = data.brands || [];
+    var items = brands.map(function (b) {
+      return '<a class="mega__brand" href="' + LP + 'products.html?brand=' + encodeURIComponent(b.slug) + '">' +
+        (b.image ? '<img src="' + esc(imgUrl(b.image)) + '" alt="" loading="lazy">' : '') +
+        '<span><strong>' + esc(b.name) + '</strong><em>' + esc(b.count) + '</em></span></a>';
+    }).join('');
+    return '<div class="mega__in"><div class="mega__main"><p class="mega__label">' + esc(T.brands) + '</p><div class="mega__brands">' + items + '</div></div>' +
+      '<div class="mega__side"><a class="mega__all" href="' + LP + 'brands.html">' + esc(T.brands) + ' <span aria-hidden="true">→</span></a></div></div>';
+  }
+  function openMega(kind) {
+    if (!kind) return;
+    clearTimeout(closeTimer);
+    if (megaKind === kind && mega.classList.contains('is-open')) return;
+    megaKind = kind;
+    if (prodLink) prodLink.setAttribute('aria-expanded', kind === 'products' ? 'true' : 'false');
+    if (brandLink) brandLink.setAttribute('aria-expanded', kind === 'brands' ? 'true' : 'false');
+    mega.innerHTML = '<div class="mega__in mega__loading">…</div>';
+    mega.classList.add('is-open');
+    mega.setAttribute('aria-hidden', 'false');
+    getData().then(function (data) {
+      if (megaKind !== kind) return;
+      mega.innerHTML = kind === 'products' ? megaProducts(data) : megaBrands(data);
+    });
+  }
+  function closeMega() {
+    mega.classList.remove('is-open');
+    mega.setAttribute('aria-hidden', 'true');
+    megaKind = '';
+    if (prodLink) prodLink.setAttribute('aria-expanded', 'false');
+    if (brandLink) brandLink.setAttribute('aria-expanded', 'false');
+  }
+  function scheduleClose() { clearTimeout(closeTimer); closeTimer = setTimeout(closeMega, 140); }
+  [[prodLink, 'products'], [brandLink, 'brands']].forEach(function (pair) {
+    var a = pair[0], kind = pair[1];
+    if (!a) return;
+    a.setAttribute('aria-haspopup', 'true');
+    a.setAttribute('aria-expanded', 'false');
+    a.setAttribute('aria-controls', 'kw-mega');
+    a.addEventListener('mouseenter', function () { openMega(kind); });
+    a.addEventListener('focus', function () { openMega(kind); });
+    a.addEventListener('mouseleave', scheduleClose);
+  });
+  mega.addEventListener('mouseenter', function () { clearTimeout(closeTimer); });
+  mega.addEventListener('mouseleave', scheduleClose);
+  mega.addEventListener('focusout', function (e) { if (!mega.contains(e.relatedTarget)) scheduleClose(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMega(); });
+  document.addEventListener('click', function (e) { if (!mega.contains(e.target) && e.target !== prodLink && e.target !== brandLink) closeMega(); });
+
+  /* ---------- search overlay ---------- */
+  var actions = document.querySelector('.hdr__actions');
+  if (actions) {
+    var sBtn = document.createElement('button');
+    sBtn.type = 'button';
+    sBtn.className = 'hdr-search-btn';
+    sBtn.setAttribute('aria-label', T.search);
+    sBtn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>';
+    var langBox = actions.querySelector('.lang');
+    if (langBox) actions.insertBefore(sBtn, langBox); else actions.insertBefore(sBtn, actions.firstChild);
+
+    var panel = document.createElement('div');
+    panel.className = 'search-panel';
+    panel.id = 'kw-search';
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+    panel.setAttribute('aria-label', T.search);
+    panel.hidden = true;
+    panel.innerHTML = '<div class="search-panel__box"><form class="search-panel__form" role="search">' +
+      '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>' +
+      '<input type="search" id="kw-search-input" name="q" autocomplete="off" placeholder="' + esc(T.ph) + '" aria-label="' + esc(T.search) + '">' +
+      '<button type="submit" class="btn btn--primary btn--sm">' + esc(T.search) + '</button>' +
+      '<button type="button" class="search-panel__close" aria-label="' + esc(T.close) + '">×</button></form>' +
+      '<div class="search-panel__popular" id="kw-search-popular"></div></div>';
+    var hdrWrap = hdr.parentNode || document.body;
+    hdrWrap.insertBefore(panel, hdr.nextSibling);
+    var sInput = panel.querySelector('#kw-search-input');
+    var popular = panel.querySelector('#kw-search-popular');
+    function fillPopular(data) {
+      var html = '<span class="search-panel__label">' + esc(T.popular) + '</span>';
+      (data.categories || []).forEach(function (c) {
+        html += '<a href="' + LP + 'products.html?cat=' + encodeURIComponent(c.slug) + '">' + esc(c.name) + '</a>';
+      });
+      popular.innerHTML = html;
+    }
+    getData().then(fillPopular);
+    function openSearch() {
+      panel.hidden = false;
+      document.body.classList.add('search-open');
+      setTimeout(function () { sInput.focus(); }, 30);
+    }
+    function closeSearch() { panel.hidden = true; document.body.classList.remove('search-open'); }
+    sBtn.addEventListener('click', openSearch);
+    panel.querySelector('.search-panel__close').addEventListener('click', closeSearch);
+    panel.addEventListener('click', function (e) { if (e.target === panel) closeSearch(); });
+    panel.querySelector('form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var q = sInput.value.trim();
+      if (!q) { sInput.focus(); return; }
+      location.href = LP + 'products.html?q=' + encodeURIComponent(q);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !panel.hidden) closeSearch();
+      if (e.key === '/' && panel.hidden && !/input|textarea|select/i.test((document.activeElement || {}).tagName || '')) { e.preventDefault(); openSearch(); }
+    });
+  }
+
+  /* ---------- mobile menu: product line links ---------- */
+  var mmenuContainer = document.querySelector('.mmenu .container');
+  if (mmenuContainer) {
+    var mcats = document.createElement('div');
+    mcats.className = 'mmenu__cats';
+    mcats.id = 'kw-mmenu-cats';
+    var langsBox = mmenuContainer.querySelector('.mmenu__langs');
+    if (langsBox) mmenuContainer.insertBefore(mcats, langsBox); else mmenuContainer.appendChild(mcats);
+    var catsFilled = false;
+    function fillMobileCats(data) {
+      if (catsFilled) return;
+      catsFilled = true;
+      var html = '<p class="mega__label">' + esc(T.cats) + '</p><div class="mmenu__catlinks">';
+      (data.categories || []).forEach(function (c) {
+        html += '<a href="' + LP + 'products.html?cat=' + encodeURIComponent(c.slug) + '">' + esc(c.name) + ' <b>' + esc(c.count) + '</b></a>';
+      });
+      html += '</div>';
+      mcats.innerHTML = html;
+    }
+    getData().then(fillMobileCats);
+  }
 })();

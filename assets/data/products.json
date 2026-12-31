@@ -83,7 +83,7 @@
     "catName" : "Cooking Equipment",
     "image" : "assets/img/products/4-burner-gas-range-with-oven.webp",
     "excerpt" : "4 burners (4 x 5.5 kW) + 1 x GN2/1 oven. 1200 x 900 x 850 mm. Cert: CE, LFGB.",
-    "desc" : "4-Burner Gas Range with Oven supplied by OUTE. 4 burners (4 x 5.5 kW) + 1 x GN2/1 oven. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Restaurant kitchens, hotel banqueting, central kitchens. Why buyers specify this model SS304 front and top, AISI 430 body Configured for your market: 220–240V 50Hz (ignition), with plug and manual language to match. Pack",
+    "desc" : "4-Burner Gas Range with Oven supplied by OUTE. 4 burners (4 x 5.5 kW) + 1 x GN2/1 oven. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Restaurant kitchens, hotel banqueting, central kitchens. Why buyers specify this model SS304 front and top, AISI 430 body Configured for your market: 220–240V 50Hz (ignition), with plug and manual language to match.",
     "specs" : {
       "model" : "GR-4B-O",
       "capacity" : "4 burners (4 x 5.5 kW) + 1 x GN2/1 oven",
@@ -99,6 +99,8 @@
       "hs_code" : "8419.81",
       "applications" : "Restaurant kitchens, hotel banqueting, central kitchens"
     },
+    "use" : [ "hotel", "restaurant", "central" ],
+    "content" : "<p>4-Burner Gas Range with Oven supplied by OUTE. 4 burners (4 x 5.5 kW) + 1 x GN2/1 oven. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Restaurant kitchens, hotel banqueting, central kitchens.</p><h3>Why buyers specify this model</h3><ul><li>SS304 front and top, AISI 430 body</li><li>Configured for your market: 220–240V 50Hz (ignition), with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1320 x 1020 x 1000 mm, 175 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8419.81.</li></ul><p>Lead time 30 days after deposit and artwork approval. MOQ 3 units. Certification: CE, LFGB.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -111,7 +113,7 @@
     "catName" : "Cooking Equipment",
     "image" : "assets/img/products/twin-tank-electric-fryer-12l.webp",
     "excerpt" : "2 x 6 L tanks, 18 kW total. 800 x 900 x 850 mm. Cert: CE.",
-    "desc" : "Twin-Tank Electric Fryer 12L supplied by OUTE. 2 x 6 L tanks, 18 kW total. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used QSR, fried chicken chains, catering. Why buyers specify this model SS304 tank, 1.5 mm Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match. Packed for sea freight: Carton on pallet, 870 x 970 x 950",
+    "desc" : "Twin-Tank Electric Fryer 12L supplied by OUTE. 2 x 6 L tanks, 18 kW total. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used QSR, fried chicken chains, catering. Why buyers specify this model SS304 tank, 1.5 mm Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "EF-12T",
       "capacity" : "2 x 6 L tanks, 18 kW total",
@@ -127,6 +129,8 @@
       "hs_code" : "8419.81",
       "applications" : "QSR, fried chicken chains, catering"
     },
+    "use" : [ "restaurant" ],
+    "content" : "<p>Twin-Tank Electric Fryer 12L supplied by OUTE. 2 x 6 L tanks, 18 kW total. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>QSR, fried chicken chains, catering.</p><h3>Why buyers specify this model</h3><ul><li>SS304 tank, 1.5 mm</li><li>Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match.</li><li>Packed for sea freight: Carton on pallet, 870 x 970 x 950 mm, 76 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8419.81.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -139,7 +143,7 @@
     "catName" : "Cooking Equipment",
     "image" : "assets/img/products/flat-griddle-800-mm-smooth-plate.webp",
     "excerpt" : "800 x 500 mm cooking surface. 800 x 900 x 850 mm. Cert: CE.",
-    "desc" : "Flat Griddle 800 mm Smooth Plate supplied by OUTE. 800 x 500 mm cooking surface. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Breakfast service, burger concepts, hotel kitchens. Why buyers specify this model 12 mm polished steel plate, SS304 body Configured for your market: 380V 3-phase, with plug and manual language to match. Packed for sea freight:",
+    "desc" : "Flat Griddle 800 mm Smooth Plate supplied by OUTE. 800 x 500 mm cooking surface. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Breakfast service, burger concepts, hotel kitchens. Why buyers specify this model 12 mm polished steel plate, SS304 body Configured for your market: 380V 3-phase, with plug and manual language to match.",
     "specs" : {
       "model" : "FG-800",
       "capacity" : "800 x 500 mm cooking surface",
@@ -155,6 +159,8 @@
       "hs_code" : "8419.81",
       "applications" : "Breakfast service, burger concepts, hotel kitchens"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "<p>Flat Griddle 800 mm Smooth Plate supplied by OUTE. 800 x 500 mm cooking surface. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Breakfast service, burger concepts, hotel kitchens.</p><h3>Why buyers specify this model</h3><ul><li>12 mm polished steel plate, SS304 body</li><li>Configured for your market: 380V 3-phase, with plug and manual language to match.</li><li>Packed for sea freight: Carton on pallet, 870 x 970 x 950 mm, 92 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8419.81.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -167,7 +173,7 @@
     "catName" : "Cooking Equipment",
     "image" : "assets/img/products/single-induction-wok-range.webp",
     "excerpt" : "1 wok position, 8 kW induction. 500 x 600 x 850 mm. Cert: CE.",
-    "desc" : "Single Induction Wok Range supplied by OUTE. 1 wok position, 8 kW induction. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Asian restaurants, open kitchens, food courts. Why buyers specify this model SS304, ceramic glass top Configured for your market: 380V 3-phase, with plug and manual language to match. Packed for sea freight: Carton, 570 x 670 x 950",
+    "desc" : "Single Induction Wok Range supplied by OUTE. 1 wok position, 8 kW induction. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Asian restaurants, open kitchens, food courts. Why buyers specify this model SS304, ceramic glass top Configured for your market: 380V 3-phase, with plug and manual language to match.",
     "specs" : {
       "model" : "IW-1",
       "capacity" : "1 wok position, 8 kW induction",
@@ -183,6 +189,8 @@
       "hs_code" : "8516.60",
       "applications" : "Asian restaurants, open kitchens, food courts"
     },
+    "use" : [ "restaurant" ],
+    "content" : "<p>Single Induction Wok Range supplied by OUTE. 1 wok position, 8 kW induction. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Asian restaurants, open kitchens, food courts.</p><h3>Why buyers specify this model</h3><ul><li>SS304, ceramic glass top</li><li>Configured for your market: 380V 3-phase, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 570 x 670 x 950 mm, 58 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8516.60.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -195,7 +203,7 @@
     "catName" : "Ovens & Baking",
     "image" : "assets/img/products/combi-oven-6-tray-1-1-gn.webp",
     "excerpt" : "6 x 1/1 GN, convection + steam. 890 x 790 x 1050 mm. Cert: CE, LFGB.",
-    "desc" : "Combi Oven 6-Tray 1/1 GN supplied by JIETESI. 6 x 1/1 GN, convection + steam. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Hotel kitchens, central production, bakery retail. Why buyers specify this model SS304 chamber and door, double glazed Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match. Packed for sea freigh",
+    "desc" : "Combi Oven 6-Tray 1/1 GN supplied by JIETESI. 6 x 1/1 GN, convection + steam. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Hotel kitchens, central production, bakery retail. Why buyers specify this model SS304 chamber and door, double glazed Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "CO-6T",
       "capacity" : "6 x 1/1 GN, convection + steam",
@@ -211,6 +219,8 @@
       "hs_code" : "8514.10",
       "applications" : "Hotel kitchens, central production, bakery retail"
     },
+    "use" : [ "bakery", "hotel", "central", "retail" ],
+    "content" : "<p>Combi Oven 6-Tray 1/1 GN supplied by JIETESI. 6 x 1/1 GN, convection + steam. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Hotel kitchens, central production, bakery retail.</p><h3>Why buyers specify this model</h3><ul><li>SS304 chamber and door, double glazed</li><li>Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 990 x 890 x 1150 mm, 145 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8514.10.</li></ul><p>Lead time 35 days after deposit and artwork approval. MOQ 2 units. Certification: CE, LFGB.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -223,7 +233,7 @@
     "catName" : "Ovens & Baking",
     "image" : "assets/img/products/convection-oven-10-tray.webp",
     "excerpt" : "10 x 1/1 GN or 10 x 600x400 baking trays. 1050 x 950 x 1250 mm. Cert: CE.",
-    "desc" : "Convection Oven 10-Tray supplied by JIETESI. 10 x 1/1 GN or 10 x 600x400 baking trays. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Bakeries, pastry kitchens, canteens. Why buyers specify this model SS304 chamber, reversible fan Configured for your market: 380V 3-phase, with plug and manual language to match. Packed for sea freight: Plywood crate, 115",
+    "desc" : "Convection Oven 10-Tray supplied by JIETESI. 10 x 1/1 GN or 10 x 600x400 baking trays. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Bakeries, pastry kitchens, canteens. Why buyers specify this model SS304 chamber, reversible fan Configured for your market: 380V 3-phase, with plug and manual language to match.",
     "specs" : {
       "model" : "CV-10",
       "capacity" : "10 x 1/1 GN or 10 x 600x400 baking trays",
@@ -239,6 +249,8 @@
       "hs_code" : "8514.10",
       "applications" : "Bakeries, pastry kitchens, canteens"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "<p>Convection Oven 10-Tray supplied by JIETESI. 10 x 1/1 GN or 10 x 600x400 baking trays. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Bakeries, pastry kitchens, canteens.</p><h3>Why buyers specify this model</h3><ul><li>SS304 chamber, reversible fan</li><li>Configured for your market: 380V 3-phase, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1150 x 1050 x 1350 mm, 205 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8514.10.</li></ul><p>Lead time 35 days after deposit and artwork approval. MOQ 2 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -251,7 +263,7 @@
     "catName" : "Ovens & Baking",
     "image" : "assets/img/products/tunnel-oven-3-zone-600-mm-belt.webp",
     "excerpt" : "600 mm belt, 3 independent zones. 4200 x 1400 x 1600 mm. Cert: CE.",
-    "desc" : "Tunnel Oven 3-Zone 600 mm Belt supplied by JIETESI. 600 mm belt, 3 independent zones. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Industrial bakeries, frozen dough lines, pizza production. Why buyers specify this model SS304 tunnel, insulated panels Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match. Packed for s",
+    "desc" : "Tunnel Oven 3-Zone 600 mm Belt supplied by JIETESI. 600 mm belt, 3 independent zones. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Industrial bakeries, frozen dough lines, pizza production. Why buyers specify this model SS304 tunnel, insulated panels Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "TO-3Z",
       "capacity" : "600 mm belt, 3 independent zones",
@@ -267,6 +279,8 @@
       "hs_code" : "8514.10",
       "applications" : "Industrial bakeries, frozen dough lines, pizza production"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "<p>Tunnel Oven 3-Zone 600 mm Belt supplied by JIETESI. 600 mm belt, 3 independent zones. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Industrial bakeries, frozen dough lines, pizza production.</p><h3>Why buyers specify this model</h3><ul><li>SS304 tunnel, insulated panels</li><li>Configured for your market: 380V 3-phase 50/60Hz, with plug and manual language to match.</li><li>Packed for sea freight: Two plywood crates, 2200 x 1500 x 1800 mm each</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8514.10.</li></ul><p>Lead time 45 days after deposit and artwork approval. MOQ 1 unit. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -279,7 +293,7 @@
     "catName" : "Commercial Refrigeration",
     "image" : "assets/img/products/upright-refrigerator-2-door-1200-l.webp",
     "excerpt" : "1200 L, 2–8 °C. 1340 x 720 x 1970 mm. Cert: CE.",
-    "desc" : "Upright Refrigerator 2-Door 1200 L supplied by HAODE. 1200 L, 2–8 °C. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Restaurant kitchens, prep rooms, hotel cold stores. Why buyers specify this model SS304 exterior, R290 refrigerant Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Plywood crate, 1",
+    "desc" : "Upright Refrigerator 2-Door 1200 L supplied by HAODE. 1200 L, 2–8 °C. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Restaurant kitchens, prep rooms, hotel cold stores. Why buyers specify this model SS304 exterior, R290 refrigerant Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "UR-1200",
       "capacity" : "1200 L, 2–8 °C",
@@ -295,6 +309,8 @@
       "hs_code" : "8418.50",
       "applications" : "Restaurant kitchens, prep rooms, hotel cold stores"
     },
+    "use" : [ "hotel", "restaurant", "central", "retail" ],
+    "content" : "<p>Upright Refrigerator 2-Door 1200 L supplied by HAODE. 1200 L, 2–8 °C. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Restaurant kitchens, prep rooms, hotel cold stores.</p><h3>Why buyers specify this model</h3><ul><li>SS304 exterior, R290 refrigerant</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1440 x 820 x 2070 mm, 205 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8418.50.</li></ul><p>Lead time 30 days after deposit and artwork approval. MOQ 3 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -307,7 +323,7 @@
     "catName" : "Commercial Refrigeration",
     "image" : "assets/img/products/under-counter-freezer-1500-mm.webp",
     "excerpt" : "400 L, -18 °C. 1500 x 700 x 850 mm. Cert: CE.",
-    "desc" : "Under-Counter Freezer 1500 mm supplied by HAODE. 400 L, -18 °C. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Under-counter prep stations, bars, small kitchens. Why buyers specify this model SS304 top and exterior Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Plywood crate, 1600 x 800 x 950 m",
+    "desc" : "Under-Counter Freezer 1500 mm supplied by HAODE. 400 L, -18 °C. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Under-counter prep stations, bars, small kitchens. Why buyers specify this model SS304 top and exterior Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "UF-1500",
       "capacity" : "400 L, -18 °C",
@@ -323,6 +339,8 @@
       "hs_code" : "8418.50",
       "applications" : "Under-counter prep stations, bars, small kitchens"
     },
+    "use" : [ "restaurant", "central" ],
+    "content" : "<p>Under-Counter Freezer 1500 mm supplied by HAODE. 400 L, -18 °C. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Under-counter prep stations, bars, small kitchens.</p><h3>Why buyers specify this model</h3><ul><li>SS304 top and exterior</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1600 x 800 x 950 mm, 118 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8418.50.</li></ul><p>Lead time 30 days after deposit and artwork approval. MOQ 3 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -335,7 +353,7 @@
     "catName" : "Commercial Refrigeration",
     "image" : "assets/img/products/blast-chiller-10-tray.webp",
     "excerpt" : "40 kg from +65 °C to +3 °C in 90 min. 1000 x 850 x 1450 mm. Cert: CE, HACCP compliant.",
-    "desc" : "Blast Chiller 10-Tray supplied by HAODE. 40 kg from +65 °C to +3 °C in 90 min. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Central kitchens, cook-chill operations, hospitals. Why buyers specify this model SS304 chamber, R290 Configured for your market: 380V 3-phase, with plug and manual language to match. Packed for sea freight: Plywood crate, 1100 x",
+    "desc" : "Blast Chiller 10-Tray supplied by HAODE. 40 kg from +65 °C to +3 °C in 90 min. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Central kitchens, cook-chill operations, hospitals. Why buyers specify this model SS304 chamber, R290 Configured for your market: 380V 3-phase, with plug and manual language to match.",
     "specs" : {
       "model" : "BC-10",
       "capacity" : "40 kg from +65 °C to +3 °C in 90 min",
@@ -351,6 +369,8 @@
       "hs_code" : "8418.50",
       "applications" : "Central kitchens, cook-chill operations, hospitals"
     },
+    "use" : [ "central" ],
+    "content" : "<p>Blast Chiller 10-Tray supplied by HAODE. 40 kg from +65 °C to +3 °C in 90 min. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Central kitchens, cook-chill operations, hospitals.</p><h3>Why buyers specify this model</h3><ul><li>SS304 chamber, R290</li><li>Configured for your market: 380V 3-phase, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1100 x 950 x 1550 mm, 240 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8418.50.</li></ul><p>Lead time 40 days after deposit and artwork approval. MOQ 1 unit. Certification: CE, HACCP compliant.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -363,7 +383,7 @@
     "catName" : "Commercial Refrigeration",
     "image" : "assets/img/products/three-tier-display-case.webp",
     "excerpt" : "380 L, 2–8 °C, 3 shelves. 1200 x 700 x 1250 mm. Cert: CE.",
-    "desc" : "Three-Tier Display Case supplied by HAODE. 380 L, 2–8 °C, 3 shelves. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Patisserie, deli counters, hotel breakfast buffets. Why buyers specify this model SS304 base, tempered glass Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Plywood crate, 1300 x 8",
+    "desc" : "Three-Tier Display Case supplied by HAODE. 380 L, 2–8 °C, 3 shelves. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Patisserie, deli counters, hotel breakfast buffets. Why buyers specify this model SS304 base, tempered glass Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "DC-3",
       "capacity" : "380 L, 2–8 °C, 3 shelves",
@@ -379,6 +399,8 @@
       "hs_code" : "8418.50",
       "applications" : "Patisserie, deli counters, hotel breakfast buffets"
     },
+    "use" : [ "bakery", "hotel", "restaurant" ],
+    "content" : "<p>Three-Tier Display Case supplied by HAODE. 380 L, 2–8 °C, 3 shelves. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Patisserie, deli counters, hotel breakfast buffets.</p><h3>Why buyers specify this model</h3><ul><li>SS304 base, tempered glass</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1300 x 800 x 1350 mm, 160 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8418.50.</li></ul><p>Lead time 30 days after deposit and artwork approval. MOQ 3 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -391,7 +413,7 @@
     "catName" : "Food Preparation",
     "image" : "assets/img/products/planetary-mixer-30-l.webp",
     "excerpt" : "30 L bowl, 3 speeds + variable. 700 x 600 x 1200 mm. Cert: CE.",
-    "desc" : "Planetary Mixer 30 L supplied by OUTE. 30 L bowl, 3 speeds + variable. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Bakeries, pastry shops, hotel kitchens. Why buyers specify this model Cast iron body, SS304 bowl and tools Configured for your market: 380V 3-phase, with plug and manual language to match. Packed for sea freight: Plywood crate, 800 x 700",
+    "desc" : "Planetary Mixer 30 L supplied by OUTE. 30 L bowl, 3 speeds + variable. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Bakeries, pastry shops, hotel kitchens. Why buyers specify this model Cast iron body, SS304 bowl and tools Configured for your market: 380V 3-phase, with plug and manual language to match.",
     "specs" : {
       "model" : "PM-30",
       "capacity" : "30 L bowl, 3 speeds + variable",
@@ -407,6 +429,8 @@
       "hs_code" : "8438.10",
       "applications" : "Bakeries, pastry shops, hotel kitchens"
     },
+    "use" : [ "bakery", "hotel", "retail" ],
+    "content" : "<p>Planetary Mixer 30 L supplied by OUTE. 30 L bowl, 3 speeds + variable. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Bakeries, pastry shops, hotel kitchens.</p><h3>Why buyers specify this model</h3><ul><li>Cast iron body, SS304 bowl and tools</li><li>Configured for your market: 380V 3-phase, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 800 x 700 x 1300 mm, 165 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8438.10.</li></ul><p>Lead time 30 days after deposit and artwork approval. MOQ 3 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -419,7 +443,7 @@
     "catName" : "Food Preparation",
     "image" : "assets/img/products/meat-slicer-300-mm.webp",
     "excerpt" : "300 mm blade, 0–12 mm thickness. 620 x 520 x 480 mm. Cert: CE.",
-    "desc" : "Meat Slicer 300 mm supplied by OUTE. 300 mm blade, 0–12 mm thickness. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Deli counters, butchers, hotpot restaurants. Why buyers specify this model Anodised aluminium alloy, hardened blade Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Carton, 700 x 6",
+    "desc" : "Meat Slicer 300 mm supplied by OUTE. 300 mm blade, 0–12 mm thickness. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Deli counters, butchers, hotpot restaurants. Why buyers specify this model Anodised aluminium alloy, hardened blade Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "MS-300",
       "capacity" : "300 mm blade, 0–12 mm thickness",
@@ -435,6 +459,8 @@
       "hs_code" : "8438.50",
       "applications" : "Deli counters, butchers, hotpot restaurants"
     },
+    "use" : [ "restaurant", "retail" ],
+    "content" : "<p>Meat Slicer 300 mm supplied by OUTE. 300 mm blade, 0–12 mm thickness. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Deli counters, butchers, hotpot restaurants.</p><h3>Why buyers specify this model</h3><ul><li>Anodised aluminium alloy, hardened blade</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 700 x 600 x 560 mm, 48 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8438.50.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -447,7 +473,7 @@
     "catName" : "Food Preparation",
     "image" : "assets/img/products/vegetable-cutter-5-disc.webp",
     "excerpt" : "300–500 kg/h with 5 discs. 520 x 480 x 900 mm. Cert: CE.",
-    "desc" : "Vegetable Cutter 5-Disc supplied by OUTE. 300–500 kg/h with 5 discs. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Central kitchens, canteens, salad preparation. Why buyers specify this model Anodised aluminium, SS304 hopper Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Carton, 600 x 560 x 98",
+    "desc" : "Vegetable Cutter 5-Disc supplied by OUTE. 300–500 kg/h with 5 discs. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Central kitchens, canteens, salad preparation. Why buyers specify this model Anodised aluminium, SS304 hopper Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "VC-5",
       "capacity" : "300–500 kg/h with 5 discs",
@@ -463,6 +489,8 @@
       "hs_code" : "8438.60",
       "applications" : "Central kitchens, canteens, salad preparation"
     },
+    "use" : [ "central" ],
+    "content" : "<p>Vegetable Cutter 5-Disc supplied by OUTE. 300–500 kg/h with 5 discs. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Central kitchens, canteens, salad preparation.</p><h3>Why buyers specify this model</h3><ul><li>Anodised aluminium, SS304 hopper</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 600 x 560 x 980 mm, 63 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8438.60.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -475,7 +503,7 @@
     "catName" : "Warewashing",
     "image" : "assets/img/products/hood-type-dishwasher.webp",
     "excerpt" : "60 racks/hour, 500 x 500 mm rack. 700 x 750 x 1440 mm. Cert: CE.",
-    "desc" : "Hood-Type Dishwasher supplied by OUTE. 60 racks/hour, 500 x 500 mm rack. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Restaurants, hotels, staff canteens. Why buyers specify this model SS304, double-skinned door Configured for your market: 380V 3-phase, with plug and manual language to match. Packed for sea freight: Plywood crate, 800 x 850 x 1540 mm,",
+    "desc" : "Hood-Type Dishwasher supplied by OUTE. 60 racks/hour, 500 x 500 mm rack. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Restaurants, hotels, staff canteens. Why buyers specify this model SS304, double-skinned door Configured for your market: 380V 3-phase, with plug and manual language to match.",
     "specs" : {
       "model" : "HD-1000",
       "capacity" : "60 racks/hour, 500 x 500 mm rack",
@@ -491,6 +519,8 @@
       "hs_code" : "8422.19",
       "applications" : "Restaurants, hotels, staff canteens"
     },
+    "use" : [ "hotel", "restaurant", "central" ],
+    "content" : "<p>Hood-Type Dishwasher supplied by OUTE. 60 racks/hour, 500 x 500 mm rack. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Restaurants, hotels, staff canteens.</p><h3>Why buyers specify this model</h3><ul><li>SS304, double-skinned door</li><li>Configured for your market: 380V 3-phase, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 800 x 850 x 1540 mm, 120 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8422.19.</li></ul><p>Lead time 30 days after deposit and artwork approval. MOQ 3 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -503,7 +533,7 @@
     "catName" : "Warewashing",
     "image" : "assets/img/products/undercounter-glass-washer.webp",
     "excerpt" : "30 racks/hour, 400 x 400 mm rack. 500 x 560 x 850 mm. Cert: CE.",
-    "desc" : "Undercounter Glass Washer supplied by OUTE. 30 racks/hour, 400 x 400 mm rack. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Bars, cafés, hotel banqueting. Why buyers specify this model SS304 Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Carton, 580 x 640 x 930 mm, 60 kg gross Documents suppli",
+    "desc" : "Undercounter Glass Washer supplied by OUTE. 30 racks/hour, 400 x 400 mm rack. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Bars, cafés, hotel banqueting. Why buyers specify this model SS304 Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "GW-400",
       "capacity" : "30 racks/hour, 400 x 400 mm rack",
@@ -519,6 +549,8 @@
       "hs_code" : "8422.19",
       "applications" : "Bars, cafés, hotel banqueting"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "<p>Undercounter Glass Washer supplied by OUTE. 30 racks/hour, 400 x 400 mm rack. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Bars, cafés, hotel banqueting.</p><h3>Why buyers specify this model</h3><ul><li>SS304</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 580 x 640 x 930 mm, 60 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8422.19.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -531,7 +563,7 @@
     "catName" : "Stainless Fabrication",
     "image" : "assets/img/products/work-table-1800-x-700-mm-ss304.webp",
     "excerpt" : "Load 150 kg evenly distributed. 1800 x 700 x 850 mm. Cert: Food-contact SS304.",
-    "desc" : "Work Table 1800 x 700 mm SS304 supplied by OUTE. Load 150 kg evenly distributed. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Prep areas, dishwash zones, kitchen fit-out. Why buyers specify this model SS304, 1.2 mm top, square tube legs Configured for your market: None, with plug and manual language to match. Packed for sea freight: Carton, 1850 x 750",
+    "desc" : "Work Table 1800 x 700 mm SS304 supplied by OUTE. Load 150 kg evenly distributed. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Prep areas, dishwash zones, kitchen fit-out. Why buyers specify this model SS304, 1.2 mm top, square tube legs Configured for your market: None, with plug and manual language to match.",
     "specs" : {
       "model" : "WT-1800",
       "capacity" : "Load 150 kg evenly distributed",
@@ -547,6 +579,8 @@
       "hs_code" : "7326.90",
       "applications" : "Prep areas, dishwash zones, kitchen fit-out"
     },
+    "use" : [ "central" ],
+    "content" : "<p>Work Table 1800 x 700 mm SS304 supplied by OUTE. Load 150 kg evenly distributed. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Prep areas, dishwash zones, kitchen fit-out.</p><h3>Why buyers specify this model</h3><ul><li>SS304, 1.2 mm top, square tube legs</li><li>Configured for your market: None, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 1850 x 750 x 200 mm, 41 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 7326.90.</li></ul><p>Lead time 20 days after deposit and artwork approval. MOQ 10 units. Certification: Food-contact SS304.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -559,7 +593,7 @@
     "catName" : "Stainless Fabrication",
     "image" : "assets/img/products/wall-shelf-1200-mm-ss304.webp",
     "excerpt" : "Load 40 kg. 1200 x 300 x 60 mm. Cert: Food-contact SS304.",
-    "desc" : "Wall Shelf 1200 mm SS304 supplied by OUTE. Load 40 kg. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Prep lines, storage walls, pass-through counters. Why buyers specify this model SS304, 1.0 mm, hairline finish Configured for your market: None, with plug and manual language to match. Packed for sea freight: Carton, 1250 x 350 x 120 mm, 10 kg gross Doc",
+    "desc" : "Wall Shelf 1200 mm SS304 supplied by OUTE. Load 40 kg. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Prep lines, storage walls, pass-through counters. Why buyers specify this model SS304, 1.0 mm, hairline finish Configured for your market: None, with plug and manual language to match.",
     "specs" : {
       "model" : "WS-1200",
       "capacity" : "Load 40 kg",
@@ -575,6 +609,8 @@
       "hs_code" : "7326.90",
       "applications" : "Prep lines, storage walls, pass-through counters"
     },
+    "use" : [ "central" ],
+    "content" : "<p>Wall Shelf 1200 mm SS304 supplied by OUTE. Load 40 kg. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Prep lines, storage walls, pass-through counters.</p><h3>Why buyers specify this model</h3><ul><li>SS304, 1.0 mm, hairline finish</li><li>Configured for your market: None, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 1250 x 350 x 120 mm, 10 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 7326.90.</li></ul><p>Lead time 20 days after deposit and artwork approval. MOQ 20 units. Certification: Food-contact SS304.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -587,7 +623,7 @@
     "catName" : "Buffet & Catering",
     "image" : "assets/img/products/chafing-dish-9-l-round.webp",
     "excerpt" : "9 L, GN 1/1 compatible. 550 mm diameter x 300 mm. Cert: LFGB, FDA.",
-    "desc" : "Chafing Dish 9 L Round supplied by AIKAI. 9 L, GN 1/1 compatible. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Hotel breakfast, banqueting, event catering. Why buyers specify this model SS304, mirror polish, roll-top lid Configured for your market: 220V (electric option), with plug and manual language to match. Packed for sea freight: Carton, 580 x 58",
+    "desc" : "Chafing Dish 9 L Round supplied by AIKAI. 9 L, GN 1/1 compatible. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Hotel breakfast, banqueting, event catering. Why buyers specify this model SS304, mirror polish, roll-top lid Configured for your market: 220V (electric option), with plug and manual language to match.",
     "specs" : {
       "model" : "CD-9",
       "capacity" : "9 L, GN 1/1 compatible",
@@ -603,6 +639,8 @@
       "hs_code" : "7323.93",
       "applications" : "Hotel breakfast, banqueting, event catering"
     },
+    "use" : [ "hotel" ],
+    "content" : "<p>Chafing Dish 9 L Round supplied by AIKAI. 9 L, GN 1/1 compatible. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Hotel breakfast, banqueting, event catering.</p><h3>Why buyers specify this model</h3><ul><li>SS304, mirror polish, roll-top lid</li><li>Configured for your market: 220V (electric option), with plug and manual language to match.</li><li>Packed for sea freight: Carton, 580 x 580 x 340 mm, 11 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 7323.93.</li></ul><p>Lead time 20 days after deposit and artwork approval. MOQ 20 units. Certification: LFGB, FDA.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -615,7 +653,7 @@
     "catName" : "Buffet & Catering",
     "image" : "assets/img/products/buffet-warmer-4-pan.webp",
     "excerpt" : "4 x GN1/1 pans, wet or dry heat. 1500 x 700 x 850 mm. Cert: CE, LFGB.",
-    "desc" : "Buffet Warmer 4-Pan supplied by AIKAI. 4 x GN1/1 pans, wet or dry heat. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Hotel buffets, canteens, catering lines. Why buyers specify this model SS304, tempered glass sneeze guard Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Plywood crate, 1600 x 8",
+    "desc" : "Buffet Warmer 4-Pan supplied by AIKAI. 4 x GN1/1 pans, wet or dry heat. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Hotel buffets, canteens, catering lines. Why buyers specify this model SS304, tempered glass sneeze guard Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "BW-4",
       "capacity" : "4 x GN1/1 pans, wet or dry heat",
@@ -631,6 +669,8 @@
       "hs_code" : "8516.60",
       "applications" : "Hotel buffets, canteens, catering lines"
     },
+    "use" : [ "hotel", "central" ],
+    "content" : "<p>Buffet Warmer 4-Pan supplied by AIKAI. 4 x GN1/1 pans, wet or dry heat. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Hotel buffets, canteens, catering lines.</p><h3>Why buyers specify this model</h3><ul><li>SS304, tempered glass sneeze guard</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Plywood crate, 1600 x 800 x 950 mm, 98 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8516.60.</li></ul><p>Lead time 25 days after deposit and artwork approval. MOQ 5 units. Certification: CE, LFGB.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -643,7 +683,7 @@
     "catName" : "Buffet & Catering",
     "image" : "assets/img/products/soup-kettle-10-l.webp",
     "excerpt" : "10 L, 30–90 °C thermostat. 350 mm diameter x 450 mm. Cert: LFGB.",
-    "desc" : "Soup Kettle 10 L supplied by AIKAI. 10 L, 30–90 °C thermostat. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Buffet lines, cafés, convenience food service. Why buyers specify this model SS304, hinged lid, tap optional Configured for your market: 220–240V 50Hz, with plug and manual language to match. Packed for sea freight: Carton, 400 x 400 x 500 mm, 1",
+    "desc" : "Soup Kettle 10 L supplied by AIKAI. 10 L, 30–90 °C thermostat. Built for continuous commercial service, documented for import and supported with spare parts. Where it is used Buffet lines, cafés, convenience food service. Why buyers specify this model SS304, hinged lid, tap optional Configured for your market: 220–240V 50Hz, with plug and manual language to match.",
     "specs" : {
       "model" : "SK-10",
       "capacity" : "10 L, 30–90 °C thermostat",
@@ -659,6 +699,8 @@
       "hs_code" : "8516.60",
       "applications" : "Buffet lines, cafés, convenience food service"
     },
+    "use" : [ "hotel", "restaurant", "retail" ],
+    "content" : "<p>Soup Kettle 10 L supplied by AIKAI. 10 L, 30–90 °C thermostat. Built for continuous commercial service, documented for import and supported with spare parts.</p><h3>Where it is used</h3><p>Buffet lines, cafés, convenience food service.</p><h3>Why buyers specify this model</h3><ul><li>SS304, hinged lid, tap optional</li><li>Configured for your market: 220–240V 50Hz, with plug and manual language to match.</li><li>Packed for sea freight: Carton, 400 x 400 x 500 mm, 12.5 kg gross</li><li>Documents supplied per shipment: declaration of conformity, test reports, packing list and HS code 8516.60.</li></ul><p>Lead time 20 days after deposit and artwork approval. MOQ 20 units. Certification: LFGB.</p>",
     "w" : 1000,
     "h" : 750
   }, {
@@ -687,6 +729,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer One Tray Electric Combination Oven (new model) (LKB-101JX).\nExternal dimensions: 900*575*365mm\nInterior: 610*440*160mm\nTemperature range: 0—300℃\nPower: 3.5KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 452
   }, {
@@ -715,6 +759,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer One Tray Electric Oven (LKB-101J).\nExternal dimensions: 900*595*450mm\nInterior: 620*410*155mm\nTemperature range: 0-300℃\nPower: 3.5KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -743,6 +789,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layer Two Tray Electric Oven (LKB-202J).\nExternal dimensions: 900*595*915mm\nInterior: 620*410*155mm\nTemperature range: 0-300℃\nPower: 7KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 666
   }, {
@@ -771,6 +819,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layer Three Tray Electric Oven (LKB-303J).\nExternal dimensions: 900*600*1260mm\nInterior: 620*410*155mm\nTemperature range: 0-300℃\nPower: 10KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -799,6 +849,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Two Trays Electric Oven (LKB-102D).\nExternal dimensions: 1240*810*575mm\nInterior: 850*640*205mm\nTemperature range: 0-400℃\nPower: 6.6KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -827,6 +879,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Four Trays Electric Oven (LKB-204D).\nExternal dimensions: 1240*810*1100mm\nInterior: 850*630*205mm\nTemperature range: 0-400℃\nPower: 13.2KW\nVoltage: 380V(可定制220V)\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 844
   }, {
@@ -855,6 +909,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Six Trays Electric Oven (LKB-306D).\nExternal dimensions: 1240*810*1500mm\nInterior: 850*640*205mm\nTemperature range: 0-400℃\nPower: 19.8KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 447
   }, {
@@ -883,6 +939,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layer Nine Trays Electric Oven (LKB-309D).\nExternal dimensions: 1700*810*1630mm\nInterior: 1300*620*235mm\nTemperature range: 0-400℃\nPower: 25.2KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 927
   }, {
@@ -911,6 +969,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer One Tray Computerized Combination Oven (new model) (LKB-101DX).\nExternal dimensions: 900*575*365mm\nInterior: 610*440*160mm\nTemperature range: 0-400℃\nPower: 3.5KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 914,
     "h" : 730
   }, {
@@ -939,6 +999,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer One Tray Electric Oven (LKB-101D).\nExternal dimensions: 900*595*450mm\nInterior: 620*410*155mm\nTemperature range: 0-400℃\nPower: 3.5KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 666
   }, {
@@ -967,6 +1029,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Two Trays Computerized Oven (LKB-202D).\nExternal dimensions: 900*595*790mm\nInterior: 620*410*155mm\nTemperature range: 0-400℃\nPower: 7KW\nVoltage: 220/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 666
   }, {
@@ -995,6 +1059,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Three Trays Computerized Oven (LKB-303D).\nExternal dimensions: 900*600*1260mm\nInterior: 620*410*155mm\nTemperature range: 0-400℃\nPower: 10KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 923
   }, {
@@ -1023,6 +1089,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer One Tray Gas Oven (YPG-101).\nExternal dimensions: 1030*760*600mm\nInterior: 660*580*170mm\nTemperature range: 0-400℃\nPower: 100W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1051,6 +1119,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Two Trays Gas Oven (YPG-202).\nExternal dimensions: 1030*760*1150mm\nInterior: 660*580*170mm\nTemperature range: 0—400℃\nPower: 200W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1079,6 +1149,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Three Trays Gas Oven (YPG-303).\nExternal dimensions: 1030*755*1580mm\nInterior: 665*580*170mm\nTemperature range: 0-400℃\nPower: 300W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 619,
     "h" : 833
   }, {
@@ -1107,6 +1179,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Two Trays Gas Oven (YPG-102).\nExternal dimensions: 1320*870*640mm\nInterior: 890*670*220mm\nTemperature range: 0-400℃\nPower: 100W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 791
   }, {
@@ -1135,6 +1209,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Four Trays Gas Oven (YPG-204).\nExternal dimensions: 1320*870*1250mm\nInterior: 890*670*220mm\nTemperature range: 0-400℃\nPower: 200W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 810,
     "h" : 712
   }, {
@@ -1163,6 +1239,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Six Trays Gas Oven (YPG-306).\nExternal dimensions: 1320*870*1730mm\nInterior: 890*670*225mm\nTemperature range: 0-400℃\nPower: 300W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 710,
     "h" : 960
   }, {
@@ -1191,6 +1269,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Nine Trays Gas Oven (YPG-309).\nExternal dimensions: 1745*870*1730mm\nInterior: 1310*670*220mm\nTemperature range: 0-400℃\nPower: 300W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 994
   }, {
@@ -1219,6 +1299,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Three Trays Electric Oven (Tailor-Made Style) (LKB-103D).\nExternal dimensions: 1700*810*580mm\nTemperature range: 0—400℃\nPower: 8.4KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 788,
     "h" : 438
   }, {
@@ -1247,6 +1329,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Three Trays Gas Oven (Tailor-Made Style) (YPG-103).\nExternal dimensions: 1740*670*810mm\nInterior: 1310*670*220mm\nTemperature range: 0—400℃\nPower: 100W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 788,
     "h" : 438
   }, {
@@ -1275,6 +1359,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Six Trays Gas Oven (Tailor-Made Style) (YPG-206).\nExternal dimensions: 1740*870*1250mm\nInterior: 1310*670*220mm\nTemperature range: 0— 400℃\nPower: 200W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 771,
     "h" : 556
   }, {
@@ -1303,6 +1389,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Four Trays Gas Oven (Tailor-Made Style) (YPG-104).\nExternal dimensions: 1740*1075*810mm\nTemperature range: 0—400℃\nPower: 130W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 832,
     "h" : 464
   }, {
@@ -1331,6 +1419,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Eight Trays Gas Oven (Tailor-Made Style) (YPG-208).\nExternal dimensions: 1740*1065*1245mm\nTemperature range: 0— 400℃\nPower: 260W\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 816,
     "h" : 589
   }, {
@@ -1359,6 +1449,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Small Pizza Oven, One Layer (LKB-1S).\nExternal dimensions: 580*530*255mm\nInterior: 420*400mm\nTemperature range: 0-300℃\nPower: 3KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1387,6 +1479,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Small Pizza Oven, Two Layers (LKB-2S).\nExternal dimensions: 580*530*510mm\nInterior: 420*400mm\nTemperature range: 0—300℃\nPower: 6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 1000
   }, {
@@ -1415,6 +1509,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Large Pizza Oven, One Layer (LKB-1L).\nExternal dimensions: 870*690*345mm\nInterior: 610*610mm\nTemperature range: 0—300℃\nPower: 4.2KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 937,
     "h" : 937
   }, {
@@ -1443,6 +1539,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Large Pizza Oven, Two Layers (LKB-2L).\nExternal dimensions: 870*690*690mm\nInterior: 610*610mm\nTemperature range: 0—300℃\nPower: 8.4KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 979,
     "h" : 979
   }, {
@@ -1471,6 +1569,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Computer Control Pizza Oven (LKB-1SD).\nExternal dimensions: 580*530*255mm\nInterior: 420*400mm\nTemperature range: 0-400℃\nPower: 3KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 949,
     "h" : 832
   }, {
@@ -1499,6 +1599,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Computer Control Pizza Oven (LKB-2SD).\nExternal dimensions: 580*530*510mm\nInterior: 420*400*125mm\nTemperature range: 0—400℃\nPower: 6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : null,
     "h" : null
   }, {
@@ -1527,6 +1629,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Five Trays Hot Air Oven (HD-5A).\nExternal dimensions: 848*740*650mm\nTemperature range: 0—300℃\nPower: 4KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1555,6 +1659,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Small Five Trays Hot Air Oven (HD-5AS).\nExternal dimensions: 640*700*640mm\nTemperature range: 0—300℃\nPower: 4KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 750
   }, {
@@ -1583,6 +1689,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "TEN Trays Hot Air Oven (HD-10A).\nExternal dimensions: 1200*900*1560mm\nInterior: 685*415*1150 mm\nTemperature range: 0—300℃\nPower: 19KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 784,
     "h" : 1114
   }, {
@@ -1611,6 +1719,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Baking Oven (HD-4A).\nExternal dimensions: 603*553*540mm\nTemperature range: 50—300℃\nPower: 2+2.6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 714,
     "h" : 622
   }, {
@@ -1639,6 +1749,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Baking Oven (HD-8A).\nExternal dimensions: 843*553*665mm\nTemperature range: 50—300℃\nPower: 5+3KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : null,
     "h" : null
   }, {
@@ -1667,6 +1779,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Multi-functional Steam Oven (HD-6D).\nExternal dimensions: 955*925*1105mm\nInterior: 340*560*560mm\nTemperature range: 0—250℃\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1695,6 +1809,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Two Trays Electric Oven (HD-102D).\nExternal dimensions: 1270*905*450mm\nTemperature range: 0—400℃\nPower: 7KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 534,
     "h" : 316
   }, {
@@ -1723,6 +1839,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Four Trays Electric Oven (HD-204D).\nExternal dimensions: 1270*905*900mm\nTemperature range: 0—400℃\nPower: 14KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 534,
     "h" : 568
   }, {
@@ -1751,6 +1869,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Six Trays Electric Oven (HD-306D).\nExternal dimensions: 1270*905*1350mm\nTemperature range: 0—400℃\nPower: 21KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 534,
     "h" : 670
   }, {
@@ -1779,6 +1899,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three-Tier Nine-Tray Gas Oven (HD-309RQ).\nExternal dimensions: 1700*1150*2080mm\nInterior: 1300*900*300mm\nTemperature range: 0—400℃\nPower: 300W\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 828,
     "h" : 964
   }, {
@@ -1807,6 +1929,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Two Trays High-end Electric Oven (HD-102HD).\nExternal dimensions: 1270*900*640mm\nTemperature range: 0—400℃\nPower: 4.2KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 443
   }, {
@@ -1835,6 +1959,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Four Trays High-end Electric Oven (HD-204HD).\nExternal dimensions: 1270*900*1480mm\nTemperature range: 0—400℃\nPower: 8.4KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 448
   }, {
@@ -1863,6 +1989,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Six Trays High-end Electric Oven (HD-306HD).\nExternal dimensions: 1270*900*1960mm\nTemperature range: 0—400℃\nPower: 12.6KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 502
   }, {
@@ -1891,6 +2019,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Yaoying One Deck Two Trays electric oven (YY-102D).\nExternal dimensions: 1270*1040*600\nTemperature range: 0—400℃\nPower: 7.02KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1919,6 +2049,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Yaoying Two Deck Four Trays electric oven (YY-204D).\nExternal dimensions: 1270*1040*1555\nTemperature range: 0—400℃\nPower: 14.04KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1947,6 +2079,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Yaoying Three Deck Six Trays electric oven (YY-306D).\nExternal dimensions: 1270*1040*1760\nTemperature range: 0—400℃\nPower: 21.06KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -1975,6 +2109,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Yaoying One Deck Two Trays gas oven (YPG-102YY).\nExternal dimensions: 1280*1040*690\nTemperature range: 0—400℃\nPower: 0.1KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2003,6 +2139,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Yaoying Two Deck Four Tray gas oven (YPG-204YY).\nExternal dimensions: 1280*1040*1630\nTemperature range: 0—400℃\nPower: 0.2KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2031,6 +2169,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Yaoying Three Deck Six Trays gas oven (YPG-306YY).\nExternal dimensions: 1280*1040*1865\nTemperature range: 0—400℃\nPower: 0.3KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2059,6 +2199,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Five Tray Rotary Hot Air Oven (HD-RHS).\nExternal dimensions: 980*1330*850mm\nPower: 9KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 667
   }, {
@@ -2087,6 +2229,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Five Trays Hot Air Oven (HD-5D).\nExternal dimensions: 1240*780*690mm\nTemperature range: 0—300℃\nPower: 9.5KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 499
   }, {
@@ -2115,6 +2259,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "8-Layer Dough Proofer (ZZ-8A).\nExternal dimensions: 500*735*1195mm\nPower: 2.6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2143,6 +2289,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "10-Layer Dough Proofer (ZZ-10A).\nExternal dimensions: 500*735*1371mm\nPower: 2.6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 550,
     "h" : 824
   }, {
@@ -2171,6 +2319,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "13-Layer Dough Proofer (ZZ-13A).\nExternal dimensions: 500*735*1630mm\nPower: 2.6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 550,
     "h" : 824
   }, {
@@ -2199,6 +2349,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "16-Layer Dough Proofer (ZZ-16A).\nExternal dimensions: 500*735*1900mm\nPower: 2.6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 936,
     "h" : 1404
   }, {
@@ -2227,6 +2379,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "26-Layer Dough Proofer (ZZ-26A).\nExternal dimensions: 1020*735*1630mm\nPower: 2.8KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 550,
     "h" : 824
   }, {
@@ -2255,6 +2409,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "32-Layer Dough Proofer (ZZ-32A).\nExternal dimensions: 1020*735*1900mm\nPower: 2.8KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 721
   }, {
@@ -2283,6 +2439,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "16 Layer Dough Proofer (HD-16P).\nExternal dimensions: 600*885*1960mm\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 590,
     "h" : 1048
   }, {
@@ -2311,6 +2469,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, central production, frozen dough lines"
     },
+    "use" : [ "bakery", "central" ],
+    "content" : "32 Layer Dough Proofer (HD-32P).\nExternal dimensions: 1115*890*1960mm\nPower: 1KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 501
   }, {
@@ -2339,6 +2499,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Dough Mixer B·H20 (H20).\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 583
   }, {
@@ -2367,6 +2529,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Dough Mixer B·H30 (H30).\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 582
   }, {
@@ -2395,6 +2559,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Dough Mixer B·H40 (H40).\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 582
   }, {
@@ -2423,6 +2589,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Dough Mixer B·H60 (H60).\nVoltage: 68 L  额定电压: 380V 输入功率:3.5KW 防水等级： IPXI  保险丝额定电流: 10A\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 643,
     "h" : 964
   }, {
@@ -2451,6 +2619,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Planetary Mixer B10 (B10).\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 611,
     "h" : 648
   }, {
@@ -2479,6 +2649,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Planetary Mixer B15 (B15).\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : null,
     "h" : null
   }, {
@@ -2507,6 +2679,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Planetary Mixer B20 (B20).\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 571,
     "h" : 640
   }, {
@@ -2535,6 +2709,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Planetary Mixer B30 (B30).\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : null,
     "h" : null
   }, {
@@ -2563,6 +2739,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "central" ],
+    "content" : "Planetary Mixer B40 (B40).\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 395,
     "h" : 550
   }, {
@@ -2591,6 +2769,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Electric Stone Pot Oven (SG-101D).\nExternal dimensions: 900*600*600mm\nInterior: 620*410*300mm\nTemperature range: 0-300℃\nPower: 3.5KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 1399
   }, {
@@ -2619,6 +2799,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Knob Control Stone Pot Oven (SG-202D).\nExternal dimensions: 900*600*1415mm\nInterior: 620*410*400mm\nTemperature range: 0-300℃\nPower: 7KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2647,6 +2829,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Two Layers Meter Stone Pot Oven (SG-204D).\nExternal dimensions: 1240*810*1500mm\nInterior: 850*630*400mm\nTemperature range: 0-400℃\nPower: 13.2KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2675,6 +2859,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Three Layers Instrument Stone Pot Oven (SG-306D).\nExternal dimensions: 1240*810*1800mm\nInterior: 850*630*300mm\nTemperature range: 0-400℃\nPower: 19.8KW\nVoltage: 380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 1333
   }, {
@@ -2703,6 +2889,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "One Layer Computer Controlled Stone Pot Oven (SG-102D).\nExternal dimensions: 1240*810*750mm\nInterior: 850*630*400mm\nTemperature range: 0—400℃\nPower: 6.6KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 561
   }, {
@@ -2731,6 +2919,8 @@
       "hs_code" : "",
       "applications" : "Restaurants, hotels, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Chicken Roaster (K12).\nExternal dimensions: 810*610*660mm\nTemperature range: 0—300℃\nPower: 4.5KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 550,
     "h" : 405
   }, {
@@ -2759,6 +2949,8 @@
       "hs_code" : "",
       "applications" : "Restaurants, hotels, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Chicken Roaster (K16).\nExternal dimensions: 1010*610*700mm\nTemperature range: 0—300℃\nPower: 6KW\nVoltage: 220V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 443
   }, {
@@ -2787,6 +2979,8 @@
       "hs_code" : "",
       "applications" : "Restaurants, hotels, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "One Layer Fish Grill Oven (KY-1).\nExternal dimensions: 880*550*560mm\nTemperature range: 0—400℃\nPower: 7.2KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 442
   }, {
@@ -2815,6 +3009,8 @@
       "hs_code" : "",
       "applications" : "Restaurants, hotels, catering"
     },
+    "use" : [ "hotel", "restaurant" ],
+    "content" : "Two Layers Fish Grill Oven (KY-2).\nExternal dimensions: 880*550*1130mm\nTemperature range: 0—400℃\nPower: 14.4KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 456
   }, {
@@ -2843,6 +3039,8 @@
       "hs_code" : "",
       "applications" : "Bakeries, restaurants, hotels, central kitchens"
     },
+    "use" : [ "bakery", "hotel", "restaurant", "central" ],
+    "content" : "Quzhou Sesame Cake Oven (QZ-101D).\nExternal dimensions: 800*900*550mm\nTemperature range: 0—400℃\nPower: 4KW\nVoltage: 220V/380V\nQuote-only pricing: send your target market, quantity and certification requirements for a quotation within one business day.",
     "w" : 1000,
     "h" : 436
   } ]
