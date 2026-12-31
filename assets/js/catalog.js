@@ -216,7 +216,7 @@
     var subject = 'Quotation request — ' + p.sku + ' ' + p.name;
     var bodyText = 'Hello Kitchenway,\n\nPlease quote for:\n- Model: ' + p.sku + ' — ' + p.name + '\n- Quantity: \n- Destination market: \n- Voltage / plug: \n- Certifications required: \n\nThanks,\n';
     var mail = el('a', 'btn btn--primary', T.requestQuote);
-    mail.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
+    mail.href = PREFIX + 'request-a-quote.html?product=' + encodeURIComponent(p.sku);
     actions.appendChild(mail);
     var wa = el('a', 'btn btn--line', 'WhatsApp');
     wa.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hello, I would like a quotation for ' + p.sku + ' — ' + p.name + '.');

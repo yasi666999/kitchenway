@@ -15,11 +15,11 @@
 - Production: 25–35 days after deposit; sea freight to Europe 30–40 days, Middle East 18–25 days
 - Inspection: AQL sampling plus photo/video report before container sealing
 - Contact: sales@kitchenway.example · +86 20 8888 0000 · WhatsApp wa.me/8613800000000
-- Website: https://yasi666999.github.io/kitchenway/ (static brand site; live catalogue & RFQ at kitchenway.example)
+- Website: https://yasi666999.github.io/kitchenway/ (online catalogue, specifications for all 99 models, and an online RFQ form with attachments)
 
 ## Languages
 
-English is the full site. Home, Contact, FAQ, Products, all 99 product pages, Brands, Quality, About, Resources, Catalogue, the Blog index and the combi-oven buying guide are also available in Spanish, Arabic, Russian and Chinese.
+English is the full site. Home, Contact, FAQ, Products, all 99 product pages, Brands, Quality, About, Resources, Catalogue, Request a quote, Privacy policy, Terms of trade, the Blog index and the combi-oven buying guide are also available in Spanish, Arabic, Russian and Chinese.
 
 - [Español — Inicio](https://yasi666999.github.io/kitchenway/es/) · [Contacto](https://yasi666999.github.io/kitchenway/es/contact.html) · [Preguntas frecuentes](https://yasi666999.github.io/kitchenway/es/faq.html)
 - [العربية — الرئيسية](https://yasi666999.github.io/kitchenway/ar/) · [اتصل بنا](https://yasi666999.github.io/kitchenway/ar/contact.html) · [الأسئلة الشائعة](https://yasi666999.github.io/kitchenway/ar/faq.html)
@@ -37,10 +37,13 @@ Every product page exists in Spanish, Arabic, Russian and Chinese: replace `/pro
 - [Brands](https://yasi666999.github.io/kitchenway/brands.html) — the five specialist factories
 - [Quality](https://yasi666999.github.io/kitchenway/quality.html) — inspection, documents, certificates
 - [About](https://yasi666999.github.io/kitchenway/about.html) — buy-out model, who we sell to
-- [Catalogues](https://yasi666999.github.io/kitchenway/resources.html) — 7 catalogues (online viewer)
+- [Catalogues](https://yasi666999.github.io/kitchenway/resources.html) — online catalogue viewer
 - [FAQ](https://yasi666999.github.io/kitchenway/faq.html) — MOQ, OEM, certifications, payment, lead times, voltage
 - [Blog](https://yasi666999.github.io/kitchenway/blog.html) — buying guides for importers
 - [Contact](https://yasi666999.github.io/kitchenway/contact.html)
+- [Request a quote](https://yasi666999.github.io/kitchenway/request-a-quote.html) — online RFQ form: model, quantity, destination market, certification; attach a specification sheet (PDF/JPG/PNG/WEBP, up to 3 files, 10 MB each)
+- [Privacy policy](https://yasi666999.github.io/kitchenway/privacy-policy.html)
+- [Terms of trade](https://yasi666999.github.io/kitchenway/terms-of-sale.html) — quotations, payment, MOQ, certifications, inspection, warranty
 
 ## Product lines
 

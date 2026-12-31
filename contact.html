@@ -52,7 +52,7 @@
 		</nav>
 		<div class="hdr__actions">
 			<details class="lang"><summary aria-label="Language">EN</summary><div class="lang__menu"><a href="contact.html" aria-current="true">English</a><a href="es/contact.html">Español</a><a href="ar/contact.html">العربية</a><a href="ru/contact.html">Русский</a><a href="zh/contact.html">中文</a></div></details>
-			<a class="btn btn--primary btn--sm" href="contact.html">Request a quote</a>
+			<a class="btn btn--primary btn--sm" href="request-a-quote.html">Request a quote</a>
 			<button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 		</div>
 	</div>
@@ -108,10 +108,14 @@
 					<label>Certification needed<select name="cert"><option value="">Not sure</option><option>CE</option><option>UKCA</option><option>LFGB</option><option>FDA</option><option>Other</option></select></label>
 				</div>
 				<label>Requirements<textarea name="requirements" placeholder="Voltage, plug, gas type, packaging, delivery target…" required></textarea></label>
+								<label>Attachments (optional)<input name="files" type="file" accept="application/pdf,.pdf,.jpg,.jpeg,.png,.webp" multiple></label>
+				<span class="hint">Up to 3 files, 10 MB each. PDF, JPG, PNG or WEBP.</span>
+				<input type="hidden" name="kw_website" value="" tabindex="-1" autocomplete="off">
 				<div class="actions">
-					<button class="btn btn--primary" type="submit">Compose the email</button>
-					<span class="hint">Opens your email app with the details filled in</span>
+					<button class="btn btn--primary" type="submit">Send request</button>
+					<span class="hint">We reply within one business day · up to 3 files, 10 MB each</span>
 				</div>
+							<p class="form-status" id="qform-status" role="status" aria-live="polite"></p>
 			</form>
 			<aside class="reveal">
 				<div class="contactcard">
@@ -121,7 +125,7 @@
 					<div><small>Hours</small><span>Mon–Sat 08:30–18:00 (GMT+8)</span></div>
 					<div><small>Address</small><span>Panyu District, Guangzhou, Guangdong, China</span></div>
 				</div>
-				<div class="notice">The full live catalogue with online RFQ, attachments and order follow-up will be available at <strong>kitchenway.example</strong> when the site server goes live.</div>
+				<div class="notice">Online RFQ is live: your request goes straight to our sales team, and you can attach drawings or spec sheets (PDF, JPG, PNG or WEBP — up to 3 files, 10 MB each).</div>
 			</aside>
 		</div>
 	</div>
@@ -151,7 +155,7 @@
 					<li><a href="products.html">All products</a></li>
 					<li><a href="resources.html">Catalogues</a></li>
 					<li><a href="catalogue.html?c=oven-2026">Oven catalogue 2026</a></li>
-					<li><a href="contact.html">Request a quote</a></li>
+					<li><a href="request-a-quote.html">Request a quote</a></li>
 				</ul>
 			</div>
 			<div>
@@ -167,7 +171,7 @@
 		<p class="footer__word" aria-hidden="true">KITCHENWAY</p>
 		<div class="footer__bottom">
 			<span>© <span data-year>2026</span> KITCHENWAY. All rights reserved.</span>
-			<span>Static brand site · live catalogue &amp; RFQ at kitchenway.example</span>
+			<span>Online catalogue &amp; RFQ · reply within one business day · <a href="privacy-policy.html">Privacy policy</a> · <a href="terms-of-sale.html">Terms of trade</a></span>
 		</div>
 	</div>
 </footer>

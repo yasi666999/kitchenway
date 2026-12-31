@@ -22,28 +22,102 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && body.classList.contains('menu-open')) setMenu(false); });
 
 
+  /* Inquiry form: posts to the Java API (POST /api/rfq), then uploads attachments
+     (POST /api/rfq/{refNo}/files). Falls back to mailto when the API is unreachable. */
   var qf = document.getElementById('qform');
-  if (qf) qf.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (qf.reportValidity && !qf.reportValidity()) return;
-    var f = new FormData(qf);
-    var get = function (k) { return String(f.get(k) || '').trim(); };
-    var subject = 'Quotation request — ' + (get('product') || 'Kitchenway equipment');
-    var lines = [
-      'Hello Kitchenway,', '',
-      'Please quote for the following:', '',
-      'Model / product family: ' + get('product'),
-      'Quantity: ' + get('quantity'),
-      'Destination market: ' + get('market'),
-      'Certification needed: ' + get('cert'),
-      'Requirements: ' + get('requirements'), '',
-      'Name: ' + get('name'),
-      'Company: ' + get('company'),
-      'Email: ' + get('email'),
-      'Phone / WhatsApp: ' + get('phone'), ''
-    ];
-    window.location.href = 'mailto:sales@kitchenway.example?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
-  });
+  if (qf) {
+    var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    var statusEl = document.getElementById('qform-status');
+    var T = {
+      en: { sending: 'Sending…', ok: 'Thank you — your request is in.', ref: 'Reference:', fallback: 'The request service is unreachable right now. Opening your email app instead…' },
+      es: { sending: 'Enviando…', ok: 'Gracias — hemos recibido tu solicitud.', ref: 'Referencia:', fallback: 'El servicio de solicitudes no responde en este momento. Abrimos tu aplicación de correo…' },
+      ar: { sending: 'جارٍ الإرسال…', ok: 'شكرًا — تم استلام طلبك.', ref: 'المرجع:', fallback: 'خدمة الطلبات غير متاحة الآن. سيتم فتح تطبيق البريد الإلكتروني…' },
+      ru: { sending: 'Отправка…', ok: 'Спасибо — запрос получен.', ref: 'Номер:', fallback: 'Сервис запросов сейчас недоступен. Открываем почтовое приложение…' },
+      zh: { sending: '提交中…', ok: '谢谢，询盘已收到。', ref: '询盘编号：', fallback: '询盘服务暂时不可用，正在打开邮件客户端…' }
+    }[lang] || { sending: 'Sending…', ok: 'Thank you — your request is in.', ref: 'Reference:', fallback: 'The request service is unreachable right now. Opening your email app instead…' };
+
+    var scriptEl = document.currentScript;
+    var base = scriptEl && scriptEl.src ? scriptEl.src.replace(/assets\/js\/site(\.min)?\.js.*$/, '') : (/(^|\/)(es|ar|ru|zh)\//.test(location.pathname) ? '../' : '');
+    var API = base + 'api';
+
+    function setStatus(msg, kind) {
+      if (!statusEl) return;
+      statusEl.textContent = msg;
+      statusEl.className = 'form-status' + (kind ? ' is-' + kind : '');
+    }
+
+    /* Prefill ?product=SKU from product page links */
+    try {
+      var pq = new URLSearchParams(location.search).get('product');
+      var pi = qf.querySelector('[name="product"]');
+      if (pq && pi && !pi.value) pi.value = pq;
+    } catch (e) { /* older browsers */ }
+
+    qf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (qf.reportValidity && !qf.reportValidity()) return;
+      var f = new FormData(qf);
+      var get = function (k) { return String(f.get(k) || '').trim(); };
+      var req = get('requirements');
+      if (get('cert')) req += (req ? '\n' : '') + 'Certification needed: ' + get('cert');
+      var payload = {
+        name: get('name'), company: get('company'), email: get('email'), phone: get('phone'),
+        product: get('product'), quantity: get('quantity'), market: get('market'),
+        requirements: req, lang: lang || 'en', source: 'website', source_url: location.href,
+        kw_website: get('kw_website')
+      };
+      var btn = qf.querySelector('button[type="submit"]');
+      var filesInput = qf.querySelector('[name="files"]');
+      var files = filesInput && filesInput.files ? Array.prototype.slice.call(filesInput.files).slice(0, 3) : [];
+      if (btn) btn.disabled = true;
+      setStatus(T.sending, 'info');
+
+      fetch(API + '/rfq', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function (r) { return r.json(); }).then(function (res) {
+        if (!res || !res.success) {
+          setStatus((res && res.message) || T.fallback, 'error');
+          if (btn) btn.disabled = false;
+          return;
+        }
+        var chain = Promise.resolve();
+        files.forEach(function (file) {
+          chain = chain.then(function () {
+            var fd = new FormData();
+            fd.append('file', file);
+            return fetch(API + '/rfq/' + encodeURIComponent(res.ref_no) + '/files?email=' + encodeURIComponent(payload.email), { method: 'POST', body: fd })
+              .then(function (r) { return r.json(); }).catch(function () { /* attachment failure is non-fatal */ });
+          });
+        });
+        return chain.then(function () {
+          setStatus((res.message || T.ok) + ' ' + T.ref + ' ' + res.ref_no, 'ok');
+          qf.reset();
+          if (btn) btn.disabled = false;
+        });
+      }).catch(function () {
+        /* API unreachable (e.g. GitHub Pages preview): fall back to mailto */
+        if (btn) btn.disabled = false;
+        setStatus(T.fallback, 'info');
+        var subject = 'Quotation request — ' + (get('product') || 'Kitchenway equipment');
+        var lines = [
+          'Hello Kitchenway,', '',
+          'Please quote for the following:', '',
+          'Model / product family: ' + get('product'),
+          'Quantity: ' + get('quantity'),
+          'Destination market: ' + get('market'),
+          'Certification needed: ' + get('cert'),
+          'Requirements: ' + get('requirements'), '',
+          'Name: ' + get('name'),
+          'Company: ' + get('company'),
+          'Email: ' + get('email'),
+          'Phone / WhatsApp: ' + get('phone'), ''
+        ];
+        window.location.href = 'mailto:sales@kitchenway.example?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
+      });
+    });
+  }
 
 
   var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));

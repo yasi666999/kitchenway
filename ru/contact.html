@@ -14,14 +14,14 @@
 <link rel="preload" href="../assets/fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
-<link rel="canonical" href="https://yasi666999.github.io/kitchenway/contact.html">
+<link rel="canonical" href="https://yasi666999.github.io/kitchenway/ru/contact.html">
 <link rel="alternate" hreflang="en" href="https://yasi666999.github.io/kitchenway/contact.html">
 <link rel="alternate" hreflang="x-default" href="https://yasi666999.github.io/kitchenway/contact.html">
 <link rel="alternate" hreflang="es" href="https://yasi666999.github.io/kitchenway/es/contact.html">
 <link rel="alternate" hreflang="ar" href="https://yasi666999.github.io/kitchenway/ar/contact.html">
 <link rel="alternate" hreflang="ru" href="https://yasi666999.github.io/kitchenway/ru/contact.html">
 <link rel="alternate" hreflang="zh" href="https://yasi666999.github.io/kitchenway/zh/contact.html">
-<meta property="og:url" content="https://yasi666999.github.io/kitchenway/contact.html">
+<meta property="og:url" content="https://yasi666999.github.io/kitchenway/ru/contact.html">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:image" content="https://yasi666999.github.io/kitchenway/assets/img/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@
 		</nav>
 		<div class="hdr__actions">
 			<details class="lang"><summary aria-label="Language">RU</summary><div class="lang__menu"><a href="../contact.html">English</a><a href="../es/contact.html">Español</a><a href="../ar/contact.html">العربية</a><a href="../ru/contact.html" aria-current="true">Русский</a><a href="../zh/contact.html">中文</a></div></details>
-			<a class="btn btn--primary btn--sm" href="contact.html">Запросить цену</a>
+			<a class="btn btn--primary btn--sm" href="request-a-quote.html">Запросить цену</a>
 			<button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 		</div>
 	</div>
@@ -108,10 +108,14 @@
 					<label>Требуемая сертификация<select name="cert"><option value="">Не знаю</option><option>CE</option><option>UKCA</option><option>LFGB</option><option>FDA</option><option>Другое</option></select></label>
 				</div>
 				<label>Требования<textarea name="requirements" placeholder="Напряжение, вилка, тип газа, упаковка, срок поставки…" required></textarea></label>
+								<label>Вложения (необязательно)<input name="files" type="file" accept="application/pdf,.pdf,.jpg,.jpeg,.png,.webp" multiple></label>
+				<span class="hint">До 3 файлов, 10 МБ каждый. PDF, JPG, PNG или WEBP.</span>
+				<input type="hidden" name="kw_website" value="" tabindex="-1" autocomplete="off">
 				<div class="actions">
-					<button class="btn btn--primary" type="submit">Составить письмо</button>
-					<span class="hint">Откроет почтовое приложение с заполненными данными</span>
+					<button class="btn btn--primary" type="submit">Отправить запрос</button>
+					<span class="hint">Ответим в течение одного рабочего дня · до 3 файлов по 10 МБ</span>
 				</div>
+							<p class="form-status" id="qform-status" role="status" aria-live="polite"></p>
 			</form>
 			<aside class="reveal">
 				<div class="contactcard">
@@ -121,7 +125,7 @@
 					<div><small>Часы работы</small><span>Пн–Сб 08:30–18:00 (GMT+8)</span></div>
 					<div><small>Адрес</small><span>Район Паньюй, Гуанчжоу, Гуандун, Китай</span></div>
 				</div>
-				<div class="notice">Полный рабочий каталог с онлайн-запросами, вложениями и сопровождением заказов будет доступен на <strong>kitchenway.example</strong> когда сайт заработает на сервере.</div>
+				<div class="notice">Онлайн-запрос работает: обращение сразу поступает в отдел продаж, к нему можно приложить чертежи или спецификации (PDF, JPG, PNG или WEBP — до 3 файлов по 10 МБ).</div>
 			</aside>
 		</div>
 	</div>
@@ -167,7 +171,7 @@
 		<p class="footer__word" aria-hidden="true">KITCHENWAY</p>
 		<div class="footer__bottom">
 			<span>© <span data-year>2026</span> KITCHENWAY. Все права защищены.</span>
-			<span>Статичный сайт бренда · актуальный каталог и запросы на kitchenway.example</span>
+			<span>Онлайн-каталог и запрос предложения · ответ в течение одного рабочего дня · <a href="privacy-policy.html">Политика конфиденциальности</a> · <a href="terms-of-sale.html">Условия торговли</a></span>
 		</div>
 	</div>
 </footer>

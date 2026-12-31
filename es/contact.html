@@ -14,14 +14,14 @@
 <link rel="preload" href="../assets/fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
-<link rel="canonical" href="https://yasi666999.github.io/kitchenway/contact.html">
+<link rel="canonical" href="https://yasi666999.github.io/kitchenway/es/contact.html">
 <link rel="alternate" hreflang="en" href="https://yasi666999.github.io/kitchenway/contact.html">
 <link rel="alternate" hreflang="x-default" href="https://yasi666999.github.io/kitchenway/contact.html">
 <link rel="alternate" hreflang="es" href="https://yasi666999.github.io/kitchenway/es/contact.html">
 <link rel="alternate" hreflang="ar" href="https://yasi666999.github.io/kitchenway/ar/contact.html">
 <link rel="alternate" hreflang="ru" href="https://yasi666999.github.io/kitchenway/ru/contact.html">
 <link rel="alternate" hreflang="zh" href="https://yasi666999.github.io/kitchenway/zh/contact.html">
-<meta property="og:url" content="https://yasi666999.github.io/kitchenway/contact.html">
+<meta property="og:url" content="https://yasi666999.github.io/kitchenway/es/contact.html">
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="https://yasi666999.github.io/kitchenway/assets/img/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@
 		</nav>
 		<div class="hdr__actions">
 			<details class="lang"><summary aria-label="Language">ES</summary><div class="lang__menu"><a href="../contact.html">English</a><a href="../es/contact.html" aria-current="true">Español</a><a href="../ar/contact.html">العربية</a><a href="../ru/contact.html">Русский</a><a href="../zh/contact.html">中文</a></div></details>
-			<a class="btn btn--primary btn--sm" href="contact.html">Solicitar cotización</a>
+			<a class="btn btn--primary btn--sm" href="request-a-quote.html">Solicitar cotización</a>
 			<button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 		</div>
 	</div>
@@ -108,10 +108,14 @@
 					<label>Se necesita certificación<select name="cert"><option value="">No lo sé seguro</option><option>CE</option><option>UKCA</option><option>LFGB</option><option>FDA</option><option>Otro</option></select></label>
 				</div>
 				<label>Requisitos<textarea name="requirements" placeholder="Voltaje, enchufe, tipo de gas, embalaje, destino de la entrega..." required></textarea></label>
+								<label>Adjuntos (opcional)<input name="files" type="file" accept="application/pdf,.pdf,.jpg,.jpeg,.png,.webp" multiple></label>
+				<span class="hint">Hasta 3 archivos, 10 MB cada uno. PDF, JPG, PNG o WEBP.</span>
+				<input type="hidden" name="kw_website" value="" tabindex="-1" autocomplete="off">
 				<div class="actions">
-					<button class="btn btn--primary" type="submit">Redactar el correo electrónico</button>
-					<span class="hint">Abre su aplicación de correo electrónico con los datos rellenados</span>
+					<button class="btn btn--primary" type="submit">Enviar solicitud</button>
+					<span class="hint">Respondemos en un día hábil · hasta 3 archivos de 10 MB (PDF, JPG, PNG o WEBP)</span>
 				</div>
+							<p class="form-status" id="qform-status" role="status" aria-live="polite"></p>
 			</form>
 			<aside class="reveal">
 				<div class="contactcard">
@@ -121,7 +125,7 @@
 					<div><small>Horario</small><span>Lun–Sáb 08:30–18:00 (GMT+8)</span></div>
 					<div><small>Dirección</small><span>Distrito de Panyu, Guangzhou, Guangdong, China</span></div>
 				</div>
-				<div class="notice">El catálogo completo en tiempo real con solicitud de presupuesto en línea, archivos adjuntos y seguimiento de pedidos estará disponible en <strong>kitchenway.example</strong> cuando el servidor del sitio entre en funcionamiento.</div>
+				<div class="notice">El RFQ en línea ya está activo: tu solicitud llega directamente a nuestro equipo de ventas y puedes adjuntar planos o fichas técnicas (PDF, JPG, PNG o WEBP — hasta 3 archivos de 10 MB).</div>
 			</aside>
 		</div>
 	</div>
@@ -167,7 +171,7 @@
 		<p class="footer__word" aria-hidden="true">KITCHENWAY</p>
 		<div class="footer__bottom">
 			<span>© <span data-year>2026</span> KITCHENWAY. Todos los derechos reservados.</span>
-			<span>Sitio web estático de la marca · Catálogo en tiempo real y solicitud de presupuesto en kitchenway.example</span>
+			<span>Catálogo en línea y solicitud de presupuesto · respuesta en un día hábil · <a href="privacy-policy.html">Política de privacidad</a> · <a href="terms-of-sale.html">Condiciones comerciales</a></span>
 		</div>
 	</div>
 </footer>

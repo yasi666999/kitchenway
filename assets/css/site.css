@@ -774,3 +774,12 @@ dialog.pmodal::backdrop{background:rgba(5,8,11,.74);backdrop-filter:blur(3px)}
 [dir="rtl"] .nav{margin-left:0;margin-right:auto}
 [dir="rtl"] .crumbs,[dir="rtl"] .prose,[dir="rtl"] .pdp__info,[dir="rtl"] .hero__in,[dir="rtl"] .case{text-align:right}
 @media (max-width:1120px){.hdr .lang{display:none}}
+
+/* Inquiry form submit status (Java API) */
+.form-status{margin-top:14px;min-height:1.3em;font-size:.95rem;line-height:1.5}
+.form-status:empty{display:none}
+.form-status.is-ok{color:#1a7f37}
+.form-status.is-error{color:#b42318}
+.form-status.is-info{color:var(--steel)}
+.qform input[type="file"]{padding:10px;background:var(--paper)}
+.qform input[name="kw_website"]{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}

@@ -14,14 +14,14 @@
 <link rel="preload" href="../assets/fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
-<link rel="canonical" href="https://yasi666999.github.io/kitchenway/contact.html">
+<link rel="canonical" href="https://yasi666999.github.io/kitchenway/ar/contact.html">
 <link rel="alternate" hreflang="en" href="https://yasi666999.github.io/kitchenway/contact.html">
 <link rel="alternate" hreflang="x-default" href="https://yasi666999.github.io/kitchenway/contact.html">
 <link rel="alternate" hreflang="es" href="https://yasi666999.github.io/kitchenway/es/contact.html">
 <link rel="alternate" hreflang="ar" href="https://yasi666999.github.io/kitchenway/ar/contact.html">
 <link rel="alternate" hreflang="ru" href="https://yasi666999.github.io/kitchenway/ru/contact.html">
 <link rel="alternate" hreflang="zh" href="https://yasi666999.github.io/kitchenway/zh/contact.html">
-<meta property="og:url" content="https://yasi666999.github.io/kitchenway/contact.html">
+<meta property="og:url" content="https://yasi666999.github.io/kitchenway/ar/contact.html">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:image" content="https://yasi666999.github.io/kitchenway/assets/img/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@
 		</nav>
 		<div class="hdr__actions">
 			<details class="lang"><summary aria-label="Language">AR</summary><div class="lang__menu"><a href="../contact.html">English</a><a href="../es/contact.html">Español</a><a href="../ar/contact.html" aria-current="true">العربية</a><a href="../ru/contact.html">Русский</a><a href="../zh/contact.html">中文</a></div></details>
-			<a class="btn btn--primary btn--sm" href="contact.html">اطلب عرض سعر</a>
+			<a class="btn btn--primary btn--sm" href="request-a-quote.html">اطلب عرض سعر</a>
 			<button class="burger" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 		</div>
 	</div>
@@ -108,10 +108,14 @@
 					<label>الشهادة مطلوبة<select name="cert"><option value="">لست متأكدًا</option><option>CE</option><option>UKCA</option><option>LFGB</option><option>FDA</option><option>غير ذلك</option></select></label>
 				</div>
 				<label>المتطلبات<textarea name="requirements" placeholder="الجهد الكهربائي، القابس، نوع الغاز، التغليف، هدف التسليم..." required></textarea></label>
+								<label>المرفقات (اختياري)<input name="files" type="file" accept="application/pdf,.pdf,.jpg,.jpeg,.png,.webp" multiple></label>
+				<span class="hint">حتى 3 ملفات، 10 ميغابايت لكل ملف. PDF أو JPG أو PNG أو WEBP.</span>
+				<input type="hidden" name="kw_website" value="" tabindex="-1" autocomplete="off">
 				<div class="actions">
-					<button class="btn btn--primary" type="submit">إنشاء رسالة البريد الإلكتروني</button>
-					<span class="hint">يفتح تطبيق بريدك الإلكتروني مع ملء التفاصيل</span>
+					<button class="btn btn--primary" type="submit">إرسال الطلب</button>
+					<span class="hint">نرد خلال يوم عمل واحد · حتى 3 ملفات، 10 ميغابايت لكل ملف</span>
 				</div>
+							<p class="form-status" id="qform-status" role="status" aria-live="polite"></p>
 			</form>
 			<aside class="reveal">
 				<div class="contactcard">
@@ -121,7 +125,7 @@
 					<div><small>ساعات العمل</small><span>الاثنين–السبت 08:30–18:00 (GMT+8)</span></div>
 					<div><small>العنوان</small><span>منطقة بانيو، قوانغتشو، قوانغدونغ، الصين</span></div>
 				</div>
-				<div class="notice">سيكون الكتالوج الكامل المباشر مع طلب عرض الأسعار عبر الإنترنت والمرفقات ومتابعة الطلبات متاحًا على <strong>kitchenway.example</strong> عندما يبدأ تشغيل خادم الموقع.</div>
+				<div class="notice">خدمة طلب عروض الأسعار متاحة الآن: يصل طلبك مباشرة إلى فريق المبيعات، ويمكنك إرفاق الرسومات أو جداول المواصفات (PDF أو JPG أو PNG أو WEBP — حتى 3 ملفات، 10 ميغابايت لكل ملف).</div>
 			</aside>
 		</div>
 	</div>
@@ -167,7 +171,7 @@
 		<p class="footer__word" aria-hidden="true">KITCHENWAY</p>
 		<div class="footer__bottom">
 			<span>© <span data-year>2026</span> KITCHENWAY. جميع الحقوق محفوظة.</span>
-			<span>موقع العلامة التجارية الثابت · الكتالوج المباشر وطلب عرض الأسعار على kitchenway.example</span>
+			<span>الكتالوج الإلكتروني وطلب عرض الأسعار · الرد خلال يوم عمل واحد · <a href="privacy-policy.html">سياسة الخصوصية</a> · <a href="terms-of-sale.html">شروط التجارة</a></span>
 		</div>
 	</div>
 </footer>
